@@ -1,5 +1,10 @@
 [
   {
+    "date": "2026-12-01",
+    "topic": "Naher Osten",
+    "title_de": "Sicherheitsrat zu Gaza"
+  },
+  {
     "date": "2026-11-28",
     "topic": "Wirtschaft",
     "title_de": "Ägyptens Bekleidungsexporte"
@@ -33,20 +38,5 @@
     "date": "2026-11-22",
     "topic": "Kultur",
     "title_de": "Filmfestival Kairo 2026"
-  },
-  {
-    "date": "2026-11-21",
-    "topic": "Naher Osten",
-    "title_de": "Katars Emir in Berlin"
-  },
-  {
-    "date": "2026-11-20",
-    "topic": "Literatur",
-    "title_de": "National Book Awards 2026"
-  },
-  {
-    "date": "2026-11-19",
-    "topic": "Kultur",
-    "title_de": "Ausstellung «Gemeinsam» in Kairo"
   }
 ]
