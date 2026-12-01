@@ -1,10 +1,11 @@
 {
- "date": "2026-11-28",
- "day": "Samstag, 28. November 2026 · Samstag der 34. Woche im Jahreskreis",
+ "date": "2026-12-01",
+ "day": "Dienstag, 1. Dezember 2026 · Dienstag der 1. Adventswoche",
  "verses": [
-  34,
-  35,
-  36
+  21,
+  22,
+  23,
+  24
  ],
  "order": [
   "de",
@@ -22,266 +23,245 @@
  "langs": {
   "de": {
    "tab": "Deutsch",
-   "ref": "Lukas 21,34–36 · Mahnung zur Wachsamkeit",
+   "ref": "Lukas 10,21–24 · Der Jubelruf Jesu",
    "cls": "lat",
    "link": {
-    "url": "https://www.bibleserver.com/EU/Lukas21%2C34-36",
+    "url": "https://www.bibleserver.com/EU/Lukas10%2C21-24",
     "title": "Einheitsübersetzung lesen (bibleserver)"
    },
    "v": [
-    "„Nehmt euch aber in Acht, dass eure Herzen nicht beschwert werden durch Rausch und Trunkenheit und die Sorgen des Lebens und jener Tag nicht plötzlich über euch kommt;",
-    "denn wie eine Schlinge wird er über alle kommen, die auf dem ganzen Erdboden wohnen.",
-    "Wacht also zu jeder Zeit und betet, damit ihr gewürdigt werdet, all dem zu entrinnen, was geschehen soll, und vor dem Menschensohn zu stehen.“"
+    "In jener Stunde jubelte Jesus im Geist und sprach: „Ich preise dich, Vater, Herr des Himmels und der Erde, dass du dies vor Weisen und Verständigen verborgen und es Unmündigen enthüllt hast. Ja, Vater, denn so war es dein Wohlgefallen.“",
+    "Und er wandte sich zu den Jüngern und sprach: „Alles ist mir von meinem Vater übergeben worden; und niemand erkennt, wer der Sohn ist, als nur der Vater, und wer der Vater ist, als nur der Sohn und wem der Sohn es enthüllen will.“",
+    "Und er wandte sich zu den Jüngern allein und sprach: „Selig die Augen, die sehen, was ihr seht!",
+    "Denn ich sage euch: Viele Propheten und Könige wollten sehen, was ihr seht, und haben es nicht gesehen, und hören, was ihr hört, und haben es nicht gehört.“"
    ]
   },
   "fr": {
    "tab": "Français",
-   "ref": "Luc 21,34-36",
+   "ref": "Luc 10,21-24",
    "cls": "lat",
    "link": {
-    "url": "https://www.aelf.org/2026-11-28/romain/messe",
+    "url": "https://www.aelf.org/2026-12-01/romain/messe",
     "title": "Lire la traduction liturgique (AELF)"
    },
    "v": [
-    "« Prenez garde à vous-mêmes, de peur que vos cœurs ne s’alourdissent dans l’ivresse, la boisson et les soucis de la vie, et que ce jour-là ne fonde sur vous à l’improviste ;",
-    "car, comme un piège, il s’abattra sur tous ceux qui habitent la face de toute la terre.",
-    "Veillez donc en tout temps et priez, afin d’être jugés dignes d’échapper à tout ce qui doit arriver et de vous tenir debout devant le Fils de l’homme. »"
+    "À cette heure même, Jésus exulta en esprit et dit : « Je te loue, Père, Seigneur du ciel et de la terre, parce que tu as caché ces choses aux sages et aux intelligents, et que tu les as dévoilées aux tout-petits. Oui, Père, car telle a été ta bienveillance. »",
+    "Et, se tournant vers les disciples, il dit : « Tout m’a été remis par mon Père ; et personne ne connaît qui est le Fils, sinon le Père, ni qui est le Père, sinon le Fils et celui à qui le Fils veut le dévoiler. »",
+    "Et, se tournant vers les disciples, il leur dit à part : « Heureux les yeux qui voient ce que vous voyez !",
+    "Car je vous le dis : beaucoup de prophètes et de rois ont désiré voir ce que vous voyez, et ne l’ont pas vu, entendre ce que vous entendez, et ne l’ont pas entendu. »"
    ]
   },
   "en": {
    "tab": "English",
-   "ref": "Luke 21:34–36",
+   "ref": "Luke 10:21–24",
    "cls": "lat",
    "link": {
-    "url": "https://catholicbibleonline.com/bible/luke/21/",
+    "url": "https://catholicbibleonline.com/bible/luke/10/",
     "title": "Douay-Rheims (Catholic Bible Online)"
    },
    "v": [
-    "And take heed to yourselves, lest perhaps your hearts be overcharged with surfeiting and drunkenness, and the cares of this life, and that day come upon you suddenly.",
-    "For as a snare shall it come upon all that sit upon the face of the whole earth.",
-    "Watch ye, therefore, praying at all times, that you may be accounted worthy to escape all these things that are to come, and to stand before the Son of man."
+    "In that same hour, he rejoiced in the Holy Ghost and said: I confess to thee, O Father, Lord of heaven and earth, because thou hast hidden these things from the wise and prudent and hast revealed them to little ones. Yea, Father, for so it hath seemed good in thy sight.",
+    "All things are delivered to me by my Father. And no one knoweth who the Son is, but the Father: and who the Father is, but the Son and to whom the Son will reveal him.",
+    "And turning to his disciples, he said: Blessed are the eyes that see the things which you see.",
+    "For I say to you that many prophets and kings have desired to see the things that you see and have not seen them; and to hear the things that you hear and have not heard them."
    ]
   },
   "it": {
    "tab": "Italiano",
-   "ref": "Luca 21,34-36",
+   "ref": "Luca 10,21-24",
    "cls": "lat",
    "link": {
-    "url": "https://www.bibbiaedu.it/CEI2008/nt/Lc/21/?sel=21,34-36",
+    "url": "https://www.bibbiaedu.it/CEI2008/nt/Lc/10/?sel=10,21-24",
     "title": "Leggi la Bibbia CEI 2008 (BibbiaEdu)"
    },
    "v": [
-    "«Badate a voi stessi, perché i vostri cuori non siano appesantiti da crapula, ubriachezza e affanni della vita, e quel giorno non vi sorprenda d’un tratto;",
-    "come un laccio, infatti, esso verrà su tutti quelli che abitano sulla faccia di tutta la terra.",
-    "Vegliate dunque in ogni tempo pregando, per essere ritenuti degni di sfuggire a tutte queste cose che stanno per accadere e di stare davanti al Figlio dell’uomo»."
+    "In quella stessa ora Gesù esultò nello spirito e disse: «Ti lodo, Padre, Signore del cielo e della terra, perché hai nascosto queste cose ai sapienti e agli intelligenti e le hai svelate ai piccoli. Sì, Padre, perché tale è stato il tuo beneplacito».",
+    "E, rivolto ai discepoli, disse: «Tutto mi è stato consegnato dal Padre mio; e nessuno conosce chi è il Figlio se non il Padre, né chi è il Padre se non il Figlio e colui al quale il Figlio voglia svelarlo».",
+    "E, voltatosi verso i discepoli, disse in disparte: «Beati gli occhi che vedono ciò che voi vedete!",
+    "Vi dico infatti che molti profeti e re vollero vedere ciò che voi vedete, e non lo videro, e udire ciò che udite, e non lo udirono»."
    ]
   },
   "es": {
    "tab": "Español",
-   "ref": "Lucas 21,34-36",
+   "ref": "Lucas 10,21-24",
    "cls": "lat",
    "link": {
     "url": "https://www.conferenciaepiscopal.es/biblia/",
     "title": "Leer la Sagrada Biblia (CEE)"
    },
    "v": [
-    "«Mirad por vosotros mismos, no sea que vuestros corazones se carguen de glotonería, embriaguez y preocupaciones de la vida, y aquel día caiga de improviso sobre vosotros;",
-    "porque como un lazo vendrá sobre todos los que habitan sobre la faz de toda la tierra.",
-    "Velad, pues, en todo tiempo orando, para que seáis tenidos por dignos de escapar de todo lo que ha de suceder y de estar en pie delante del Hijo del hombre»."
+    "En aquella misma hora Jesús se llenó de júbilo en el espíritu y dijo: «Te alabo, Padre, Señor del cielo y de la tierra, porque escondiste estas cosas a los sabios y entendidos, y las descubriste a los pequeños. Sí, Padre, porque así fue de tu agrado».",
+    "Y, volviéndose hacia los discípulos, dijo: «Todo me ha sido entregado por mi Padre; y nadie conoce quién es el Hijo sino el Padre, ni quién es el Padre sino el Hijo y aquel a quien el Hijo quiera descubrírselo».",
+    "Y, volviéndose hacia los discípulos, les dijo aparte: «¡Dichosos los ojos que ven lo que vosotros veis!",
+    "Porque os digo que muchos profetas y reyes quisieron ver lo que vosotros veis, y no lo vieron; y oír lo que oís, y no lo oyeron»."
    ]
   },
   "ru": {
    "tab": "Русский",
-   "ref": "От Луки 21:34–36",
+   "ref": "От Луки 10:21–24",
    "cls": "lat",
    "link": {
-    "url": "https://azbyka.org/biblia/?Lk.21:34-36",
+    "url": "https://azbyka.org/biblia/?Lk.10:21-24",
     "title": "Синодальный перевод (azbyka)"
    },
    "v": [
-    "Смотрите же за собою, чтобы сердца ваши не отягчались объядением и пьянством и заботами житейскими, и чтобы день тот не постиг вас внезапно,",
-    "ибо он, как сеть, найдёт на всех живущих по всему лицу земному;",
-    "итак бодрствуйте на всякое время и молитесь, да сподобитесь избежать всех сих будущих бедствий и предстать пред Сына Человеческого."
+    "В тот час возрадовался духом Иисус и сказал: славлю Тебя, Отче, Господи неба и земли, что Ты утаил сие от мудрых и разумных и открыл младенцам. Ей, Отче! ибо таково было Твоё благоволение.",
+    "И, обратившись к ученикам, сказал: всё предано Мне Отцом Моим; и кто есть Сын, не знает никто, кроме Отца, и кто есть Отец, не знает никто, кроме Сына, и кому Сын хочет открыть.",
+    "И, обратившись к ученикам, сказал им особо: блаженны очи, видящие то, что вы видите!",
+    "ибо сказываю вам, что многие пророки и цари желали видеть, что вы видите, и не видели, и слышать, что вы слышите, и не слышали."
    ]
   },
   "ar": {
    "tab": "العربية",
-   "ref": "لوقا ٢١: ٣٤–٣٦",
+   "ref": "لوقا ١٠: ٢١–٢٤",
    "cls": "ar",
    "rtl": 1,
    "digits": "٠١٢٣٤٥٦٧٨٩",
    "link": {
-    "url": "https://www.bibleserver.com/NAV/Lukas21%2C34-36",
+    "url": "https://www.bibleserver.com/NAV/Lukas10%2C21-24",
     "title": "اقرأ في كتاب الحياة (bibleserver)"
    },
    "v": [
-    "فاحترزوا لأنفسكم لئلا تثقل قلوبكم في خمار وسكر وهموم الحياة، فيصادفكم ذلك اليوم بغتة.",
-    "لأنه كالفخ يأتي على جميع الجالسين على وجه كل الأرض.",
-    "اسهروا إذا وتضرعوا في كل حين، لكي تحسبوا أهلا للنجاة من جميع هذا المزمع أن يكون، وتقفوا قدام ابن الإنسان."
+    "وفي تلك الساعة تهلل يسوع بالروح وقال: أحمدك أيها الآب رب السماء والأرض، لأنك أخفيت هذه عن الحكماء والفهماء وأعلنتها للأطفال. نعم أيها الآب، لأن هكذا صارت المسرة أمامك.",
+    "والتفت إلى تلاميذه وقال: كل شيء قد دفع إلي من أبي. وليس أحد يعرف من هو الابن إلا الآب، ولا من هو الآب إلا الابن، ومن أراد الابن أن يعلن له.",
+    "والتفت إلى تلاميذه على انفراد وقال: طوبى للعيون التي تنظر ما تنظرونه!",
+    "لأني أقول لكم: إن أنبياء كثيرين وملوكا أرادوا أن ينظروا ما أنتم تنظرون ولم ينظروا، وأن يسمعوا ما أنتم تسمعون ولم يسمعوا."
    ]
   },
   "fa": {
    "tab": "فارسی",
-   "ref": "لوقا ۲۱: ۳۴–۳۶",
+   "ref": "لوقا ۱۰: ۲۱–۲۴",
    "cls": "fa",
    "rtl": 1,
    "digits": "۰۱۲۳۴۵۶۷۸۹",
    "link": {
-    "url": "https://www.bibleserver.com/PCB/Lukas21%2C34-36",
+    "url": "https://www.bibleserver.com/PCB/Lukas10%2C21-24",
     "title": "خواندن در ترجمهٔ معاصر (bibleserver)"
    },
    "v": [
-    "«پَس مُراقِب باشید که بازگَشتِ ناگَهانیِ مَن، شُما را غافِلگیر نَکُنَد!",
-    "نَگُذارید پُرخوری، مِیگُساری و غَم و غُصّه‌هایِ زِندِگی شُما را مانَندِ سایِرِ مَردُمِ دُنیا بِخود مَشغول سازَند.",
-    "بَلکه هَر لَحظه چَشم بِراهِ مَن باشید و هَمیشه دُعا کُنید تا دَر صورَتِ اِمکان بِدونِ بَرخورد با این رویدادهایِ وَحشَتناک، بِه حُضورِ مَن بِرِسید.»"
+    "آنگاه دِلِ عیسی سَرشار اَز شادیِ روحِ خُدا شُد و گُفت: «اِی پِدَر، اِی مالِکِ آسمان و زَمین، تو را سِپاس می‌گویَم کِه این اُمور را اَز اَشخاصِ مُتَفَکِّر و دانایِ این جَهان پِنهان کَردی و بَرایِ کَسانی آشکار ساختی کِه با سادِگی، هَمچون کودَکان بِه تو ایمان دارَند. بَلی، اِی پِدَر، تو را شُکر می‌کُنَم، چون خواستِ تو چُنین بود.»",
+    "سِپَس بِه شاگِردانِ خود گُفت: «پِدَرَم، خُدا، هَمِه چیز را دَر اِختیارِ مَن قَرار داده اَست. پِسَر را هیچکَس نِمی‌شِناسَد بِغِیر اَز پِدَر، و پِدَر را نیز کَسی بِراستی نِمی‌شِناسَد، مَگَر پِسَر و آنانی کِه اَز طَریقِ پِسَر او را بِشِناسَند.»",
+    "سِپَس دَر تَنهایی، بِه آن دَوازدَه شاگِرد فَرمود: «خوشابِحالِ شُما کِه این چیزها را می‌بینید!",
+    "چون پَیامبَران و پادشاهانِ زیادی دَر روزگارانِ گُذَشته، آرِزو داشتَند کِه آنچه شُما می‌بینید و می‌شِنَوید، بِبینَند و بِشِنَوَند!»"
    ]
   },
   "la": {
    "tab": "Latina",
-   "ref": "Secundum Lucam 21,34-36",
+   "ref": "Secundum Lucam 10,21-24",
    "cls": "lat",
    "link": {
-    "url": "https://lueur.org/bible/luc21/KJV,TR1550,VULC",
+    "url": "https://lueur.org/bible/luc10/KJV,TR1550,VULC",
     "title": "Vulgata Clementina (lueur.org)"
    },
    "v": [
-    "Attendite autem vobis, ne forte graventur corda vestra in crapula, et ebrietate, et curis hujus vitæ, et superveniat in vos repentina dies illa:",
-    "tamquam laqueus enim superveniet in omnes qui sedent super faciem omnis terræ.",
-    "Vigilate itaque, omni tempore orantes, ut digni habeamini fugere ista omnia quæ futura sunt, et stare ante Filium hominis."
+    "In ipsa hora exsultavit Spiritu Sancto, et dixit: Confiteor tibi Pater, Domine cæli et terræ, quod abscondisti hæc a sapientibus, et prudentibus, et revelasti ea parvulis. Etiam Pater: quoniam sic placuit ante te.",
+    "Omnia mihi tradita sunt a Patre meo. Et nemo scit quis sit Filius, nisi Pater: et quis sit Pater, nisi Filius, et cui voluerit Filius revelare.",
+    "Et conversus ad discipulos suos, dixit: Beati oculi qui vident quæ vos videtis.",
+    "Dico enim vobis, quod multi prophetæ et reges voluerunt videre quæ vos videtis, et non viderunt: et audire quæ auditis, et non audierunt."
    ]
   },
   "grc": {
    "tab": "Ἑλληνικά",
-   "ref": "Κατὰ Λουκᾶν 21,34–36",
+   "ref": "Κατὰ Λουκᾶν 10,21–24",
    "cls": "lat",
    "link": {
-    "url": "https://lueur.org/bible/luc21/KJV,TR1550,VULC",
+    "url": "https://lueur.org/bible/luc10/KJV,TR1550,VULC",
     "title": "Textus Receptus 1550 (lueur.org)"
    },
    "v": [
-    "Προσέχετε δὲ ἑαυτοῖς μήποτε βαρυνθῶσιν ὑμῶν αἱ καρδίαι ἐν κραιπάλῃ καὶ μέθῃ καὶ μερίμναις βιωτικαῖς, καὶ αἰφνίδιος ἐφ᾽ ὑμᾶς ἐπιστῇ ἡ ἡμέρα ἐκείνη·",
-    "ὡς παγὶς γὰρ ἐπελεύσεται ἐπὶ πάντας τοὺς καθημένους ἐπὶ πρόσωπον πάσης τῆς γῆς.",
-    "Ἀγρυπνεῖτε οὖν ἐν παντὶ καιρῷ δεόμενοι, ἵνα καταξιωθῆτε ἐκφυγεῖν ταῦτα πάντα τὰ μέλλοντα γίνεσθαι, καὶ σταθῆναι ἔμπροσθεν τοῦ υἱοῦ τοῦ ἀνθρώπου."
+    "Ἐν αὐτῇ τῇ ὥρᾳ ἠγαλλιάσατο τῷ πνεύματι ὁ Ἰησοῦς, καὶ εἶπεν· Ἐξομολογοῦμαί σοι, πάτερ, κύριε τοῦ οὐρανοῦ καὶ τῆς γῆς, ὅτι ἀπέκρυψας ταῦτα ἀπὸ σοφῶν καὶ συνετῶν, καὶ ἀπεκάλυψας αὐτὰ νηπίοις· ναί, ὁ πατήρ, ὅτι οὕτως ἐγένετο εὐδοκία ἔμπροσθέν σου.",
+    "Καὶ στραφεὶς πρὸς τοὺς μαθητὰς εἶπε· Πάντα παρεδόθη μοι ὑπὸ τοῦ πατρός μου· καὶ οὐδεὶς γινώσκει τίς ἐστιν ὁ υἱός, εἰ μὴ ὁ πατήρ, καὶ τίς ἐστιν ὁ πατήρ, εἰ μὴ ὁ υἱός, καὶ ᾧ ἐὰν βούληται ὁ υἱὸς ἀποκαλύψαι.",
+    "Καὶ στραφεὶς πρὸς τοὺς μαθητὰς κατ᾽ ἰδίαν εἶπε· Μακάριοι οἱ ὀφθαλμοὶ οἱ βλέποντες ἃ βλέπετε.",
+    "Λέγω γὰρ ὑμῖν, ὅτι πολλοὶ προφῆται καὶ βασιλεῖς ἠθέλησαν ἰδεῖν ἃ ὑμεῖς βλέπετε, καὶ οὐκ εἶδον· καὶ ἀκοῦσαι ἃ ἀκούετε, καὶ οὐκ ἤκουσαν."
    ]
   },
   "syc": {
    "tab": "ܣܘܪܝܝܐ",
-   "ref": "ܠܘܩܐ ܟܐ: ܠܕ–ܠܘ",
+   "ref": "ܠܘܩܐ ܝ: ܟܐ–ܟܕ",
    "cls": "syc",
    "rtl": 1,
    "link": {
-    "url": "https://mail.biblehub.com/aramaic-english/pdf/Luke_21.pdf",
+    "url": "https://mail.biblehub.com/aramaic-english/pdf/Luke_10.pdf",
     "title": "Peschitta (biblehub)"
    },
    "nums": [
-    "ܠܕ",
-    "ܠܗ",
-    "ܠܘ"
+    "ܟܐ",
+    "ܟܒ",
+    "ܟܓ",
+    "ܟܕ"
    ],
    "v": [
-    "ܐܶܙܕܰܗܰܪܘ ܕܶܝܢ ܒܢܰܦܫܟܽܘܢ ܕܠܳܐ ܡܬܽܘܡ ܢܶܐܩܪܽܘܢ ܠܶܒܘܳܬܟܽܘܢ ܒܰܐܣܽܘܛܽܘܬܳܐ ܘܰܒܪܰܘܝܽܘܬܳܐ ܘܰܒܨܰܦܬܳܐ ܕܥܳܠܡܳܐ ܘܡܶܢ ܫܶܠܝܳܐ ܢܶܐܬܶܐ ܥܠܰܝܟܽܘܢ ܝܰܘܡܳܐ ܗܰܘ܂",
-    "ܐܰܝܟ ܨܰܦܚܬܳܐ ܓܶܝܪ ܢܶܨܦܰܚ ܥܰܠ ܟܽܠܗܽܘܢ ܐܰܝܠܶܝܢ ܕܝܳܬܒܺܝܢ ܥܰܠ ܐܰܦܰܝܗ ܕܟܽܠܳܗ ܐܰܪܥܳܐ܂",
-    "ܗܘܰܘ ܗܳܟܺܝܠ ܫܳܗܪܺܝܢ ܒܟܽܠܙܒܰܢ ܘܡܨܰܠܶܝܢ ܕܬܶܫܘܽܘܢ ܠܡܶܥܪܰܩ ܡܶܢ ܗܳܠܶܝܢ ܕܰܥܬܺܝܕܳܢ ܠܡܶܗܘܳܐ ܘܬܩܽܘܡܽܘܢ ܩܕܳܡ ܒܪܶܗ ܕܰܐܢܳܫܳܐ܂"
+    "ܒܳܗ ܒܫܳܥܬܳܐ ܪܰܘܶܙ ܝܶܫܽܘܥ ܒܪܽܘܚܳܐ ܕܩܽܘܕܫܳܐ ܘܶܐܡܰܪ ܡܰܘܕܶܐ ܐܶܢܳܐ ܠܳܟ ܐܳܒܝ ܡܳܪܳܐ ܕܰܫܡܰܝܳܐ ܘܕܰܐܪܥܳܐ ܕܰܟܣܺܝܬ ܗܳܠܶܝܢ ܡܶܢ ܚܰܟܺܝܡܶܐ ܘܡܶܢ ܣܰܟܽܘܠܬܳܢܶܐ ܘܓܰܠܺܝܬ ܐܶܢܶܝܢ ܠܝܰܠܽܘܕܶܐ ܐܺܝܢ ܐܳܒܝ ܕܗܳܟܰܢܳܐ ܗܘܳܐ ܨܶܒܝܳܢܳܐ ܩܕܳܡܰܝܟ܂",
+    "ܘܶܐܬܦܢܺܝ ܠܘܳܬ ܬܰܠܡܺܝܕܰܘܗܝ ܘܶܐܡܰܪ ܠܗܽܘܢ ܟܽܠ ܡܶܕܶܡ ܐܶܫܬܰܠܰܡ ܠܺܝ ܡܶܢ ܐܳܒܝ ܘܠܳܐ ܐܢܳܫ ܝܳܕܰܥ ܡܰܢܽܘ ܒܪܳܐ ܐܶܠܳܐ ܐܶܢ ܐܰܒܳܐ ܘܡܰܢܽܘ ܐܰܒܳܐ ܐܶܠܳܐ ܐܶܢ ܒܪܳܐ ܘܰܠܡܰܢ ܕܨܳܒܶܐ ܒܪܳܐ ܕܢܶܓܠܶܐ܂",
+    "ܘܶܐܬܦܢܺܝ ܠܘܳܬ ܬܰܠܡܺܝܕܰܘܗܝ ܒܰܠܚܽܘܕܰܝܗܽܘܢ ܘܶܐܡܰܪ ܛܽܘܒܰܝܗܶܝܢ ܠܥܰܝܢܶܐ ܕܚܳܙܝܳܢ ܡܶܕܶܡ ܕܚܳܙܶܝܬܽܘܢ܂",
+    "ܐܳܡܰܪ ܐܶܢܳܐ ܠܟܽܘܢ ܓܶܝܪ ܕܣܰܓܺܝܐܶܐ ܢܒܺܝܶܐ ܘܡܰܠܟܶܐ ܐܶܣܬܰܟܺܝܘ ܠܡܶܚܙܳܐ ܡܶܕܶܡ ܕܚܳܙܶܝܬܽܘܢ ܘܠܳܐ ܚܙܰܘ ܘܠܡܶܫܡܰܥ ܡܶܕܶܡ ܕܫܳܡܥܺܝܬܽܘܢ ܘܠܳܐ ܫܡܰܥܘ܂"
    ]
   }
  },
  "dict": {
   "ru": {
-   "смотрите": [
-    "seht, gebt Acht",
-    "Imperativ 2. Pl.; смотреть за собою = auf sich achtgeben",
+   "в": [
+    "in, zu",
+    "Präposition (mit Akk.: zu jener Stunde)",
+    "",
+    []
+   ],
+   "тот": [
+    "jenen",
+    "Akk. Sg. m. von тот",
+    "",
+    [
+     [
+      "Nominativ",
+      "тот"
+     ]
+    ]
+   ],
+   "час": [
+    "Stunde",
+    "Akk. Sg.; в тот час = in jener Stunde",
+    "",
+    [
+     [
+      "Nominativ",
+      "час"
+     ]
+    ]
+   ],
+   "возрадовался": [
+    "frohlockte, freute sich",
+    "Präteritum m. Sg. reflexiv",
     "",
     [
      [
       "Infinitiv unvollendet",
-      "смотреть"
+      "радоваться"
      ],
      [
       "Infinitiv vollendet",
-      "посмотреть"
+      "возрадоваться"
      ]
     ]
    ],
-   "же": [
-    "aber, also",
-    "verstärkende Partikel",
-    "",
-    []
-   ],
-   "за": [
-    "auf, nach",
-    "Präposition mit Instrumental: смотреть за = achten auf",
-    "",
-    []
-   ],
-   "собою": [
-    "euch selbst",
-    "Instr. des Reflexivpronomens (Langform von собой)",
+   "духом": [
+    "im Geist",
+    "Instr. Sg.",
     "",
     [
      [
       "Nominativ",
-      "себя (kein Nominativ)"
+      "дух"
      ]
     ]
    ],
-   "чтобы": [
-    "damit, dass",
-    "Konjunktion",
-    "",
-    []
-   ],
-   "сердца": [
-    "die Herzen",
-    "Nom. Pl.",
+   "иисус": [
+    "Jesus",
+    "Eigenname, Nom.",
     "",
     [
      [
       "Nominativ",
-      "сердце"
-     ]
-    ]
-   ],
-   "ваши": [
-    "eure",
-    "Nom. Pl. von ваш",
-    "",
-    [
-     [
-      "Nominativ",
-      "ваш"
-     ]
-    ]
-   ],
-   "не": [
-    "nicht",
-    "Verneinung",
-    "",
-    []
-   ],
-   "отягчались": [
-    "beschwert würden",
-    "Präteritum Pl. reflexiv nach чтобы; kirchensprachlich für отягощались",
-    "",
-    [
-     [
-      "Infinitiv unvollendet",
-      "отягчаться"
-     ],
-     [
-      "Infinitiv vollendet",
-      "отягчиться"
-     ]
-    ]
-   ],
-   "объядением": [
-    "durch Völlerei",
-    "Instr. Sg.; kirchensprachlich für обжорство",
-    "",
-    [
-     [
-      "Nominativ",
-      "объядение"
+      "Иисус"
      ]
     ]
    ],
@@ -291,90 +271,191 @@
     "",
     []
    ],
-   "пьянством": [
-    "(durch) Trunkenheit",
-    "Instr. Sg.",
-    "",
-    [
-     [
-      "Nominativ",
-      "пьянство"
-     ]
-    ]
-   ],
-   "заботами": [
-    "(durch) Sorgen",
-    "Instr. Pl.",
-    "",
-    [
-     [
-      "Nominativ",
-      "забота"
-     ]
-    ]
-   ],
-   "житейскими": [
-    "des Alltags, irdischen",
-    "Instr. Pl. von житейский",
-    "",
-    [
-     [
-      "Nominativ",
-      "житейский"
-     ]
-    ]
-   ],
-   "день": [
-    "der Tag",
-    "Nom. Sg.",
-    "",
-    [
-     [
-      "Nominativ",
-      "день"
-     ]
-    ]
-   ],
-   "тот": [
-    "jener",
-    "Demonstrativpronomen, Nom. m. Sg.",
-    "",
-    [
-     [
-      "Nominativ",
-      "тот"
-     ]
-    ]
-   ],
-   "постиг": [
-    "(nicht) ereile",
-    "Präteritum m. Sg. nach чтобы",
+   "сказал": [
+    "sagte",
+    "Präteritum m. Sg.",
     "",
     [
      [
       "Infinitiv unvollendet",
-      "постигать"
+      "говорить"
      ],
      [
       "Infinitiv vollendet",
-      "постигнуть / постичь"
+      "сказать"
      ]
     ]
    ],
-   "вас": [
-    "euch",
-    "Akk. von вы",
+   "славлю": [
+    "ich preise",
+    "Präsens 1. Sg.",
+    "",
+    [
+     [
+      "Infinitiv unvollendet",
+      "славить"
+     ],
+     [
+      "Infinitiv vollendet",
+      "прославить"
+     ]
+    ]
+   ],
+   "тебя": [
+    "dich",
+    "Akk. von ты",
     "",
     [
      [
       "Nominativ",
-      "вы"
+      "ты"
      ]
     ]
    ],
-   "внезапно": [
-    "plötzlich",
-    "Adverb",
+   "отче": [
+    "Vater!",
+    "kirchensprachlicher Vokativ von отец",
+    "",
+    [
+     [
+      "Nominativ",
+      "отец"
+     ]
+    ]
+   ],
+   "господи": [
+    "Herr!",
+    "kirchensprachlicher Vokativ von Господь",
+    "",
+    [
+     [
+      "Nominativ",
+      "Господь"
+     ]
+    ]
+   ],
+   "неба": [
+    "des Himmels",
+    "Gen. Sg.",
+    "",
+    [
+     [
+      "Nominativ",
+      "небо"
+     ]
+    ]
+   ],
+   "земли": [
+    "der Erde",
+    "Gen. Sg.",
+    "",
+    [
+     [
+      "Nominativ",
+      "земля"
+     ]
+    ]
+   ],
+   "что": [
+    "dass; was",
+    "Konjunktion bzw. Relativpronomen",
+    "",
+    []
+   ],
+   "ты": [
+    "du",
+    "Personalpronomen, Nom.",
+    "",
+    [
+     [
+      "Nominativ",
+      "ты"
+     ]
+    ]
+   ],
+   "утаил": [
+    "verborgen hast",
+    "Präteritum m. Sg.",
+    "",
+    [
+     [
+      "Infinitiv unvollendet",
+      "утаивать"
+     ],
+     [
+      "Infinitiv vollendet",
+      "утаить"
+     ]
+    ]
+   ],
+   "сие": [
+    "dies",
+    "kirchensprachlich: Akk. Sg. n. von сей (= это)",
+    "",
+    [
+     [
+      "Nominativ",
+      "сей"
+     ]
+    ]
+   ],
+   "от": [
+    "vor, von",
+    "Präposition mit Gen.",
+    "",
+    []
+   ],
+   "мудрых": [
+    "(den) Weisen",
+    "Gen. Pl. von мудрый, substantiviert",
+    "",
+    [
+     [
+      "Nominativ",
+      "мудрый"
+     ]
+    ]
+   ],
+   "разумных": [
+    "(den) Verständigen",
+    "Gen. Pl. von разумный, substantiviert",
+    "",
+    [
+     [
+      "Nominativ",
+      "разумный"
+     ]
+    ]
+   ],
+   "открыл": [
+    "offenbart hast",
+    "Präteritum m. Sg.",
+    "",
+    [
+     [
+      "Infinitiv unvollendet",
+      "открывать"
+     ],
+     [
+      "Infinitiv vollendet",
+      "открыть"
+     ]
+    ]
+   ],
+   "младенцам": [
+    "den Unmündigen, kleinen Kindern",
+    "Dat. Pl.",
+    "",
+    [
+     [
+      "Nominativ",
+      "младенец"
+     ]
+    ]
+   ],
+   "ей": [
+    "ja, wahrlich",
+    "kirchensprachliche Bekräftigung (= да)",
     "",
     []
    ],
@@ -384,134 +465,25 @@
     "",
     []
    ],
-   "он": [
-    "er (jener Tag)",
-    "Personalpronomen",
+   "таково": [
+    "so, derart",
+    "Kurzform n. von таковой",
     "",
     [
      [
       "Nominativ",
-      "он"
+      "таковой"
      ]
     ]
    ],
-   "как": [
-    "wie",
-    "Vergleichspartikel",
-    "",
-    []
-   ],
-   "сеть": [
-    "ein Netz, eine Schlinge",
-    "Nom. Sg.",
-    "",
-    [
-     [
-      "Nominativ",
-      "сеть"
-     ]
-    ]
-   ],
-   "найдёт": [
-    "wird kommen (über)",
-    "Futur 3. Sg.; найти на = über jemanden kommen",
+   "было": [
+    "war",
+    "Präteritum n. Sg.",
     "",
     [
      [
       "Infinitiv unvollendet",
-      "находить"
-     ],
-     [
-      "Infinitiv vollendet",
-      "найти"
-     ]
-    ]
-   ],
-   "на": [
-    "auf, über",
-    "Präposition mit Akk.",
-    "",
-    []
-   ],
-   "всех": [
-    "alle",
-    "Akk. Pl. von весь",
-    "",
-    [
-     [
-      "Nominativ",
-      "весь"
-     ]
-    ]
-   ],
-   "живущих": [
-    "die wohnen(den)",
-    "Partizip Präsens Akt., Akk. Pl.",
-    "",
-    [
-     [
-      "Infinitiv unvollendet",
-      "жить"
-     ],
-     [
-      "Infinitiv vollendet",
-      "прожить"
-     ]
-    ]
-   ],
-   "по": [
-    "über ... hin, auf",
-    "Präposition mit Dativ",
-    "",
-    []
-   ],
-   "всему": [
-    "ganzen",
-    "Dat. Sg. n. von весь",
-    "",
-    [
-     [
-      "Nominativ",
-      "весь"
-     ]
-    ]
-   ],
-   "лицу": [
-    "Angesicht, Fläche",
-    "Dat. Sg.; по лицу земному = auf dem Erdboden",
-    "",
-    [
-     [
-      "Nominativ",
-      "лицо"
-     ]
-    ]
-   ],
-   "земному": [
-    "der Erde, irdischen",
-    "Dat. Sg. n. von земной",
-    "",
-    [
-     [
-      "Nominativ",
-      "земной"
-     ]
-    ]
-   ],
-   "итак": [
-    "also",
-    "Konjunktion",
-    "",
-    []
-   ],
-   "бодрствуйте": [
-    "wacht",
-    "Imperativ 2. Pl.",
-    "",
-    [
-     [
-      "Infinitiv unvollendet",
-      "бодрствовать"
+      "быть"
      ],
      [
       "Infinitiv vollendet",
@@ -519,136 +491,148 @@
      ]
     ]
    ],
-   "всякое": [
-    "jede",
-    "Akk. Sg. n. von всякий; на всякое время = allezeit",
+   "твоё": [
+    "dein",
+    "Nom. Sg. n. von твой",
     "",
     [
      [
       "Nominativ",
-      "всякий"
+      "твой"
      ]
     ]
    ],
-   "время": [
-    "Zeit",
-    "Akk. Sg.",
+   "благоволение": [
+    "Wohlgefallen",
+    "Nom. Sg.",
     "",
     [
      [
       "Nominativ",
-      "время"
+      "благоволение"
      ]
     ]
    ],
-   "молитесь": [
-    "betet",
-    "Imperativ 2. Pl.",
+   "обратившись": [
+    "sich zuwendend",
+    "Adverbialpartizip vollendet",
     "",
     [
      [
       "Infinitiv unvollendet",
-      "молиться"
+      "обращаться"
      ],
      [
       "Infinitiv vollendet",
-      "помолиться"
+      "обратиться"
      ]
     ]
    ],
-   "да": [
-    "damit",
-    "kirchensprachlich: да + Verb = damit, auf dass",
+   "к": [
+    "zu",
+    "Präposition mit Dativ",
     "",
     []
    ],
-   "сподобитесь": [
-    "(ihr) gewürdigt werdet",
-    "Futur 2. Pl.; kirchensprachlich",
-    "",
-    [
-     [
-      "Infinitiv unvollendet",
-      "сподобляться"
-     ],
-     [
-      "Infinitiv vollendet",
-      "сподобиться"
-     ]
-    ]
-   ],
-   "избежать": [
-    "zu entrinnen",
-    "Infinitiv vollendet; mit Genitiv",
-    "",
-    [
-     [
-      "Infinitiv unvollendet",
-      "избегать"
-     ],
-     [
-      "Infinitiv vollendet",
-      "избежать"
-     ]
-    ]
-   ],
-   "сих": [
-    "dieser",
-    "kirchensprachlich: Gen. Pl. von сей (= этот)",
+   "ученикам": [
+    "den Jüngern",
+    "Dat. Pl.",
     "",
     [
      [
       "Nominativ",
-      "сей"
+      "ученик"
      ]
     ]
    ],
-   "будущих": [
-    "künftigen",
-    "Gen. Pl. von будущий",
+   "всё": [
+    "alles",
+    "Nom. Sg. n. von весь",
     "",
     [
      [
       "Nominativ",
-      "будущий"
+      "весь"
      ]
     ]
    ],
-   "бедствий": [
-    "Nöte, Katastrophen",
-    "Gen. Pl.",
-    "",
-    [
-     [
-      "Nominativ",
-      "бедствие"
-     ]
-    ]
-   ],
-   "предстать": [
-    "hinzutreten, zu stehen (vor)",
-    "Infinitiv vollendet",
+   "предано": [
+    "übergeben",
+    "Kurzpartizip Passiv n. Sg.",
     "",
     [
      [
       "Infinitiv unvollendet",
-      "предстоять / представать"
+      "предавать"
      ],
      [
       "Infinitiv vollendet",
-      "предстать"
+      "предать"
      ]
     ]
    ],
-   "пред": [
-    "vor",
-    "kirchensprachlich für перед",
+   "мне": [
+    "mir",
+    "Dat. von я",
     "",
-    []
+    [
+     [
+      "Nominativ",
+      "я"
+     ]
+    ]
    ],
-   "сына": [
-    "den Sohn",
-    "Akk. Sg. (belebt)",
+   "отцом": [
+    "vom Vater",
+    "Instr. Sg. (Urheber beim Passiv)",
+    "",
+    [
+     [
+      "Nominativ",
+      "отец"
+     ]
+    ]
+   ],
+   "моим": [
+    "meinem",
+    "Instr. Sg. m. von мой",
+    "",
+    [
+     [
+      "Nominativ",
+      "мой"
+     ]
+    ]
+   ],
+   "кто": [
+    "wer",
+    "Fragepronomen",
+    "",
+    [
+     [
+      "Nominativ",
+      "кто"
+     ]
+    ]
+   ],
+   "есть": [
+    "ist",
+    "Präsens 3. Sg. von быть (sonst meist weggelassen)",
+    "",
+    [
+     [
+      "Infinitiv unvollendet",
+      "быть"
+     ],
+     [
+      "Infinitiv vollendet",
+      "—"
+     ]
+    ]
+   ],
+   "сын": [
+    "der Sohn",
+    "Nom. Sg.",
     "",
     [
      [
@@ -657,354 +641,540 @@
      ]
     ]
    ],
-   "человеческого": [
-    "des Menschen",
-    "Gen./Akk. Sg. m. von человеческий; Сын Человеческий = Menschensohn",
+   "не": [
+    "nicht",
+    "Verneinung",
+    "",
+    []
+   ],
+   "знает": [
+    "kennt, weiss",
+    "Präsens 3. Sg.",
+    "",
+    [
+     [
+      "Infinitiv unvollendet",
+      "знать"
+     ],
+     [
+      "Infinitiv vollendet",
+      "узнать"
+     ]
+    ]
+   ],
+   "никто": [
+    "niemand",
+    "Pronomen, mit не",
     "",
     [
      [
       "Nominativ",
-      "человеческий"
+      "никто"
+     ]
+    ]
+   ],
+   "кроме": [
+    "ausser",
+    "Präposition mit Gen.",
+    "",
+    []
+   ],
+   "отца": [
+    "(des) Vater(s)",
+    "Gen. Sg. nach кроме",
+    "",
+    [
+     [
+      "Nominativ",
+      "отец"
+     ]
+    ]
+   ],
+   "отец": [
+    "der Vater",
+    "Nom. Sg.",
+    "",
+    [
+     [
+      "Nominativ",
+      "отец"
+     ]
+    ]
+   ],
+   "сына": [
+    "(des) Sohn(es)",
+    "Gen. Sg. nach кроме",
+    "",
+    [
+     [
+      "Nominativ",
+      "сын"
+     ]
+    ]
+   ],
+   "кому": [
+    "wem",
+    "Dat. von кто",
+    "",
+    [
+     [
+      "Nominativ",
+      "кто"
+     ]
+    ]
+   ],
+   "хочет": [
+    "(er) will",
+    "Präsens 3. Sg.",
+    "",
+    [
+     [
+      "Infinitiv unvollendet",
+      "хотеть"
+     ],
+     [
+      "Infinitiv vollendet",
+      "захотеть"
+     ]
+    ]
+   ],
+   "открыть": [
+    "offenbaren",
+    "Infinitiv vollendet",
+    "",
+    [
+     [
+      "Infinitiv unvollendet",
+      "открывать"
+     ],
+     [
+      "Infinitiv vollendet",
+      "открыть"
+     ]
+    ]
+   ],
+   "им": [
+    "ihnen",
+    "Dat. Pl. von они",
+    "",
+    [
+     [
+      "Nominativ",
+      "они"
+     ]
+    ]
+   ],
+   "особо": [
+    "besonders, abseits",
+    "Adverb",
+    "",
+    []
+   ],
+   "блаженны": [
+    "selig (sind)",
+    "Kurzform Pl. von блаженный",
+    "",
+    [
+     [
+      "Nominativ",
+      "блаженный"
+     ]
+    ]
+   ],
+   "очи": [
+    "die Augen",
+    "kirchensprachlich: Nom. Pl. von око (= глаза)",
+    "",
+    [
+     [
+      "Nominativ",
+      "око"
+     ]
+    ]
+   ],
+   "видящие": [
+    "die sehen(den)",
+    "Partizip Präsens Aktiv, Nom. Pl.",
+    "",
+    [
+     [
+      "Infinitiv unvollendet",
+      "видеть"
+     ],
+     [
+      "Infinitiv vollendet",
+      "увидеть"
+     ]
+    ]
+   ],
+   "то": [
+    "das",
+    "Akk. Sg. n. von тот",
+    "",
+    [
+     [
+      "Nominativ",
+      "тот"
+     ]
+    ]
+   ],
+   "вы": [
+    "ihr",
+    "Personalpronomen, Nom. Pl.",
+    "",
+    [
+     [
+      "Nominativ",
+      "вы"
+     ]
+    ]
+   ],
+   "видите": [
+    "(ihr) seht",
+    "Präsens 2. Pl.",
+    "",
+    [
+     [
+      "Infinitiv unvollendet",
+      "видеть"
+     ],
+     [
+      "Infinitiv vollendet",
+      "увидеть"
+     ]
+    ]
+   ],
+   "сказываю": [
+    "ich sage",
+    "Präsens 1. Sg.; altertümlich für говорю",
+    "",
+    [
+     [
+      "Infinitiv unvollendet",
+      "сказывать"
+     ],
+     [
+      "Infinitiv vollendet",
+      "сказать"
+     ]
+    ]
+   ],
+   "вам": [
+    "euch",
+    "Dat. von вы",
+    "",
+    [
+     [
+      "Nominativ",
+      "вы"
+     ]
+    ]
+   ],
+   "многие": [
+    "viele",
+    "Nom. Pl. von многий",
+    "",
+    [
+     [
+      "Nominativ",
+      "многий"
+     ]
+    ]
+   ],
+   "пророки": [
+    "Propheten",
+    "Nom. Pl.",
+    "",
+    [
+     [
+      "Nominativ",
+      "пророк"
+     ]
+    ]
+   ],
+   "цари": [
+    "Könige",
+    "Nom. Pl.",
+    "",
+    [
+     [
+      "Nominativ",
+      "царь"
+     ]
+    ]
+   ],
+   "желали": [
+    "wünschten",
+    "Präteritum Pl.",
+    "",
+    [
+     [
+      "Infinitiv unvollendet",
+      "желать"
+     ],
+     [
+      "Infinitiv vollendet",
+      "пожелать"
+     ]
+    ]
+   ],
+   "видеть": [
+    "sehen",
+    "Infinitiv unvollendet",
+    "",
+    [
+     [
+      "Infinitiv unvollendet",
+      "видеть"
+     ],
+     [
+      "Infinitiv vollendet",
+      "увидеть"
+     ]
+    ]
+   ],
+   "видели": [
+    "(sie) sahen",
+    "Präteritum Pl.",
+    "",
+    [
+     [
+      "Infinitiv unvollendet",
+      "видеть"
+     ],
+     [
+      "Infinitiv vollendet",
+      "увидеть"
+     ]
+    ]
+   ],
+   "слышать": [
+    "hören",
+    "Infinitiv unvollendet",
+    "",
+    [
+     [
+      "Infinitiv unvollendet",
+      "слышать"
+     ],
+     [
+      "Infinitiv vollendet",
+      "услышать"
+     ]
+    ]
+   ],
+   "слышите": [
+    "(ihr) hört",
+    "Präsens 2. Pl.",
+    "",
+    [
+     [
+      "Infinitiv unvollendet",
+      "слышать"
+     ],
+     [
+      "Infinitiv vollendet",
+      "услышать"
+     ]
+    ]
+   ],
+   "слышали": [
+    "(sie) hörten",
+    "Präteritum Pl.",
+    "",
+    [
+     [
+      "Infinitiv unvollendet",
+      "слышать"
+     ],
+     [
+      "Infinitiv vollendet",
+      "услышать"
      ]
     ]
    ]
   },
   "ar": {
-   "فاحترزوا": [
-    "so hütet euch",
-    "فـ = also; Imperativ m. Pl. VIII. Stamm; احترز لـ = sich in Acht nehmen",
-    "",
-    [
-     [
-      "Wurzel",
-      "حرز",
-      1
-     ],
-     [
-      "Bedeutung der Wurzel",
-      "bewahren, schützen"
-     ]
-    ]
-   ],
-   "لأنفسكم": [
-    "für euch selbst",
-    "لـ = für + أنفس (Seelen, selbst) + كم (euch)",
-    "",
-    [
-     [
-      "Wurzel",
-      "نفس",
-      1
-     ],
-     [
-      "Bedeutung der Wurzel",
-      "Seele, Atem"
-     ],
-     [
-      "Singular",
-      "نفس",
-      1
-     ]
-    ]
-   ],
-   "لئلا": [
-    "damit nicht",
-    "لـ + أن + لا",
+   "وفي": [
+    "in",
+    "و = und; في = in",
     "",
     []
    ],
-   "تثقل": [
-    "(sie) beschwert werden",
-    "Imperfekt Subjunktiv 3. f. Sg.",
-    "",
-    [
-     [
-      "Wurzel",
-      "ثقل",
-      1
-     ],
-     [
-      "Bedeutung der Wurzel",
-      "schwer sein"
-     ]
-    ]
-   ],
-   "قلوبكم": [
-    "eure Herzen",
-    "قلوب + كم (euer)",
-    "",
-    [
-     [
-      "Wurzel",
-      "قلب",
-      1
-     ],
-     [
-      "Bedeutung der Wurzel",
-      "Herz, umwenden"
-     ],
-     [
-      "Singular",
-      "قلب",
-      1
-     ]
-    ]
-   ],
-   "في": [
-    "in, durch",
-    "Präposition",
-    "",
-    []
-   ],
-   "خمار": [
-    "Rausch, Katerstimmung",
-    "Van Dyck: Rausch(nachwehen) des Weins",
-    "",
-    [
-     [
-      "Wurzel",
-      "خمر",
-      1
-     ],
-     [
-      "Bedeutung der Wurzel",
-      "Wein, bedecken"
-     ]
-    ]
-   ],
-   "وسكر": [
-    "Trunkenheit",
-    "و = und",
-    "",
-    [
-     [
-      "Wurzel",
-      "سكر",
-      1
-     ],
-     [
-      "Bedeutung der Wurzel",
-      "betrunken sein"
-     ]
-    ]
-   ],
-   "وهموم": [
-    "Sorgen",
-    "و = und; Pl.",
-    "",
-    [
-     [
-      "Wurzel",
-      "همم",
-      1
-     ],
-     [
-      "Bedeutung der Wurzel",
-      "sorgen, beabsichtigen"
-     ],
-     [
-      "Singular",
-      "هم",
-      1
-     ]
-    ]
-   ],
-   "الحياة": [
-    "des Lebens",
-    "ال = Artikel",
-    "",
-    [
-     [
-      "Wurzel",
-      "حيي",
-      1
-     ],
-     [
-      "Bedeutung der Wurzel",
-      "leben"
-     ]
-    ]
-   ],
-   "فيصادفكم": [
-    "(und) er überrascht euch",
-    "فـ = und so; Imperfekt 3. m. Sg. III. Stamm + كم (euch)",
-    "",
-    [
-     [
-      "Wurzel",
-      "صدف",
-      1
-     ],
-     [
-      "Bedeutung der Wurzel",
-      "begegnen, zufällig treffen"
-     ]
-    ]
-   ],
-   "ذلك": [
+   "تلك": [
     "jener",
-    "Demonstrativpronomen m.",
+    "Demonstrativpronomen f.",
     "",
     []
    ],
-   "اليوم": [
-    "der Tag",
+   "الساعة": [
+    "der Stunde",
     "ال = Artikel",
     "",
     [
      [
       "Wurzel",
-      "يوم",
+      "سوع",
       1
      ],
      [
       "Bedeutung der Wurzel",
-      "Tag"
+      "Stunde, Zeit"
      ],
      [
       "Plural",
-      "أيام",
+      "ساعات",
       1
      ]
     ]
    ],
-   "بغتة": [
-    "plötzlich",
-    "Adverbialer Akkusativ",
+   "تهلل": [
+    "(er) frohlockte",
+    "Perfekt 3. m. Sg. V. Stamm",
     "",
     [
      [
       "Wurzel",
-      "بغت",
+      "هلل",
       1
      ],
      [
       "Bedeutung der Wurzel",
-      "überraschen"
+      "jubeln, Neumond erscheinen"
      ]
     ]
    ],
-   "لأنه": [
-    "denn er",
-    "لأن = denn + ه (er)",
+   "يسوع": [
+    "Jesus",
+    "Eigenname",
     "",
     []
    ],
-   "كالفخ": [
-    "wie eine Falle",
-    "كـ = wie + ال + فخ",
+   "بالروح": [
+    "im Geist",
+    "بـ = in, durch + ال + روح",
     "",
     [
      [
       "Wurzel",
-      "فخخ",
+      "روح",
       1
      ],
      [
       "Bedeutung der Wurzel",
-      "Falle stellen"
+      "Geist, Wind"
      ],
      [
       "Plural",
-      "فخاخ",
+      "أرواح",
       1
      ]
     ]
    ],
-   "يأتي": [
-    "(er) kommt",
-    "Imperfekt 3. m. Sg.",
+   "وقال": [
+    "(er) sagte",
+    "و = und; Perfekt 3. m. Sg.",
     "",
     [
      [
       "Wurzel",
-      "أتي",
+      "قول",
       1
      ],
      [
       "Bedeutung der Wurzel",
-      "kommen"
+      "sagen"
      ]
     ]
    ],
-   "على": [
-    "auf, über",
-    "Präposition",
+   "أحمدك": [
+    "ich preise dich",
+    "Imperfekt 1. Sg. + ك (dich)",
+    "",
+    [
+     [
+      "Wurzel",
+      "حمد",
+      1
+     ],
+     [
+      "Bedeutung der Wurzel",
+      "loben, preisen"
+     ]
+    ]
+   ],
+   "أيها": [
+    "o (Anrede)",
+    "Vokativpartikel vor bestimmtem Nomen",
     "",
     []
    ],
-   "جميع": [
-    "alle",
-    "mit Genitiv",
+   "الآب": [
+    "der Vater",
+    "ال = Artikel; آب = Vater (christlich-arab. für Gott Vater)",
     "",
     [
      [
       "Wurzel",
-      "جمع",
+      "أبو",
       1
      ],
      [
       "Bedeutung der Wurzel",
-      "sammeln, vereinen"
-     ]
-    ]
-   ],
-   "الجالسين": [
-    "die Sitzenden, Wohnenden",
-    "ال = Artikel; Partizip Aktiv m. Pl. (Gen.)",
-    "",
-    [
-     [
-      "Wurzel",
-      "جلس",
-      1
-     ],
-     [
-      "Bedeutung der Wurzel",
-      "sitzen"
-     ]
-    ]
-   ],
-   "وجه": [
-    "Angesicht, Oberfläche",
-    "وجه الأرض = Erdboden",
-    "",
-    [
-     [
-      "Wurzel",
-      "وجه",
-      1
-     ],
-     [
-      "Bedeutung der Wurzel",
-      "Gesicht, sich wenden"
+      "Vater"
      ],
      [
       "Plural",
-      "وجوه",
+      "آباء",
       1
      ]
     ]
    ],
-   "كل": [
-    "ganz, all",
-    "mit Genitiv",
+   "رب": [
+    "Herr",
+    "im Genitivverband ohne Artikel",
     "",
     [
      [
       "Wurzel",
-      "كلل",
+      "ربب",
       1
      ],
      [
       "Bedeutung der Wurzel",
-      "Gesamtheit"
+      "Herr, aufziehen"
+     ],
+     [
+      "Plural",
+      "أرباب",
+      1
      ]
     ]
    ],
-   "الأرض": [
+   "السماء": [
+    "des Himmels",
+    "ال = Artikel",
+    "",
+    [
+     [
+      "Wurzel",
+      "سمو",
+      1
+     ],
+     [
+      "Bedeutung der Wurzel",
+      "hoch sein, Himmel"
+     ],
+     [
+      "Plural",
+      "سماوات",
+      1
+     ]
+    ]
+   ],
+   "والأرض": [
     "der Erde",
-    "ال = Artikel",
+    "و = und; ال = Artikel",
     "",
     [
      [
@@ -1023,204 +1193,367 @@
      ]
     ]
    ],
-   "اسهروا": [
-    "wacht",
-    "Imperativ m. Pl.",
-    "",
-    [
-     [
-      "Wurzel",
-      "سهر",
-      1
-     ],
-     [
-      "Bedeutung der Wurzel",
-      "wachen, nicht schlafen"
-     ]
-    ]
-   ],
-   "إذا": [
-    "also, nun",
-    "Adverb; Van Dyck schreibt إذا für إذن",
+   "لأنك": [
+    "weil du",
+    "لأن = weil + ك (du)",
     "",
     []
    ],
-   "وتضرعوا": [
-    "fleht, betet inständig",
-    "و = und; Imperativ m. Pl. V. Stamm",
+   "أخفيت": [
+    "(du) hast verborgen",
+    "Perfekt 2. m. Sg. IV. Stamm",
     "",
     [
      [
       "Wurzel",
-      "ضرع",
+      "خفي",
       1
      ],
      [
       "Bedeutung der Wurzel",
-      "demütig sein, flehen"
+      "verborgen sein"
      ]
     ]
    ],
-   "حين": [
-    "Zeit, Augenblick",
-    "في كل حين = allezeit",
+   "هذه": [
+    "diese (Dinge)",
+    "Demonstrativpronomen f. (für sachlichen Pl.)",
+    "",
+    []
+   ],
+   "عن": [
+    "vor, von",
+    "Präposition",
+    "",
+    []
+   ],
+   "الحكماء": [
+    "den Weisen",
+    "ال = Artikel; Pl.",
     "",
     [
      [
       "Wurzel",
-      "حين",
+      "حكم",
       1
      ],
      [
       "Bedeutung der Wurzel",
-      "Zeit"
+      "urteilen, weise sein"
      ],
      [
-      "Plural",
-      "أحيان",
+      "Singular",
+      "حكيم",
       1
      ]
     ]
    ],
-   "لكي": [
-    "damit",
+   "والفهماء": [
+    "den Verständigen",
+    "و = und; ال = Artikel; Pl.",
+    "",
+    [
+     [
+      "Wurzel",
+      "فهم",
+      1
+     ],
+     [
+      "Bedeutung der Wurzel",
+      "verstehen"
+     ],
+     [
+      "Singular",
+      "فهيم",
+      1
+     ]
+    ]
+   ],
+   "وأعلنتها": [
+    "(du) hast sie offenbart",
+    "و = und; Perfekt 2. m. Sg. IV. Stamm + ها (sie)",
+    "",
+    [
+     [
+      "Wurzel",
+      "علن",
+      1
+     ],
+     [
+      "Bedeutung der Wurzel",
+      "offenkundig sein"
+     ]
+    ]
+   ],
+   "للأطفال": [
+    "den Kindern",
+    "لـ = für, zu + ال + Pl.",
+    "",
+    [
+     [
+      "Wurzel",
+      "طفل",
+      1
+     ],
+     [
+      "Bedeutung der Wurzel",
+      "Kind, zart sein"
+     ],
+     [
+      "Singular",
+      "طفل",
+      1
+     ]
+    ]
+   ],
+   "نعم": [
+    "ja",
+    "Antwortpartikel",
+    "",
+    []
+   ],
+   "لأن": [
+    "denn, weil",
     "Konjunktion",
     "",
     []
    ],
-   "تحسبوا": [
-    "(ihr) gehalten werdet (für)",
-    "Imperfekt Subjunktiv Passiv 2. m. Pl.",
+   "هكذا": [
+    "so",
+    "هـ + كـ + ذا",
+    "",
+    []
+   ],
+   "صارت": [
+    "(sie) wurde, war",
+    "Perfekt 3. f. Sg.",
     "",
     [
      [
       "Wurzel",
-      "حسب",
+      "صير",
       1
      ],
      [
       "Bedeutung der Wurzel",
-      "rechnen, halten für"
+      "werden"
      ]
     ]
    ],
-   "أهلا": [
-    "würdig",
-    "Akk. unbestimmt; أهل لـ = würdig für",
+   "المسرة": [
+    "das Wohlgefallen, die Freude",
+    "ال = Artikel; Van Dyck: صارت المسرة أمامك = so hat es dir gefallen",
     "",
     [
      [
       "Wurzel",
-      "أهل",
+      "سرر",
       1
      ],
      [
       "Bedeutung der Wurzel",
-      "Familie, würdig sein"
+      "erfreuen, Geheimnis"
      ]
     ]
    ],
-   "للنجاة": [
-    "für die Rettung, zu entkommen",
-    "لـ + ال + نجاة",
+   "أمامك": [
+    "vor dir",
+    "أمام = vor + ك (dir)",
     "",
     [
      [
       "Wurzel",
-      "نجو",
+      "أمم",
       1
      ],
      [
       "Bedeutung der Wurzel",
-      "gerettet werden, entkommen"
+      "vorangehen, Mutter"
      ]
     ]
+   ],
+   "والتفت": [
+    "(er) wandte sich um",
+    "و = und; Perfekt 3. m. Sg. VIII. Stamm",
+    "",
+    [
+     [
+      "Wurzel",
+      "لفت",
+      1
+     ],
+     [
+      "Bedeutung der Wurzel",
+      "wenden"
+     ]
+    ]
+   ],
+   "إلى": [
+    "zu",
+    "Präposition",
+    "",
+    []
+   ],
+   "تلاميذه": [
+    "seinen Jüngern",
+    "Pl. + ه (sein)",
+    "",
+    [
+     [
+      "Wurzel",
+      "تلمذ",
+      1
+     ],
+     [
+      "Bedeutung der Wurzel",
+      "Schüler sein"
+     ],
+     [
+      "Singular",
+      "تلميذ",
+      1
+     ]
+    ]
+   ],
+   "كل": [
+    "alles, jedes",
+    "mit Genitiv",
+    "",
+    [
+     [
+      "Wurzel",
+      "كلل",
+      1
+     ],
+     [
+      "Bedeutung der Wurzel",
+      "Gesamtheit"
+     ]
+    ]
+   ],
+   "شيء": [
+    "Ding",
+    "كل شيء = alles",
+    "",
+    [
+     [
+      "Wurzel",
+      "شيأ",
+      1
+     ],
+     [
+      "Bedeutung der Wurzel",
+      "wollen; Ding"
+     ],
+     [
+      "Plural",
+      "أشياء",
+      1
+     ]
+    ]
+   ],
+   "قد": [
+    "(bereits)",
+    "Partikel vor Perfekt",
+    "",
+    []
+   ],
+   "دفع": [
+    "wurde übergeben",
+    "Perfekt Passiv 3. m. Sg. (دُفع)",
+    "",
+    [
+     [
+      "Wurzel",
+      "دفع",
+      1
+     ],
+     [
+      "Bedeutung der Wurzel",
+      "stossen, übergeben"
+     ]
+    ]
+   ],
+   "إلي": [
+    "mir, zu mir",
+    "إلى + ي (mir)",
+    "",
+    []
    ],
    "من": [
-    "von, aus",
-    "Präposition",
+    "von; wer",
+    "Präposition bzw. Fragepronomen (مَن)",
     "",
     []
    ],
-   "هذا": [
-    "diesem",
-    "Demonstrativpronomen m.",
+   "أبي": [
+    "meinem Vater",
+    "أب + ي (mein)",
+    "",
+    [
+     [
+      "Wurzel",
+      "أبو",
+      1
+     ],
+     [
+      "Bedeutung der Wurzel",
+      "Vater"
+     ],
+     [
+      "Plural",
+      "آباء",
+      1
+     ]
+    ]
+   ],
+   "وليس": [
+    "(es) ist nicht",
+    "و = und; ليس = ist nicht",
     "",
     []
    ],
-   "المزمع": [
-    "das Bevorstehende",
-    "ال = Artikel; Partizip IV. Stamm; Van Dyck: المزمع أن يكون = was geschehen wird",
+   "أحد": [
+    "jemand",
+    "ليس أحد = niemand",
     "",
     [
      [
       "Wurzel",
-      "زمع",
+      "أحد",
       1
      ],
      [
       "Bedeutung der Wurzel",
-      "sich anschicken, beschliessen"
+      "eins"
      ]
     ]
    ],
-   "أن": [
-    "dass",
-    "Konjunktion mit Subjunktiv",
+   "يعرف": [
+    "(er) kennt",
+    "Imperfekt 3. m. Sg.",
+    "",
+    [
+     [
+      "Wurzel",
+      "عرف",
+      1
+     ],
+     [
+      "Bedeutung der Wurzel",
+      "kennen, wissen"
+     ]
+    ]
+   ],
+   "هو": [
+    "er (ist)",
+    "Personalpronomen",
     "",
     []
    ],
-   "يكون": [
-    "(es) geschieht, ist",
-    "Imperfekt Subjunktiv 3. m. Sg.",
-    "",
-    [
-     [
-      "Wurzel",
-      "كون",
-      1
-     ],
-     [
-      "Bedeutung der Wurzel",
-      "sein, werden"
-     ]
-    ]
-   ],
-   "وتقفوا": [
-    "zu stehen, (dass ihr) steht",
-    "و = und; Imperfekt Subjunktiv 2. m. Pl.",
-    "",
-    [
-     [
-      "Wurzel",
-      "وقف",
-      1
-     ],
-     [
-      "Bedeutung der Wurzel",
-      "stehen, anhalten"
-     ]
-    ]
-   ],
-   "قدام": [
-    "vor",
-    "Präposition",
-    "",
-    [
-     [
-      "Wurzel",
-      "قدم",
-      1
-     ],
-     [
-      "Bedeutung der Wurzel",
-      "vorangehen, alt sein"
-     ]
-    ]
-   ],
-   "ابن": [
-    "Sohn",
-    "im Genitivverband ohne Artikel",
+   "الابن": [
+    "der Sohn",
+    "ال = Artikel",
     "",
     [
      [
@@ -1239,74 +1572,473 @@
      ]
     ]
    ],
-   "الإنسان": [
-    "des Menschen",
-    "ال = Artikel; ابن الإنسان = Menschensohn",
+   "إلا": [
+    "ausser",
+    "Ausnahmepartikel",
+    "",
+    []
+   ],
+   "ولا": [
+    "noch, nicht",
+    "و = und; لا = nicht",
+    "",
+    []
+   ],
+   "ومن": [
+    "wem",
+    "و = und; من = wer, wem",
+    "",
+    []
+   ],
+   "أراد": [
+    "(er) will",
+    "Perfekt 3. m. Sg. IV. Stamm (bedingt)",
     "",
     [
      [
       "Wurzel",
-      "أنس",
+      "رود",
       1
      ],
      [
       "Bedeutung der Wurzel",
-      "Mensch, vertraut sein"
+      "wollen"
+     ]
+    ]
+   ],
+   "أن": [
+    "dass",
+    "Konjunktion mit Subjunktiv",
+    "",
+    []
+   ],
+   "يعلن": [
+    "(er) offenbart",
+    "Imperfekt Subjunktiv 3. m. Sg. IV. Stamm",
+    "",
+    [
+     [
+      "Wurzel",
+      "علن",
+      1
+     ],
+     [
+      "Bedeutung der Wurzel",
+      "offenkundig sein"
+     ]
+    ]
+   ],
+   "له": [
+    "ihm",
+    "لـ + ه",
+    "",
+    []
+   ],
+   "على": [
+    "auf",
+    "Präposition; على انفراد = abseits, allein",
+    "",
+    []
+   ],
+   "انفراد": [
+    "Alleinsein",
+    "Verbalnomen VII. Stamm",
+    "",
+    [
+     [
+      "Wurzel",
+      "فرد",
+      1
+     ],
+     [
+      "Bedeutung der Wurzel",
+      "einzeln sein"
+     ]
+    ]
+   ],
+   "طوبى": [
+    "selig, Heil",
+    "طوبى لـ = selig ...",
+    "",
+    [
+     [
+      "Wurzel",
+      "طيب",
+      1
+     ],
+     [
+      "Bedeutung der Wurzel",
+      "gut sein"
+     ]
+    ]
+   ],
+   "للعيون": [
+    "den Augen",
+    "لـ + ال + Pl.",
+    "",
+    [
+     [
+      "Wurzel",
+      "عين",
+      1
+     ],
+     [
+      "Bedeutung der Wurzel",
+      "Auge, Quelle"
+     ],
+     [
+      "Singular",
+      "عين",
+      1
+     ]
+    ]
+   ],
+   "التي": [
+    "die",
+    "Relativpronomen f. Sg. (für sachlichen Pl.)",
+    "",
+    []
+   ],
+   "تنظر": [
+    "(sie) sehen",
+    "Imperfekt 3. f. Sg.",
+    "",
+    [
+     [
+      "Wurzel",
+      "نظر",
+      1
+     ],
+     [
+      "Bedeutung der Wurzel",
+      "sehen, schauen"
+     ]
+    ]
+   ],
+   "ما": [
+    "was",
+    "Relativpronomen",
+    "",
+    []
+   ],
+   "تنظرونه": [
+    "(ihr) seht es",
+    "Imperfekt 2. m. Pl. + ه (es)",
+    "",
+    [
+     [
+      "Wurzel",
+      "نظر",
+      1
+     ],
+     [
+      "Bedeutung der Wurzel",
+      "sehen, schauen"
+     ]
+    ]
+   ],
+   "لأني": [
+    "denn ich",
+    "لأن = denn + ي (ich)",
+    "",
+    []
+   ],
+   "أقول": [
+    "ich sage",
+    "Imperfekt 1. Sg.",
+    "",
+    [
+     [
+      "Wurzel",
+      "قول",
+      1
+     ],
+     [
+      "Bedeutung der Wurzel",
+      "sagen"
+     ]
+    ]
+   ],
+   "لكم": [
+    "euch",
+    "لـ + كم",
+    "",
+    []
+   ],
+   "إن": [
+    "dass",
+    "Konjunktion (nach قال)",
+    "",
+    []
+   ],
+   "أنبياء": [
+    "Propheten",
+    "Pl.",
+    "",
+    [
+     [
+      "Wurzel",
+      "نبأ",
+      1
+     ],
+     [
+      "Bedeutung der Wurzel",
+      "verkünden, Nachricht"
+     ],
+     [
+      "Singular",
+      "نبي",
+      1
+     ]
+    ]
+   ],
+   "كثيرين": [
+    "viele",
+    "Akk. Pl. m.",
+    "",
+    [
+     [
+      "Wurzel",
+      "كثر",
+      1
+     ],
+     [
+      "Bedeutung der Wurzel",
+      "viel sein"
+     ]
+    ]
+   ],
+   "وملوكا": [
+    "Könige",
+    "و = und; Akk. Pl. unbestimmt",
+    "",
+    [
+     [
+      "Wurzel",
+      "ملك",
+      1
+     ],
+     [
+      "Bedeutung der Wurzel",
+      "besitzen, herrschen"
+     ],
+     [
+      "Singular",
+      "ملك",
+      1
+     ]
+    ]
+   ],
+   "أرادوا": [
+    "(sie) wollten",
+    "Perfekt 3. m. Pl. IV. Stamm",
+    "",
+    [
+     [
+      "Wurzel",
+      "رود",
+      1
+     ],
+     [
+      "Bedeutung der Wurzel",
+      "wollen"
+     ]
+    ]
+   ],
+   "ينظروا": [
+    "(sie) sehen",
+    "Imperfekt Subjunktiv/Apokopat 3. m. Pl.",
+    "",
+    [
+     [
+      "Wurzel",
+      "نظر",
+      1
+     ],
+     [
+      "Bedeutung der Wurzel",
+      "sehen, schauen"
+     ]
+    ]
+   ],
+   "أنتم": [
+    "ihr",
+    "Personalpronomen 2. m. Pl.",
+    "",
+    []
+   ],
+   "تنظرون": [
+    "(ihr) seht",
+    "Imperfekt 2. m. Pl.",
+    "",
+    [
+     [
+      "Wurzel",
+      "نظر",
+      1
+     ],
+     [
+      "Bedeutung der Wurzel",
+      "sehen, schauen"
+     ]
+    ]
+   ],
+   "ولم": [
+    "nicht",
+    "و = und; لم = nicht (mit Apokopat, Vergangenheit)",
+    "",
+    []
+   ],
+   "وأن": [
+    "dass",
+    "و = und; أن = dass",
+    "",
+    []
+   ],
+   "يسمعوا": [
+    "(sie) hören",
+    "Imperfekt Subjunktiv/Apokopat 3. m. Pl.",
+    "",
+    [
+     [
+      "Wurzel",
+      "سمع",
+      1
+     ],
+     [
+      "Bedeutung der Wurzel",
+      "hören"
+     ]
+    ]
+   ],
+   "تسمعون": [
+    "(ihr) hört",
+    "Imperfekt 2. m. Pl.",
+    "",
+    [
+     [
+      "Wurzel",
+      "سمع",
+      1
+     ],
+     [
+      "Bedeutung der Wurzel",
+      "hören"
      ]
     ]
    ]
   },
   "fa": {
-   "پس": [
-    "also, darum",
-    "Konjunktion",
+   "آنگاه": [
+    "dann, da",
+    "آن (jene) + گاه (Zeit)",
     "",
     []
    ],
-   "مراقب": [
-    "aufmerksam, wachsam",
-    "arab. Lehnwort; مراقب بودن = achtgeben",
+   "دل": [
+    "Herz (von)",
+    "mit Ezafe",
     "",
     []
    ],
-   "باشید": [
-    "seid",
-    "Imperativ / Konjunktiv 2. Pl.",
+   "عیسی": [
+    "Jesus",
+    "Eigenname",
+    "",
+    []
+   ],
+   "سرشار": [
+    "erfüllt, übervoll",
+    "سر (Kopf) + شار; سرشار شدن = erfüllt werden",
+    "",
+    []
+   ],
+   "از": [
+    "von, vor, aus",
+    "Präposition",
+    "",
+    []
+   ],
+   "شادی": [
+    "Freude (von)",
+    "شاد (froh) + ی; mit Ezafe",
+    "",
+    []
+   ],
+   "روح": [
+    "Geist (von)",
+    "arab. Lehnwort; mit Ezafe",
+    "",
+    []
+   ],
+   "خدا": [
+    "Gott",
+    "Substantiv",
+    "",
+    []
+   ],
+   "شد": [
+    "wurde",
+    "Präteritum 3. Sg.",
     "",
     [
      [
       "Infinitiv",
-      "بودن",
+      "شدن",
       1
      ]
     ]
    ],
-   "که": [
-    "dass",
+   "و": [
+    "und",
     "Konjunktion",
     "",
     []
    ],
-   "بازگشت": [
-    "Rückkehr (von)",
-    "mit Ezafe; باز (zurück) + گشت",
+   "گفت": [
+    "sagte",
+    "Präteritum 3. Sg.",
+    "",
+    [
+     [
+      "Infinitiv",
+      "گفتن",
+      1
+     ]
+    ]
+   ],
+   "ای": [
+    "o (Anrede)",
+    "Vokativpartikel",
     "",
     []
    ],
-   "ناگهانی": [
-    "plötzlich(e)",
-    "Adjektiv von ناگهان; mit Ezafe",
+   "پدر": [
+    "Vater",
+    "Substantiv",
     "",
     []
    ],
-   "من": [
-    "ich, mein",
-    "Personalpronomen",
+   "مالک": [
+    "Besitzer, Herr (von)",
+    "arab. Lehnwort; mit Ezafe",
     "",
     []
    ],
-   "شما": [
-    "ihr, euch",
+   "آسمان": [
+    "Himmel",
+    "Substantiv",
+    "",
+    []
+   ],
+   "زمین": [
+    "Erde",
+    "Substantiv",
+    "",
+    []
+   ],
+   "تو": [
+    "du, dich",
     "Personalpronomen",
     "",
     []
@@ -1317,213 +2049,27 @@
     "",
     []
    ],
-   "غافلگیر": [
-    "überrascht",
-    "غافلگیر کردن = überraschen, überrumpeln",
+   "سپاس": [
+    "Dank",
+    "سپاس گفتن = danken, preisen",
     "",
     []
    ],
-   "نکند": [
-    "(nicht) mache",
-    "Konjunktiv 3. Sg. verneint (نـ + کند)",
+   "می‌گویم": [
+    "ich sage",
+    "Präsens 1. Sg. (می + گوی + م)",
     "",
     [
      [
       "Infinitiv",
-      "کردن",
+      "گفتن",
       1
      ]
     ]
    ],
-   "نگذارید": [
-    "lasst nicht zu",
-    "Imperativ 2. Pl. verneint (نـ + گذار)",
-    "",
-    [
-     [
-      "Infinitiv",
-      "گذاشتن",
-      1
-     ]
-    ]
-   ],
-   "پرخوری": [
-    "Völlerei",
-    "پر (viel) + خور (essen) + ی",
-    "",
-    []
-   ],
-   "میگساری": [
-    "Trinkgelage, Weintrinken",
-    "می (Wein) + گسار (trinken) + ی",
-    "",
-    []
-   ],
-   "و": [
-    "und",
-    "Konjunktion",
-    "",
-    []
-   ],
-   "غم": [
-    "Kummer",
-    "arab. Lehnwort",
-    "",
-    []
-   ],
-   "غصه‌های": [
-    "Sorgen (von)",
-    "غصه + Plural ـها; mit Ezafe",
-    "",
-    []
-   ],
-   "زندگی": [
-    "Leben",
-    "زنده (lebendig) + ی",
-    "",
-    []
-   ],
-   "مانند": [
-    "wie",
-    "Präposition mit Ezafe",
-    "",
-    []
-   ],
-   "سایر": [
-    "die übrigen",
-    "arab. Lehnwort; mit Ezafe",
-    "",
-    []
-   ],
-   "مردم": [
-    "Menschen, Leute",
-    "mit Ezafe",
-    "",
-    []
-   ],
-   "دنیا": [
-    "Welt",
-    "arab. Lehnwort",
-    "",
-    []
-   ],
-   "بخود": [
-    "mit sich",
-    "به (zu) + خود (selbst); بخود مشغول ساختن = in Beschlag nehmen",
-    "",
-    []
-   ],
-   "مشغول": [
-    "beschäftigt",
-    "arab. Lehnwort",
-    "",
-    []
-   ],
-   "سازند": [
-    "(sie) machen",
-    "Konjunktiv 3. Pl. (ohne بـ); مشغول ساختن = beschäftigen",
-    "",
-    [
-     [
-      "Infinitiv",
-      "ساختن",
-      1
-     ]
-    ]
-   ],
-   "بلکه": [
-    "sondern",
-    "Konjunktion",
-    "",
-    []
-   ],
-   "هر": [
-    "jede(r)",
-    "Pronomen",
-    "",
-    []
-   ],
-   "لحظه": [
-    "Augenblick",
-    "arab. Lehnwort; هر لحظه = jederzeit",
-    "",
-    []
-   ],
-   "چشم": [
-    "Auge",
-    "چشم براه بودن = (auf jemanden) warten",
-    "",
-    []
-   ],
-   "براه": [
-    "auf dem Weg (von)",
-    "به (auf) + راه (Weg); mit Ezafe",
-    "",
-    []
-   ],
-   "همیشه": [
-    "immer",
-    "Adverb",
-    "",
-    []
-   ],
-   "دعا": [
-    "Gebet",
-    "arab. Lehnwort; دعا کردن = beten",
-    "",
-    []
-   ],
-   "کنید": [
-    "tut",
-    "Imperativ 2. Pl. (ohne بـ); دعا کنید = betet",
-    "",
-    [
-     [
-      "Infinitiv",
-      "کردن",
-      1
-     ]
-    ]
-   ],
-   "تا": [
-    "damit",
-    "Konjunktion",
-    "",
-    []
-   ],
-   "در": [
-    "in",
-    "Präposition",
-    "",
-    []
-   ],
-   "صورت": [
-    "Fall (von)",
-    "در صورت امکان = wenn möglich; mit Ezafe",
-    "",
-    []
-   ],
-   "امکان": [
-    "Möglichkeit",
-    "arab. Lehnwort",
-    "",
-    []
-   ],
-   "بدون": [
-    "ohne",
-    "Präposition mit Ezafe",
-    "",
-    []
-   ],
-   "برخورد": [
-    "Zusammenstoss, Begegnung",
-    "بر + خورد",
-    "",
-    []
-   ],
-   "با": [
-    "mit",
-    "Präposition",
+   "که": [
+    "dass; die, welche",
+    "Konjunktion bzw. Relativpartikel",
     "",
     []
    ],
@@ -1533,131 +2079,566 @@
     "",
     []
    ],
-   "رویدادهای": [
-    "Ereignisse (von)",
-    "رویداد + Plural ـها; mit Ezafe",
+   "امور": [
+    "Dinge, Angelegenheiten",
+    "arab. Plural von امر",
     "",
     []
    ],
-   "وحشتناک": [
-    "schrecklich",
-    "وحشت (Schrecken) + ناک",
+   "اشخاص": [
+    "Personen (von)",
+    "arab. Plural von شخص; mit Ezafe",
     "",
     []
    ],
-   "به": [
-    "zu, in",
-    "Präposition",
+   "متفکر": [
+    "nachdenklich, Denker",
+    "arab. Lehnwort (Partizip)",
     "",
     []
    ],
-   "حضور": [
-    "Gegenwart (von)",
-    "arab. Lehnwort; به حضور کسی رسیدن = vor jemanden treten; mit Ezafe",
+   "دانای": [
+    "wissend, weise (von)",
+    "دانا + Ezafe",
     "",
     []
    ],
-   "برسید": [
-    "(ihr) gelangt",
-    "Konjunktiv 2. Pl. (بـ + رس)",
+   "جهان": [
+    "Welt",
+    "Substantiv",
+    "",
+    []
+   ],
+   "پنهان": [
+    "verborgen",
+    "پنهان کردن = verbergen",
+    "",
+    []
+   ],
+   "کردی": [
+    "(du) hast gemacht",
+    "Präteritum 2. Sg.",
     "",
     [
      [
       "Infinitiv",
-      "رسیدن",
+      "کردن",
+      1
+     ]
+    ]
+   ],
+   "برای": [
+    "für",
+    "Präposition mit Ezafe",
+    "",
+    []
+   ],
+   "کسانی": [
+    "Leute, die",
+    "کس + Plural ـان + ی (Relativ)",
+    "",
+    []
+   ],
+   "آشکار": [
+    "offenbar",
+    "آشکار ساختن = offenbaren",
+    "",
+    []
+   ],
+   "ساختی": [
+    "(du) hast gemacht",
+    "Präteritum 2. Sg.",
+    "",
+    [
+     [
+      "Infinitiv",
+      "ساختن",
+      1
+     ]
+    ]
+   ],
+   "با": [
+    "mit",
+    "Präposition",
+    "",
+    []
+   ],
+   "سادگی": [
+    "Einfachheit, Schlichtheit",
+    "ساده + گی",
+    "",
+    []
+   ],
+   "همچون": [
+    "wie",
+    "هم + چون",
+    "",
+    []
+   ],
+   "کودکان": [
+    "Kinder",
+    "کودک + Plural ـان",
+    "",
+    []
+   ],
+   "به": [
+    "zu, an",
+    "Präposition",
+    "",
+    []
+   ],
+   "ایمان": [
+    "Glaube",
+    "arab. Lehnwort; ایمان داشتن به = glauben an",
+    "",
+    []
+   ],
+   "دارند": [
+    "(sie) haben",
+    "Präsens 3. Pl.",
+    "",
+    [
+     [
+      "Infinitiv",
+      "داشتن",
+      1
+     ]
+    ]
+   ],
+   "بلی": [
+    "ja",
+    "Antwortpartikel",
+    "",
+    []
+   ],
+   "شکر": [
+    "Dank",
+    "arab. Lehnwort; شکر کردن = danken",
+    "",
+    []
+   ],
+   "می‌کنم": [
+    "ich mache, tue",
+    "Präsens 1. Sg.",
+    "",
+    [
+     [
+      "Infinitiv",
+      "کردن",
+      1
+     ]
+    ]
+   ],
+   "چون": [
+    "denn, weil",
+    "Konjunktion",
+    "",
+    []
+   ],
+   "خواست": [
+    "Wille (von)",
+    "Substantiv (Präteritalstamm von خواستن); mit Ezafe",
+    "",
+    []
+   ],
+   "چنین": [
+    "so, solch",
+    "Adverb",
+    "",
+    []
+   ],
+   "بود": [
+    "war",
+    "Präteritum 3. Sg.",
+    "",
+    [
+     [
+      "Infinitiv",
+      "بودن",
+      1
+     ]
+    ]
+   ],
+   "سپس": [
+    "dann, danach",
+    "Adverb",
+    "",
+    []
+   ],
+   "شاگردان": [
+    "Jünger, Schüler (von)",
+    "شاگرد + Plural ـان; mit Ezafe",
+    "",
+    []
+   ],
+   "خود": [
+    "sein(e), selbst",
+    "Reflexivpronomen",
+    "",
+    []
+   ],
+   "پدرم": [
+    "mein Vater",
+    "پدر + ـم (mein)",
+    "",
+    []
+   ],
+   "همه": [
+    "alle(s)",
+    "همه چیز = alles",
+    "",
+    []
+   ],
+   "چیز": [
+    "Ding",
+    "Substantiv",
+    "",
+    []
+   ],
+   "در": [
+    "in",
+    "Präposition",
+    "",
+    []
+   ],
+   "اختیار": [
+    "Verfügung (von)",
+    "arab. Lehnwort; در اختیار کسی قرار دادن = jemandem übergeben; mit Ezafe",
+    "",
+    []
+   ],
+   "من": [
+    "ich, mein",
+    "Personalpronomen",
+    "",
+    []
+   ],
+   "قرار": [
+    "Festlegung, Platz",
+    "arab. Lehnwort; قرار دادن = (hin)stellen",
+    "",
+    []
+   ],
+   "داده": [
+    "gegeben",
+    "Partizip Perfekt",
+    "",
+    [
+     [
+      "Infinitiv",
+      "دادن",
+      1
+     ]
+    ]
+   ],
+   "است": [
+    "ist; (Perfekt-Hilfsverb)",
+    "داده است = hat gegeben",
+    "",
+    [
+     [
+      "Infinitiv",
+      "بودن",
+      1
+     ]
+    ]
+   ],
+   "پسر": [
+    "Sohn",
+    "Substantiv",
+    "",
+    []
+   ],
+   "هیچکس": [
+    "niemand",
+    "هیچ (kein) + کس (jemand)",
+    "",
+    []
+   ],
+   "نمی‌شناسد": [
+    "(er) kennt nicht",
+    "Präsens 3. Sg. verneint (نـ + می + شناس + د)",
+    "",
+    [
+     [
+      "Infinitiv",
+      "شناختن",
+      1
+     ]
+    ]
+   ],
+   "بغیر": [
+    "ausser",
+    "به + غیر (arab. Lehnwort: anders)",
+    "",
+    []
+   ],
+   "نیز": [
+    "auch",
+    "Adverb",
+    "",
+    []
+   ],
+   "کسی": [
+    "jemand",
+    "کس + ی",
+    "",
+    []
+   ],
+   "براستی": [
+    "wirklich",
+    "به + راستی (Wahrheit)",
+    "",
+    []
+   ],
+   "مگر": [
+    "ausser",
+    "Konjunktion",
+    "",
+    []
+   ],
+   "آنانی": [
+    "diejenigen, die",
+    "آنان (jene, Pl.) + ی (Relativ)",
+    "",
+    []
+   ],
+   "طریق": [
+    "Weg (von)",
+    "arab. Lehnwort; از طریق = durch, mittels; mit Ezafe",
+    "",
+    []
+   ],
+   "او": [
+    "er, ihn",
+    "Personalpronomen",
+    "",
+    []
+   ],
+   "بشناسند": [
+    "(sie) kennen (mögen)",
+    "Konjunktiv 3. Pl. (بـ + شناس + ند)",
+    "",
+    [
+     [
+      "Infinitiv",
+      "شناختن",
+      1
+     ]
+    ]
+   ],
+   "تنهایی": [
+    "Alleinsein",
+    "تنها (allein) + یی",
+    "",
+    []
+   ],
+   "آن": [
+    "jene(r)",
+    "Demonstrativpronomen",
+    "",
+    []
+   ],
+   "دوازده": [
+    "zwölf",
+    "Zahlwort",
+    "",
+    []
+   ],
+   "شاگرد": [
+    "Jünger, Schüler",
+    "Substantiv",
+    "",
+    []
+   ],
+   "فرمود": [
+    "sprach (geruhte zu sagen)",
+    "Präteritum 3. Sg., Höflichkeitsform für گفت",
+    "",
+    [
+     [
+      "Infinitiv",
+      "فرمودن",
+      1
+     ]
+    ]
+   ],
+   "خوشابحال": [
+    "selig, wohl dem (von)",
+    "خوشا (wie gut) + به + حال (Zustand); mit Ezafe",
+    "",
+    []
+   ],
+   "شما": [
+    "ihr, euch",
+    "Personalpronomen",
+    "",
+    []
+   ],
+   "چیزها": [
+    "Dinge",
+    "چیز + Plural ـها",
+    "",
+    []
+   ],
+   "می‌بینید": [
+    "(ihr) seht",
+    "Präsens 2. Pl.",
+    "",
+    [
+     [
+      "Infinitiv",
+      "دیدن",
+      1
+     ]
+    ]
+   ],
+   "پیامبران": [
+    "Propheten",
+    "پیامبر + Plural ـان",
+    "",
+    []
+   ],
+   "پادشاهان": [
+    "Könige (von)",
+    "پادشاه + Plural ـان; mit Ezafe",
+    "",
+    []
+   ],
+   "زیادی": [
+    "viele",
+    "زیاد + ی",
+    "",
+    []
+   ],
+   "روزگاران": [
+    "Zeiten (von)",
+    "روزگار + Plural ـان; mit Ezafe",
+    "",
+    []
+   ],
+   "گذشته": [
+    "vergangen",
+    "Partizip Perfekt",
+    "",
+    [
+     [
+      "Infinitiv",
+      "گذشتن",
+      1
+     ]
+    ]
+   ],
+   "آرزو": [
+    "Wunsch, Sehnsucht",
+    "آرزو داشتن = sich wünschen",
+    "",
+    []
+   ],
+   "داشتند": [
+    "(sie) hatten",
+    "Präteritum 3. Pl.",
+    "",
+    [
+     [
+      "Infinitiv",
+      "داشتن",
+      1
+     ]
+    ]
+   ],
+   "آنچه": [
+    "was",
+    "آن + چه",
+    "",
+    []
+   ],
+   "می‌شنوید": [
+    "(ihr) hört",
+    "Präsens 2. Pl.",
+    "",
+    [
+     [
+      "Infinitiv",
+      "شنیدن",
+      1
+     ]
+    ]
+   ],
+   "ببینند": [
+    "(sie) sehen (mögen)",
+    "Konjunktiv 3. Pl. (بـ + بین + ند)",
+    "",
+    [
+     [
+      "Infinitiv",
+      "دیدن",
+      1
+     ]
+    ]
+   ],
+   "بشنوند": [
+    "(sie) hören (mögen)",
+    "Konjunktiv 3. Pl. (بـ + شنو + ند)",
+    "",
+    [
+     [
+      "Infinitiv",
+      "شنیدن",
       1
      ]
     ]
    ]
   },
   "la": {
-   "attendite": [
-    "gebt Acht",
-    "",
-    "",
-    [
-     [
-      "Form",
-      "Imperativ Präsens Aktiv, 2. Pl."
-     ],
-     [
-      "Infinitiv",
-      "attendere",
-      1
-     ],
-     [
-      "Stammformen",
-      "attendo, attendi, attentum",
-      1
-     ]
-    ]
-   ],
-   "autem": [
-    "aber",
-    "Konjunktion (nachgestellt)",
-    "",
-    []
-   ],
-   "vobis": [
-    "auf euch",
-    "Dat. Pl. von vos",
-    "",
-    []
-   ],
-   "ne": [
-    "dass nicht, damit nicht",
-    "Konjunktion; ne forte = dass nicht etwa",
-    "",
-    []
-   ],
-   "forte": [
-    "etwa, vielleicht",
-    "Adverb (Abl. von fors)",
-    "",
-    []
-   ],
-   "graventur": [
-    "beschwert werden",
-    "",
-    "",
-    [
-     [
-      "Form",
-      "Konjunktiv Präsens Passiv, 3. Pl."
-     ],
-     [
-      "Infinitiv",
-      "gravare",
-      1
-     ],
-     [
-      "Stammformen",
-      "gravo, gravavi, gravatum",
-      1
-     ]
-    ]
-   ],
-   "corda": [
-    "die Herzen",
-    "cor, Nom. Pl. n.",
-    "",
-    []
-   ],
-   "vestra": [
-    "eure",
-    "vester, Nom. Pl. n.",
-    "",
-    []
-   ],
    "in": [
-    "in, durch; gegen, über",
-    "Präposition mit Abl. bzw. Akk.",
+    "in",
+    "Präposition mit Abl.",
     "",
     []
    ],
-   "crapula": [
-    "Rausch, Völlerei",
-    "crapula, Abl. Sg. f.",
+   "ipsa": [
+    "eben dieser, selbst",
+    "ipse, Abl. Sg. f.",
+    "",
+    []
+   ],
+   "hora": [
+    "Stunde",
+    "hora, Abl. Sg. f.",
+    "",
+    []
+   ],
+   "exsultavit": [
+    "frohlockte",
+    "",
+    "",
+    [
+     [
+      "Form",
+      "Perfekt Ind. Aktiv, 3. Sg."
+     ],
+     [
+      "Infinitiv",
+      "exsultare",
+      1
+     ],
+     [
+      "Stammformen",
+      "exsulto, exsultavi, exsultatum",
+      1
+     ]
+    ]
+   ],
+   "spiritu": [
+    "im Geist",
+    "spiritus, Abl. Sg. m.",
+    "",
+    []
+   ],
+   "sancto": [
+    "heiligen",
+    "sanctus, Abl. Sg. m.",
     "",
     []
    ],
@@ -1667,311 +2648,233 @@
     "",
     []
    ],
-   "ebrietate": [
-    "Trunkenheit",
-    "ebrietas, Abl. Sg. f.",
-    "",
-    []
-   ],
-   "curis": [
-    "Sorgen",
-    "cura, Abl. Pl. f.",
-    "",
-    []
-   ],
-   "hujus": [
-    "dieses",
-    "hic, Gen. Sg.",
-    "",
-    []
-   ],
-   "vitæ": [
-    "Lebens",
-    "vita, Gen. Sg. f.",
-    "",
-    []
-   ],
-   "superveniat": [
-    "(dass) überkomme",
+   "dixit": [
+    "sprach",
     "",
     "",
     [
      [
       "Form",
-      "Konjunktiv Präsens Aktiv, 3. Sg."
+      "Perfekt Ind. Aktiv, 3. Sg."
      ],
      [
       "Infinitiv",
-      "supervenire",
+      "dicere",
       1
      ],
      [
       "Stammformen",
-      "supervenio, superveni, superventum",
+      "dico, dixi, dictum",
       1
      ]
     ]
    ],
-   "vos": [
-    "euch",
-    "Akk. Pl.",
-    "",
-    []
-   ],
-   "repentina": [
-    "plötzlich",
-    "repentinus, Nom. Sg. f.",
-    "",
-    []
-   ],
-   "dies": [
-    "Tag",
-    "dies, Nom. Sg.",
-    "",
-    []
-   ],
-   "illa": [
-    "jener",
-    "ille, Nom. Sg. f.",
-    "",
-    []
-   ],
-   "tamquam": [
-    "wie",
-    "Vergleichspartikel",
-    "",
-    []
-   ],
-   "laqueus": [
-    "Schlinge",
-    "laqueus, Nom. Sg. m.",
-    "",
-    []
-   ],
-   "enim": [
-    "denn",
-    "Konjunktion (nachgestellt)",
-    "",
-    []
-   ],
-   "superveniet": [
-    "wird kommen über",
+   "confiteor": [
+    "ich preise, bekenne",
     "",
     "",
     [
      [
       "Form",
-      "Futur I Aktiv, 3. Sg."
+      "Präsens Ind. (Deponens), 1. Sg."
      ],
      [
       "Infinitiv",
-      "supervenire",
+      "confiteri",
       1
      ],
      [
       "Stammformen",
-      "supervenio, superveni, superventum",
+      "confiteor, confessus sum",
       1
      ]
     ]
    ],
-   "omnes": [
-    "alle",
-    "omnis, Akk. Pl. m.",
+   "tibi": [
+    "dir",
+    "tu, Dat. Sg.",
     "",
     []
    ],
-   "qui": [
-    "die",
-    "Relativpronomen, Nom. Pl. m.",
+   "pater": [
+    "Vater",
+    "pater, Vok./Nom. Sg. m.",
     "",
     []
    ],
-   "sedent": [
-    "sitzen, wohnen",
-    "",
-    "",
-    [
-     [
-      "Form",
-      "Präsens Ind. Aktiv, 3. Pl."
-     ],
-     [
-      "Infinitiv",
-      "sedere",
-      1
-     ],
-     [
-      "Stammformen",
-      "sedeo, sedi, sessum",
-      1
-     ]
-    ]
-   ],
-   "super": [
-    "auf, über",
-    "Präposition mit Akk.",
+   "domine": [
+    "Herr",
+    "dominus, Vok. Sg. m.",
     "",
     []
    ],
-   "faciem": [
-    "Angesicht, Oberfläche",
-    "facies, Akk. Sg. f.",
-    "",
-    []
-   ],
-   "omnis": [
-    "der ganzen",
-    "omnis, Gen. Sg. f.",
+   "cæli": [
+    "des Himmels",
+    "cælum, Gen. Sg. n.",
     "",
     []
    ],
    "terræ": [
-    "Erde",
+    "der Erde",
     "terra, Gen. Sg. f.",
     "",
     []
    ],
-   "vigilate": [
-    "wacht",
-    "",
-    "",
-    [
-     [
-      "Form",
-      "Imperativ Präsens Aktiv, 2. Pl."
-     ],
-     [
-      "Infinitiv",
-      "vigilare",
-      1
-     ],
-     [
-      "Stammformen",
-      "vigilo, vigilavi, vigilatum",
-      1
-     ]
-    ]
-   ],
-   "itaque": [
-    "also",
+   "quod": [
+    "dass, weil",
     "Konjunktion",
     "",
     []
    ],
-   "omni": [
-    "jeder",
-    "omnis, Abl. Sg. n.",
-    "",
-    []
-   ],
-   "tempore": [
-    "Zeit",
-    "tempus, Abl. Sg. n.; omni tempore = allezeit",
-    "",
-    []
-   ],
-   "orantes": [
-    "betend",
+   "abscondisti": [
+    "du hast verborgen",
     "",
     "",
     [
      [
       "Form",
-      "Partizip Präsens Aktiv, Nom. Pl. m."
+      "Perfekt Ind. Aktiv, 2. Sg."
      ],
      [
       "Infinitiv",
-      "orare",
+      "abscondere",
       1
      ],
      [
       "Stammformen",
-      "oro, oravi, oratum",
+      "abscondo, abscondi, absconditum",
       1
      ]
     ]
    ],
-   "ut": [
-    "damit",
-    "Konjunktion mit Konjunktiv",
+   "hæc": [
+    "dies",
+    "hic, Akk. Pl. n.",
     "",
     []
    ],
-   "digni": [
-    "würdig",
-    "dignus, Nom. Pl. m.",
+   "a": [
+    "vor, von",
+    "Präposition mit Abl.",
     "",
     []
    ],
-   "habeamini": [
-    "(ihr) gehalten werdet",
+   "sapientibus": [
+    "den Weisen",
+    "sapiens, Abl. Pl. m.",
+    "",
+    []
+   ],
+   "prudentibus": [
+    "den Klugen",
+    "prudens, Abl. Pl. m.",
+    "",
+    []
+   ],
+   "revelasti": [
+    "du hast offenbart",
     "",
     "",
     [
      [
       "Form",
-      "Konjunktiv Präsens Passiv, 2. Pl."
+      "Perfekt Ind. Aktiv, 2. Sg. (Kurzform von revelavisti)"
      ],
      [
       "Infinitiv",
-      "habere",
+      "revelare",
       1
      ],
      [
       "Stammformen",
-      "habeo, habui, habitum",
+      "revelo, revelavi, revelatum",
       1
      ]
     ]
    ],
-   "fugere": [
-    "zu entfliehen",
+   "ea": [
+    "es, sie",
+    "is, Akk. Pl. n.",
+    "",
+    []
+   ],
+   "parvulis": [
+    "den Kleinen",
+    "parvulus, Dat. Pl. m.",
+    "",
+    []
+   ],
+   "etiam": [
+    "ja",
+    "Adverb (hier: Bejahung)",
+    "",
+    []
+   ],
+   "quoniam": [
+    "weil, denn",
+    "Konjunktion",
+    "",
+    []
+   ],
+   "sic": [
+    "so",
+    "Adverb",
+    "",
+    []
+   ],
+   "placuit": [
+    "es gefiel",
     "",
     "",
     [
      [
       "Form",
-      "Infinitiv Präsens Aktiv"
+      "Perfekt Ind. Aktiv, 3. Sg."
      ],
      [
       "Infinitiv",
-      "fugere",
+      "placere",
       1
      ],
      [
       "Stammformen",
-      "fugio, fugi, fugitum",
+      "placeo, placui, placitum",
       1
      ]
     ]
    ],
-   "ista": [
-    "diese",
-    "iste, Akk. Pl. n.",
+   "ante": [
+    "vor",
+    "Präposition mit Akk.",
+    "",
+    []
+   ],
+   "te": [
+    "dir",
+    "tu, Akk. Sg.",
     "",
     []
    ],
    "omnia": [
-    "alle",
-    "omnis, Akk. Pl. n.",
+    "alles",
+    "omnis, Nom. Pl. n.",
     "",
     []
    ],
-   "quæ": [
-    "die",
-    "Relativpronomen, Nom. Pl. n.",
+   "mihi": [
+    "mir",
+    "ego, Dat. Sg.",
     "",
     []
    ],
-   "futura": [
-    "künftig, bevorstehend",
-    "futurus, Nom. Pl. n. (Partizip Futur von esse); futura sunt = werden geschehen",
+   "tradita": [
+    "übergeben",
+    "traditus, Partizip Perfekt Passiv, Nom. Pl. n.",
     "",
     []
    ],
    "sunt": [
-    "sind",
+    "sind (worden)",
     "",
     "",
     [
@@ -1991,8 +2894,113 @@
      ]
     ]
    ],
-   "stare": [
-    "zu stehen",
+   "patre": [
+    "Vater",
+    "pater, Abl. Sg. m.",
+    "",
+    []
+   ],
+   "meo": [
+    "meinem",
+    "meus, Abl. Sg. m.",
+    "",
+    []
+   ],
+   "nemo": [
+    "niemand",
+    "nemo, Nom. Sg.",
+    "",
+    []
+   ],
+   "scit": [
+    "weiss",
+    "",
+    "",
+    [
+     [
+      "Form",
+      "Präsens Ind. Aktiv, 3. Sg."
+     ],
+     [
+      "Infinitiv",
+      "scire",
+      1
+     ],
+     [
+      "Stammformen",
+      "scio, scivi, scitum",
+      1
+     ]
+    ]
+   ],
+   "quis": [
+    "wer",
+    "Fragepronomen, Nom. Sg. m.",
+    "",
+    []
+   ],
+   "sit": [
+    "sei, ist",
+    "",
+    "",
+    [
+     [
+      "Form",
+      "Konjunktiv Präsens, 3. Sg. (indirekte Frage)"
+     ],
+     [
+      "Infinitiv",
+      "esse",
+      1
+     ],
+     [
+      "Stammformen",
+      "sum, fui, futurus",
+      1
+     ]
+    ]
+   ],
+   "filius": [
+    "Sohn",
+    "filius, Nom. Sg. m.",
+    "",
+    []
+   ],
+   "nisi": [
+    "ausser",
+    "Konjunktion",
+    "",
+    []
+   ],
+   "cui": [
+    "wem",
+    "Relativpronomen, Dat. Sg.",
+    "",
+    []
+   ],
+   "voluerit": [
+    "(er) will",
+    "",
+    "",
+    [
+     [
+      "Form",
+      "Konjunktiv Perfekt Aktiv, 3. Sg."
+     ],
+     [
+      "Infinitiv",
+      "velle",
+      1
+     ],
+     [
+      "Stammformen",
+      "volo, volui, —",
+      1
+     ]
+    ]
+   ],
+   "revelare": [
+    "offenbaren",
     "",
     "",
     [
@@ -2002,107 +3010,358 @@
      ],
      [
       "Infinitiv",
-      "stare",
+      "revelare",
       1
      ],
      [
       "Stammformen",
-      "sto, steti, statum",
+      "revelo, revelavi, revelatum",
       1
      ]
     ]
    ],
-   "ante": [
-    "vor",
+   "conversus": [
+    "sich umwendend",
+    "",
+    "",
+    [
+     [
+      "Form",
+      "Partizip Perfekt Passiv (medial), Nom. Sg. m."
+     ],
+     [
+      "Infinitiv",
+      "convertere",
+      1
+     ],
+     [
+      "Stammformen",
+      "converto, converti, conversum",
+      1
+     ]
+    ]
+   ],
+   "ad": [
+    "zu",
     "Präposition mit Akk.",
     "",
     []
    ],
-   "filium": [
-    "den Sohn",
-    "filius, Akk. Sg. m.",
+   "discipulos": [
+    "den Jüngern",
+    "discipulus, Akk. Pl. m.",
     "",
     []
    ],
-   "hominis": [
-    "des Menschen",
-    "homo, Gen. Sg. m.",
+   "suos": [
+    "seinen",
+    "suus, Akk. Pl. m.",
     "",
     []
-   ]
-  },
-  "grc": {
-   "προσέχετε": [
-    "gebt Acht",
+   ],
+   "beati": [
+    "selig",
+    "beatus, Nom. Pl. m.",
+    "",
+    []
+   ],
+   "oculi": [
+    "Augen",
+    "oculus, Nom. Pl. m.",
+    "",
+    []
+   ],
+   "qui": [
+    "die",
+    "Relativpronomen, Nom. Pl. m.",
+    "",
+    []
+   ],
+   "vident": [
+    "sehen",
     "",
     "",
     [
      [
       "Form",
-      "Präsens Imperativ Aktiv, 2. Pl."
-     ],
-     [
-      "Grundform",
-      "προσέχω",
-      1
+      "Präsens Ind. Aktiv, 3. Pl."
      ],
      [
       "Infinitiv",
-      "προσέχειν",
+      "videre",
       1
      ],
      [
-      "Aorist",
-      "προσέσχον",
-      1
-     ],
-     [
-      "Perfekt",
-      "προσέσχηκα",
+      "Stammformen",
+      "video, vidi, visum",
       1
      ]
     ]
    ],
-   "δὲ": [
-    "aber",
-    "Partikel (nachgestellt)",
+   "quæ": [
+    "was",
+    "Relativpronomen, Akk. Pl. n.",
     "",
     []
    ],
-   "ἑαυτοῖς": [
-    "auf euch selbst",
-    "ἑαυτοῦ, Dat. Pl. m.",
+   "vos": [
+    "ihr",
+    "vos, Nom. Pl.",
     "",
     []
    ],
-   "μήποτε": [
-    "damit nicht etwa",
-    "Konjunktion mit Konjunktiv",
-    "",
-    []
-   ],
-   "βαρυνθῶσιν": [
-    "beschwert werden",
+   "videtis": [
+    "ihr seht",
     "",
     "",
     [
      [
       "Form",
-      "Aorist Konjunktiv Passiv, 3. Pl."
+      "Präsens Ind. Aktiv, 2. Pl."
+     ],
+     [
+      "Infinitiv",
+      "videre",
+      1
+     ],
+     [
+      "Stammformen",
+      "video, vidi, visum",
+      1
+     ]
+    ]
+   ],
+   "dico": [
+    "ich sage",
+    "",
+    "",
+    [
+     [
+      "Form",
+      "Präsens Ind. Aktiv, 1. Sg."
+     ],
+     [
+      "Infinitiv",
+      "dicere",
+      1
+     ],
+     [
+      "Stammformen",
+      "dico, dixi, dictum",
+      1
+     ]
+    ]
+   ],
+   "enim": [
+    "denn",
+    "Konjunktion (nachgestellt)",
+    "",
+    []
+   ],
+   "vobis": [
+    "euch",
+    "vos, Dat. Pl.",
+    "",
+    []
+   ],
+   "multi": [
+    "viele",
+    "multus, Nom. Pl. m.",
+    "",
+    []
+   ],
+   "prophetæ": [
+    "Propheten",
+    "propheta, Nom. Pl. m.",
+    "",
+    []
+   ],
+   "reges": [
+    "Könige",
+    "rex, Nom. Pl. m.",
+    "",
+    []
+   ],
+   "voluerunt": [
+    "wollten",
+    "",
+    "",
+    [
+     [
+      "Form",
+      "Perfekt Ind. Aktiv, 3. Pl."
+     ],
+     [
+      "Infinitiv",
+      "velle",
+      1
+     ],
+     [
+      "Stammformen",
+      "volo, volui, —",
+      1
+     ]
+    ]
+   ],
+   "videre": [
+    "sehen",
+    "",
+    "",
+    [
+     [
+      "Form",
+      "Infinitiv Präsens Aktiv"
+     ],
+     [
+      "Infinitiv",
+      "videre",
+      1
+     ],
+     [
+      "Stammformen",
+      "video, vidi, visum",
+      1
+     ]
+    ]
+   ],
+   "non": [
+    "nicht",
+    "Verneinung",
+    "",
+    []
+   ],
+   "viderunt": [
+    "haben gesehen",
+    "",
+    "",
+    [
+     [
+      "Form",
+      "Perfekt Ind. Aktiv, 3. Pl."
+     ],
+     [
+      "Infinitiv",
+      "videre",
+      1
+     ],
+     [
+      "Stammformen",
+      "video, vidi, visum",
+      1
+     ]
+    ]
+   ],
+   "audire": [
+    "hören",
+    "",
+    "",
+    [
+     [
+      "Form",
+      "Infinitiv Präsens Aktiv"
+     ],
+     [
+      "Infinitiv",
+      "audire",
+      1
+     ],
+     [
+      "Stammformen",
+      "audio, audivi, auditum",
+      1
+     ]
+    ]
+   ],
+   "auditis": [
+    "ihr hört",
+    "",
+    "",
+    [
+     [
+      "Form",
+      "Präsens Ind. Aktiv, 2. Pl."
+     ],
+     [
+      "Infinitiv",
+      "audire",
+      1
+     ],
+     [
+      "Stammformen",
+      "audio, audivi, auditum",
+      1
+     ]
+    ]
+   ],
+   "audierunt": [
+    "haben gehört",
+    "",
+    "",
+    [
+     [
+      "Form",
+      "Perfekt Ind. Aktiv, 3. Pl. (Kurzform von audiverunt)"
+     ],
+     [
+      "Infinitiv",
+      "audire",
+      1
+     ],
+     [
+      "Stammformen",
+      "audio, audivi, auditum",
+      1
+     ]
+    ]
+   ]
+  },
+  "grc": {
+   "ἐν": [
+    "in",
+    "Präposition mit Dativ",
+    "",
+    []
+   ],
+   "αὐτῇ": [
+    "eben dieser, selbst",
+    "αὐτός, Dat. Sg. f.; ἐν αὐτῇ τῇ ὥρᾳ = in ebenderselben Stunde",
+    "",
+    []
+   ],
+   "τῇ": [
+    "der",
+    "Artikel, Dat. Sg. f.",
+    "",
+    []
+   ],
+   "ὥρᾳ": [
+    "Stunde",
+    "ὥρα, Dat. Sg. f.",
+    "",
+    []
+   ],
+   "ἠγαλλιάσατο": [
+    "jubelte",
+    "",
+    "",
+    [
+     [
+      "Form",
+      "Aorist Indikativ Medium, 3. Sg."
      ],
      [
       "Grundform",
-      "βαρύνω",
+      "ἀγαλλιάω",
       1
      ],
      [
       "Infinitiv",
-      "βαρύνειν",
+      "ἀγαλλιᾶν",
       1
      ],
      [
       "Aorist",
-      "ἐβάρυνα",
+      "ἠγαλλίασα",
       1
      ],
      [
@@ -2112,33 +3371,27 @@
      ]
     ]
    ],
-   "ὑμῶν": [
-    "eure",
-    "σύ, Gen. Pl.",
+   "τῷ": [
+    "dem",
+    "Artikel, Dat. Sg. n./m.",
     "",
     []
    ],
-   "αἱ": [
-    "die",
-    "Artikel, Nom. Pl. f.",
+   "πνεύματι": [
+    "im Geist",
+    "πνεῦμα, Dat. Sg. n.",
     "",
     []
    ],
-   "καρδίαι": [
-    "Herzen",
-    "καρδία, Nom. Pl. f.",
+   "ὁ": [
+    "der; o (Anrede)",
+    "Artikel, Nom. Sg. m.",
     "",
     []
    ],
-   "ἐν": [
-    "in, durch",
-    "Präposition mit Dativ",
-    "",
-    []
-   ],
-   "κραιπάλῃ": [
-    "Rausch, Taumel",
-    "κραιπάλη, Dat. Sg. f.",
+   "ἰησοῦς": [
+    "Jesus",
+    "Ἰησοῦς, Nom. (Eigenname)",
     "",
     []
    ],
@@ -2148,180 +3401,59 @@
     "",
     []
    ],
-   "μέθῃ": [
-    "Trunkenheit",
-    "μέθη, Dat. Sg. f.",
-    "",
-    []
-   ],
-   "μερίμναις": [
-    "Sorgen",
-    "μέριμνα, Dat. Pl. f.",
-    "",
-    []
-   ],
-   "βιωτικαῖς": [
-    "des Lebens, alltäglichen",
-    "βιωτικός, Dat. Pl. f.",
-    "",
-    []
-   ],
-   "αἰφνίδιος": [
-    "plötzlich",
-    "αἰφνίδιος, Nom. Sg. f. (zweiendig), prädikativ",
-    "",
-    []
-   ],
-   "ἐφ᾽": [
-    "über, auf",
-    "ἐπί vor Hauchlaut, mit Akk.",
-    "",
-    []
-   ],
-   "ὑμᾶς": [
-    "euch",
-    "σύ, Akk. Pl.",
-    "",
-    []
-   ],
-   "ἐπιστῇ": [
-    "herantrete, überfalle",
+   "εἶπεν": [
+    "sprach",
     "",
     "",
     [
      [
       "Form",
-      "Aorist Konjunktiv Aktiv, 3. Sg."
+      "Aorist Indikativ Aktiv, 3. Sg."
      ],
      [
       "Grundform",
-      "ἐφίστημι",
+      "λέγω",
       1
      ],
      [
       "Infinitiv",
-      "ἐφιστάναι",
+      "λέγειν",
       1
      ],
      [
       "Aorist",
-      "ἐπέστην",
+      "εἶπον",
       1
      ],
      [
       "Perfekt",
-      "ἐφέστηκα",
+      "εἴρηκα",
       1
      ]
     ]
    ],
-   "ἡ": [
-    "der",
-    "Artikel, Nom. Sg. f.",
-    "",
-    []
-   ],
-   "ἡμέρα": [
-    "Tag",
-    "ἡμέρα, Nom. Sg. f.",
-    "",
-    []
-   ],
-   "ἐκείνη": [
-    "jener",
-    "ἐκεῖνος, Nom. Sg. f.",
-    "",
-    []
-   ],
-   "ὡς": [
-    "wie",
-    "Vergleichspartikel",
-    "",
-    []
-   ],
-   "παγὶς": [
-    "Schlinge, Falle",
-    "παγίς, Nom. Sg. f.",
-    "",
-    []
-   ],
-   "γὰρ": [
-    "denn",
-    "Partikel (nachgestellt)",
-    "",
-    []
-   ],
-   "ἐπελεύσεται": [
-    "wird kommen über",
+   "ἐξομολογοῦμαί": [
+    "ich preise, bekenne",
     "",
     "",
     [
      [
       "Form",
-      "Futur Indikativ Medium, 3. Sg."
+      "Präsens Indikativ Medium, 1. Sg. (Akzent durch Enklitikon σοι)"
      ],
      [
       "Grundform",
-      "ἐπέρχομαι",
+      "ἐξομολογέω",
       1
      ],
      [
       "Infinitiv",
-      "ἐπέρχεσθαι",
+      "ἐξομολογεῖν",
       1
      ],
      [
       "Aorist",
-      "ἐπῆλθον",
-      1
-     ],
-     [
-      "Perfekt",
-      "ἐπελήλυθα",
-      1
-     ]
-    ]
-   ],
-   "ἐπὶ": [
-    "auf, über",
-    "Präposition mit Akk. bzw. Gen.",
-    "",
-    []
-   ],
-   "πάντας": [
-    "alle",
-    "πᾶς, Akk. Pl. m.",
-    "",
-    []
-   ],
-   "τοὺς": [
-    "die",
-    "Artikel, Akk. Pl. m.",
-    "",
-    []
-   ],
-   "καθημένους": [
-    "sitzenden, wohnenden",
-    "",
-    "",
-    [
-     [
-      "Form",
-      "Präsens Partizip Medium, Akk. Pl. m."
-     ],
-     [
-      "Grundform",
-      "κάθημαι",
-      1
-     ],
-     [
-      "Infinitiv",
-      "καθῆσθαι",
-      1
-     ],
-     [
-      "Aorist",
-      "—",
+      "ἐξωμολόγησα",
       1
      ],
      [
@@ -2331,15 +3463,33 @@
      ]
     ]
    ],
-   "πρόσωπον": [
-    "Angesicht, Oberfläche",
-    "πρόσωπον, Akk. Sg. n.",
+   "σοι": [
+    "dir",
+    "σύ, Dat. Sg. (enklitisch)",
     "",
     []
    ],
-   "πάσης": [
-    "der ganzen",
-    "πᾶς, Gen. Sg. f.",
+   "πάτερ": [
+    "Vater",
+    "πατήρ, Vok. Sg. m.",
+    "",
+    []
+   ],
+   "κύριε": [
+    "Herr",
+    "κύριος, Vok. Sg. m.",
+    "",
+    []
+   ],
+   "τοῦ": [
+    "des",
+    "Artikel, Gen. Sg. m.",
+    "",
+    []
+   ],
+   "οὐρανοῦ": [
+    "Himmels",
+    "οὐρανός, Gen. Sg. m.",
     "",
     []
    ],
@@ -2355,194 +3505,89 @@
     "",
     []
    ],
-   "ἀγρυπνεῖτε": [
-    "wacht",
+   "ὅτι": [
+    "dass, weil",
+    "Konjunktion",
+    "",
+    []
+   ],
+   "ἀπέκρυψας": [
+    "du hast verborgen",
     "",
     "",
     [
      [
       "Form",
-      "Präsens Imperativ Aktiv, 2. Pl."
+      "Aorist Indikativ Aktiv, 2. Sg."
      ],
      [
       "Grundform",
-      "ἀγρυπνέω",
+      "ἀποκρύπτω",
       1
      ],
      [
       "Infinitiv",
-      "ἀγρυπνεῖν",
+      "ἀποκρύπτειν",
       1
      ],
      [
       "Aorist",
-      "ἠγρύπνησα",
+      "ἀπέκρυψα",
       1
      ],
      [
       "Perfekt",
       "—",
-      1
-     ]
-    ]
-   ],
-   "οὖν": [
-    "also",
-    "Partikel (nachgestellt)",
-    "",
-    []
-   ],
-   "παντὶ": [
-    "jeder",
-    "πᾶς, Dat. Sg. m.",
-    "",
-    []
-   ],
-   "καιρῷ": [
-    "Zeit",
-    "καιρός, Dat. Sg. m.; ἐν παντὶ καιρῷ = allezeit",
-    "",
-    []
-   ],
-   "δεόμενοι": [
-    "bittend, betend",
-    "",
-    "",
-    [
-     [
-      "Form",
-      "Präsens Partizip Medium, Nom. Pl. m."
-     ],
-     [
-      "Grundform",
-      "δέομαι",
-      1
-     ],
-     [
-      "Infinitiv",
-      "δεῖσθαι",
-      1
-     ],
-     [
-      "Aorist",
-      "ἐδεήθην",
-      1
-     ],
-     [
-      "Perfekt",
-      "δεδέημαι",
-      1
-     ]
-    ]
-   ],
-   "ἵνα": [
-    "damit",
-    "Konjunktion mit Konjunktiv",
-    "",
-    []
-   ],
-   "καταξιωθῆτε": [
-    "(ihr) gewürdigt werdet",
-    "",
-    "",
-    [
-     [
-      "Form",
-      "Aorist Konjunktiv Passiv, 2. Pl."
-     ],
-     [
-      "Grundform",
-      "καταξιόω",
-      1
-     ],
-     [
-      "Infinitiv",
-      "καταξιοῦν",
-      1
-     ],
-     [
-      "Aorist",
-      "κατηξίωσα",
-      1
-     ],
-     [
-      "Perfekt",
-      "κατηξίωκα",
-      1
-     ]
-    ]
-   ],
-   "ἐκφυγεῖν": [
-    "zu entfliehen",
-    "",
-    "",
-    [
-     [
-      "Form",
-      "Aorist Infinitiv Aktiv"
-     ],
-     [
-      "Grundform",
-      "ἐκφεύγω",
-      1
-     ],
-     [
-      "Infinitiv",
-      "ἐκφεύγειν",
-      1
-     ],
-     [
-      "Aorist",
-      "ἐξέφυγον",
-      1
-     ],
-     [
-      "Perfekt",
-      "ἐκπέφευγα",
       1
      ]
     ]
    ],
    "ταῦτα": [
-    "diese",
+    "dies",
     "οὗτος, Akk. Pl. n.",
     "",
     []
    ],
-   "πάντα": [
-    "alle",
-    "πᾶς, Akk. Pl. n.",
+   "ἀπὸ": [
+    "vor, von",
+    "Präposition mit Genitiv",
     "",
     []
    ],
-   "τὰ": [
-    "die",
-    "Artikel, Akk. Pl. n.",
+   "σοφῶν": [
+    "Weisen",
+    "σοφός, Gen. Pl. m.",
     "",
     []
    ],
-   "μέλλοντα": [
-    "bevorstehenden",
+   "συνετῶν": [
+    "Verständigen",
+    "συνετός, Gen. Pl. m.",
+    "",
+    []
+   ],
+   "ἀπεκάλυψας": [
+    "du hast enthüllt",
     "",
     "",
     [
      [
       "Form",
-      "Präsens Partizip Aktiv, Akk. Pl. n."
+      "Aorist Indikativ Aktiv, 2. Sg."
      ],
      [
       "Grundform",
-      "μέλλω",
+      "ἀποκαλύπτω",
       1
      ],
      [
       "Infinitiv",
-      "μέλλειν",
+      "ἀποκαλύπτειν",
       1
      ],
      [
       "Aorist",
-      "ἐμέλλησα",
+      "ἀπεκάλυψα",
       1
      ],
      [
@@ -2552,14 +3597,44 @@
      ]
     ]
    ],
-   "γίνεσθαι": [
-    "zu geschehen",
+   "αὐτὰ": [
+    "es, sie",
+    "αὐτός, Akk. Pl. n.",
+    "",
+    []
+   ],
+   "νηπίοις": [
+    "Unmündigen",
+    "νήπιος, Dat. Pl. m.",
+    "",
+    []
+   ],
+   "ναί": [
+    "ja",
+    "Bejahungspartikel",
+    "",
+    []
+   ],
+   "πατήρ": [
+    "Vater",
+    "πατήρ, Nom. Sg. m. (hier als Anrede mit Artikel)",
+    "",
+    []
+   ],
+   "οὕτως": [
+    "so",
+    "Adverb",
+    "",
+    []
+   ],
+   "ἐγένετο": [
+    "wurde, war",
     "",
     "",
     [
      [
       "Form",
-      "Präsens Infinitiv Medium"
+      "Aorist Indikativ Medium, 3. Sg."
      ],
      [
       "Grundform",
@@ -2583,355 +3658,850 @@
      ]
     ]
    ],
-   "σταθῆναι": [
-    "zu stehen, hinzutreten",
+   "εὐδοκία": [
+    "Wohlgefallen",
+    "εὐδοκία, Nom. Sg. f.",
+    "",
+    []
+   ],
+   "ἔμπροσθέν": [
+    "vor",
+    "Präposition mit Genitiv (Akzent durch Enklitikon σου)",
+    "",
+    []
+   ],
+   "σου": [
+    "dir, deiner",
+    "σύ, Gen. Sg. (enklitisch)",
+    "",
+    []
+   ],
+   "στραφεὶς": [
+    "sich umwendend",
     "",
     "",
     [
      [
       "Form",
-      "Aorist Infinitiv Passiv"
+      "Aorist Partizip Passiv, Nom. Sg. m."
      ],
      [
       "Grundform",
-      "ἵστημι",
+      "στρέφω",
       1
      ],
      [
       "Infinitiv",
-      "ἱστάναι",
+      "στρέφειν",
       1
      ],
      [
       "Aorist",
-      "ἔστησα",
+      "ἔστρεψα",
       1
      ],
      [
       "Perfekt",
-      "ἕστηκα",
+      "ἔστροφα",
       1
      ]
     ]
    ],
-   "ἔμπροσθεν": [
-    "vor",
-    "Präposition mit Genitiv",
+   "πρὸς": [
+    "zu",
+    "Präposition mit Akk.",
     "",
     []
    ],
-   "τοῦ": [
-    "des, dem",
-    "Artikel, Gen. Sg. m.",
+   "τοὺς": [
+    "die",
+    "Artikel, Akk. Pl. m.",
     "",
     []
    ],
-   "υἱοῦ": [
+   "μαθητὰς": [
+    "Jünger",
+    "μαθητής, Akk. Pl. m.",
+    "",
+    []
+   ],
+   "εἶπε": [
+    "sprach",
+    "",
+    "",
+    [
+     [
+      "Form",
+      "Aorist Indikativ Aktiv, 3. Sg. (ohne ν ephelkystikon)"
+     ],
+     [
+      "Grundform",
+      "λέγω",
+      1
+     ],
+     [
+      "Infinitiv",
+      "λέγειν",
+      1
+     ],
+     [
+      "Aorist",
+      "εἶπον",
+      1
+     ],
+     [
+      "Perfekt",
+      "εἴρηκα",
+      1
+     ]
+    ]
+   ],
+   "πάντα": [
+    "alles",
+    "πᾶς, Nom. Pl. n.",
+    "",
+    []
+   ],
+   "παρεδόθη": [
+    "wurde übergeben",
+    "",
+    "",
+    [
+     [
+      "Form",
+      "Aorist Indikativ Passiv, 3. Sg."
+     ],
+     [
+      "Grundform",
+      "παραδίδωμι",
+      1
+     ],
+     [
+      "Infinitiv",
+      "παραδιδόναι",
+      1
+     ],
+     [
+      "Aorist",
+      "παρέδωκα",
+      1
+     ],
+     [
+      "Perfekt",
+      "παραδέδωκα",
+      1
+     ]
+    ]
+   ],
+   "μοι": [
+    "mir",
+    "ἐγώ, Dat. Sg. (enklitisch)",
+    "",
+    []
+   ],
+   "ὑπὸ": [
+    "von",
+    "Präposition mit Genitiv (Urheber)",
+    "",
+    []
+   ],
+   "πατρός": [
+    "Vater",
+    "πατήρ, Gen. Sg. m.",
+    "",
+    []
+   ],
+   "μου": [
+    "meines",
+    "ἐγώ, Gen. Sg. (enklitisch)",
+    "",
+    []
+   ],
+   "οὐδεὶς": [
+    "niemand",
+    "οὐδείς, Nom. Sg. m.",
+    "",
+    []
+   ],
+   "γινώσκει": [
+    "erkennt, kennt",
+    "",
+    "",
+    [
+     [
+      "Form",
+      "Präsens Indikativ Aktiv, 3. Sg."
+     ],
+     [
+      "Grundform",
+      "γινώσκω",
+      1
+     ],
+     [
+      "Infinitiv",
+      "γινώσκειν",
+      1
+     ],
+     [
+      "Aorist",
+      "ἔγνων",
+      1
+     ],
+     [
+      "Perfekt",
+      "ἔγνωκα",
+      1
+     ]
+    ]
+   ],
+   "τίς": [
+    "wer",
+    "Fragepronomen, Nom. Sg. m.",
+    "",
+    []
+   ],
+   "ἐστιν": [
+    "ist",
+    "",
+    "",
+    [
+     [
+      "Form",
+      "Präsens Indikativ, 3. Sg. (enklitisch)"
+     ],
+     [
+      "Grundform",
+      "εἰμί",
+      1
+     ],
+     [
+      "Infinitiv",
+      "εἶναι",
+      1
+     ],
+     [
+      "Aorist",
+      "—",
+      1
+     ],
+     [
+      "Perfekt",
+      "—",
+      1
+     ]
+    ]
+   ],
+   "υἱός": [
     "Sohn",
-    "υἱός, Gen. Sg. m. (nach ἔμπροσθεν)",
+    "υἱός, Nom. Sg. m.",
     "",
     []
    ],
-   "ἀνθρώπου": [
-    "des Menschen",
-    "ἄνθρωπος, Gen. Sg. m.",
+   "εἰ": [
+    "wenn",
+    "Konjunktion; εἰ μή = ausser",
     "",
     []
+   ],
+   "μὴ": [
+    "nicht",
+    "Negation; εἰ μή = ausser",
+    "",
+    []
+   ],
+   "ᾧ": [
+    "wem",
+    "ὅς, Dat. Sg. m. (Relativpronomen)",
+    "",
+    []
+   ],
+   "ἐὰν": [
+    "(auch) immer",
+    "Partikel mit Konjunktiv; ᾧ ἐάν = wem auch immer",
+    "",
+    []
+   ],
+   "βούληται": [
+    "(er) will",
+    "",
+    "",
+    [
+     [
+      "Form",
+      "Präsens Konjunktiv Medium, 3. Sg."
+     ],
+     [
+      "Grundform",
+      "βούλομαι",
+      1
+     ],
+     [
+      "Infinitiv",
+      "βούλεσθαι",
+      1
+     ],
+     [
+      "Aorist",
+      "ἐβουλήθην",
+      1
+     ],
+     [
+      "Perfekt",
+      "βεβούλημαι",
+      1
+     ]
+    ]
+   ],
+   "υἱὸς": [
+    "Sohn",
+    "υἱός, Nom. Sg. m.",
+    "",
+    []
+   ],
+   "ἀποκαλύψαι": [
+    "enthüllen",
+    "",
+    "",
+    [
+     [
+      "Form",
+      "Aorist Infinitiv Aktiv"
+     ],
+     [
+      "Grundform",
+      "ἀποκαλύπτω",
+      1
+     ],
+     [
+      "Infinitiv",
+      "ἀποκαλύπτειν",
+      1
+     ],
+     [
+      "Aorist",
+      "ἀπεκάλυψα",
+      1
+     ],
+     [
+      "Perfekt",
+      "—",
+      1
+     ]
+    ]
+   ],
+   "κατ᾽": [
+    "gemäss, für sich",
+    "κατά vor Vokal; κατ᾽ ἰδίαν = abseits, allein",
+    "",
+    []
+   ],
+   "ἰδίαν": [
+    "eigen(e)",
+    "ἴδιος, Akk. Sg. f.; κατ᾽ ἰδίαν = für sich allein",
+    "",
+    []
+   ],
+   "μακάριοι": [
+    "selig",
+    "μακάριος, Nom. Pl. m.",
+    "",
+    []
+   ],
+   "οἱ": [
+    "die",
+    "Artikel, Nom. Pl. m.",
+    "",
+    []
+   ],
+   "ὀφθαλμοὶ": [
+    "Augen",
+    "ὀφθαλμός, Nom. Pl. m.",
+    "",
+    []
+   ],
+   "βλέποντες": [
+    "sehenden",
+    "",
+    "",
+    [
+     [
+      "Form",
+      "Präsens Partizip Aktiv, Nom. Pl. m."
+     ],
+     [
+      "Grundform",
+      "βλέπω",
+      1
+     ],
+     [
+      "Infinitiv",
+      "βλέπειν",
+      1
+     ],
+     [
+      "Aorist",
+      "ἔβλεψα",
+      1
+     ],
+     [
+      "Perfekt",
+      "—",
+      1
+     ]
+    ]
+   ],
+   "ἃ": [
+    "was",
+    "ὅς, Akk. Pl. n. (Relativpronomen)",
+    "",
+    []
+   ],
+   "βλέπετε": [
+    "ihr seht",
+    "",
+    "",
+    [
+     [
+      "Form",
+      "Präsens Indikativ Aktiv, 2. Pl."
+     ],
+     [
+      "Grundform",
+      "βλέπω",
+      1
+     ],
+     [
+      "Infinitiv",
+      "βλέπειν",
+      1
+     ],
+     [
+      "Aorist",
+      "ἔβλεψα",
+      1
+     ],
+     [
+      "Perfekt",
+      "—",
+      1
+     ]
+    ]
+   ],
+   "λέγω": [
+    "ich sage",
+    "",
+    "",
+    [
+     [
+      "Form",
+      "Präsens Indikativ Aktiv, 1. Sg."
+     ],
+     [
+      "Grundform",
+      "λέγω",
+      1
+     ],
+     [
+      "Infinitiv",
+      "λέγειν",
+      1
+     ],
+     [
+      "Aorist",
+      "εἶπον",
+      1
+     ],
+     [
+      "Perfekt",
+      "εἴρηκα",
+      1
+     ]
+    ]
+   ],
+   "γὰρ": [
+    "denn",
+    "Partikel (nachgestellt)",
+    "",
+    []
+   ],
+   "ὑμῖν": [
+    "euch",
+    "σύ, Dat. Pl.",
+    "",
+    []
+   ],
+   "πολλοὶ": [
+    "viele",
+    "πολύς, Nom. Pl. m.",
+    "",
+    []
+   ],
+   "προφῆται": [
+    "Propheten",
+    "προφήτης, Nom. Pl. m.",
+    "",
+    []
+   ],
+   "βασιλεῖς": [
+    "Könige",
+    "βασιλεύς, Nom. Pl. m.",
+    "",
+    []
+   ],
+   "ἠθέλησαν": [
+    "wollten",
+    "",
+    "",
+    [
+     [
+      "Form",
+      "Aorist Indikativ Aktiv, 3. Pl."
+     ],
+     [
+      "Grundform",
+      "θέλω",
+      1
+     ],
+     [
+      "Infinitiv",
+      "θέλειν",
+      1
+     ],
+     [
+      "Aorist",
+      "ἠθέλησα",
+      1
+     ],
+     [
+      "Perfekt",
+      "ἠθέληκα",
+      1
+     ]
+    ]
+   ],
+   "ἰδεῖν": [
+    "sehen",
+    "",
+    "",
+    [
+     [
+      "Form",
+      "Aorist Infinitiv Aktiv"
+     ],
+     [
+      "Grundform",
+      "ὁράω",
+      1
+     ],
+     [
+      "Infinitiv",
+      "ὁρᾶν",
+      1
+     ],
+     [
+      "Aorist",
+      "εἶδον",
+      1
+     ],
+     [
+      "Perfekt",
+      "ἑώρακα",
+      1
+     ]
+    ]
+   ],
+   "ὑμεῖς": [
+    "ihr",
+    "σύ, Nom. Pl.",
+    "",
+    []
+   ],
+   "οὐκ": [
+    "nicht",
+    "Negation vor Vokal",
+    "",
+    []
+   ],
+   "εἶδον": [
+    "sahen",
+    "",
+    "",
+    [
+     [
+      "Form",
+      "Aorist Indikativ Aktiv, 3. Pl."
+     ],
+     [
+      "Grundform",
+      "ὁράω",
+      1
+     ],
+     [
+      "Infinitiv",
+      "ὁρᾶν",
+      1
+     ],
+     [
+      "Aorist",
+      "εἶδον",
+      1
+     ],
+     [
+      "Perfekt",
+      "ἑώρακα",
+      1
+     ]
+    ]
+   ],
+   "ἀκοῦσαι": [
+    "hören",
+    "",
+    "",
+    [
+     [
+      "Form",
+      "Aorist Infinitiv Aktiv"
+     ],
+     [
+      "Grundform",
+      "ἀκούω",
+      1
+     ],
+     [
+      "Infinitiv",
+      "ἀκούειν",
+      1
+     ],
+     [
+      "Aorist",
+      "ἤκουσα",
+      1
+     ],
+     [
+      "Perfekt",
+      "ἀκήκοα",
+      1
+     ]
+    ]
+   ],
+   "ἀκούετε": [
+    "ihr hört",
+    "",
+    "",
+    [
+     [
+      "Form",
+      "Präsens Indikativ Aktiv, 2. Pl."
+     ],
+     [
+      "Grundform",
+      "ἀκούω",
+      1
+     ],
+     [
+      "Infinitiv",
+      "ἀκούειν",
+      1
+     ],
+     [
+      "Aorist",
+      "ἤκουσα",
+      1
+     ],
+     [
+      "Perfekt",
+      "ἀκήκοα",
+      1
+     ]
+    ]
+   ],
+   "ἤκουσαν": [
+    "hörten",
+    "",
+    "",
+    [
+     [
+      "Form",
+      "Aorist Indikativ Aktiv, 3. Pl."
+     ],
+     [
+      "Grundform",
+      "ἀκούω",
+      1
+     ],
+     [
+      "Infinitiv",
+      "ἀκούειν",
+      1
+     ],
+     [
+      "Aorist",
+      "ἤκουσα",
+      1
+     ],
+     [
+      "Perfekt",
+      "ἀκήκοα",
+      1
+     ]
+    ]
    ]
   },
   "syc": {
-   "ܐܙܕܗܪܘ": [
-    "hütet euch",
-    "Imperativ m. Pl. Etpaʿʿal (ܐܙܕܗܪ) von ܙܗܪ (vgl. arab. حذر)",
-    "ezdahar",
+   "ܒܗ": [
+    "in ihr",
+    "ܒ = in + Suffix 3. f. Sg.; ܒܗ ܒܫܥܬܐ = in eben jener Stunde",
+    "boh",
     [
      [
       "Grundform",
-      "ܐܶܙܕܰܗܰܪ",
+      "ܒ",
       1
      ]
     ]
    ],
-   "ܕܝܢ": [
-    "aber",
-    "Partikel (nachgestellt)",
-    "den",
+   "ܒܫܥܬܐ": [
+    "in der Stunde",
+    "ܒ = in; vgl. arab. ساعة",
+    "bshoʿtho",
+    [
+     [
+      "Grundform",
+      "ܫܳܥܬܳܐ",
+      1
+     ]
+    ]
+   ],
+   "ܪܘܙ": [
+    "frohlockte",
+    "Perfekt 3. m. Sg. Paʿʿel",
+    "rawwez",
+    [
+     [
+      "Grundform",
+      "ܪܰܘܶܙ",
+      1
+     ]
+    ]
+   ],
+   "ܝܫܘܥ": [
+    "Jesus",
+    "Eigenname",
+    "yeshuʿ",
     []
    ],
-   "ܒܢܦܫܟܘܢ": [
-    "bei euch selbst",
-    "ܒ = in, bei; ܢܦܫܐ (Seele, selbst) + Suffix 2. m. Pl. (vgl. arab. نفس)",
-    "bnafshkun",
+   "ܒܪܘܚܐ": [
+    "im Geist",
+    "ܒ = in; vgl. arab. روح",
+    "bruḥo",
     [
      [
       "Grundform",
-      "ܢܰܦܫܳܐ",
+      "ܪܽܘܚܳܐ",
       1
      ]
     ]
    ],
-   "ܕܠܐ": [
-    "damit nicht",
-    "ܕ = dass; ܠܐ = nicht (vgl. arab. لا)",
-    "dlo",
-    []
-   ],
-   "ܡܬܘܡ": [
-    "je, etwa",
-    "Adverb; ܕܠܐ ܡܬܘܡ = damit nicht etwa",
-    "mtum",
-    []
-   ],
-   "ܢܐܩܪܘܢ": [
-    "(sie) schwer werden",
-    "Imperfekt 3. m. Pl. Peʿal von ܝܩܪ (schwer sein; vgl. arab. وقر)",
-    "neqrun",
+   "ܕܩܘܕܫܐ": [
+    "der Heiligkeit",
+    "ܕ = von (Genitiv); ܪܘܚܐ ܕܩܘܕܫܐ = Heiliger Geist; vgl. arab. قدس",
+    "dqudsho",
     [
      [
       "Grundform",
-      "ܝܺܩܰܪ",
+      "ܩܽܘܕܫܳܐ",
       1
      ]
     ]
    ],
-   "ܠܒܘܬܟܘܢ": [
-    "eure Herzen",
-    "ܠܒܘܬܐ, Pl. von ܠܶܒܳܐ + Suffix 2. m. Pl. (vgl. arab. لب)",
-    "lebwothkun",
+   "ܘܐܡܪ": [
+    "und sprach",
+    "ܘ = und; Perfekt 3. m. Sg. Peʿal (vgl. arab. أمر)",
+    "wemar",
     [
      [
       "Grundform",
-      "ܠܶܒܳܐ",
+      "ܐܶܡܰܪ",
       1
      ]
     ]
    ],
-   "ܒܐܣܘܛܘܬܐ": [
-    "durch Ausschweifung",
-    "ܒ = durch; aus griech. ἀσωτία",
-    "basuṭutho",
+   "ܡܘܕܐ": [
+    "preisend, bekennend",
+    "Partizip Aktiv m. Sg. Afʿel von ܝܕܐ",
+    "mawde",
     [
      [
       "Grundform",
-      "ܐܰܣܽܘܛܽܘܬܳܐ",
+      "ܐܰܘܕܺܝ",
       1
      ]
     ]
    ],
-   "ܘܒܪܘܝܘܬܐ": [
-    "und durch Trunkenheit",
-    "ܘ = und; ܒ = durch; von ܪܘܐ (trunken sein; vgl. arab. روي)",
-    "wabrawyutho",
+   "ܐܢܐ": [
+    "ich",
+    "Personalpronomen 1. Sg. (mit Partizip: ich preise)",
+    "eno",
     [
      [
       "Grundform",
-      "ܪܰܘܝܽܘܬܳܐ",
+      "ܐܶܢܳܐ",
       1
      ]
     ]
    ],
-   "ܘܒܨܦܬܐ": [
-    "und durch die Sorge",
-    "ܘ = und; ܒ = durch",
-    "wabṣafto",
+   "ܠܟ": [
+    "dir",
+    "ܠ = zu + Suffix 2. m. Sg. (vgl. arab. لك)",
+    "lokh",
     [
      [
       "Grundform",
-      "ܨܰܦܬܳܐ",
+      "ܠ",
       1
      ]
     ]
    ],
-   "ܕܥܠܡܐ": [
-    "der Welt",
-    "ܕ = von (Genitiv); vgl. arab. عالم",
-    "dʿolmo",
+   "ܐܒܝ": [
+    "mein Vater",
+    "ܐܒܐ + Suffix 1. Sg. (vgl. arab. أبي)",
+    "ob",
     [
      [
       "Grundform",
-      "ܥܳܠܡܳܐ",
+      "ܐܰܒܳܐ",
       1
      ]
     ]
    ],
-   "ܘܡܢ": [
-    "und von",
-    "ܘ = und; ܡܢ = von (vgl. arab. من)",
-    "wmen",
+   "ܡܪܐ": [
+    "Herr",
+    "Status emphaticus (vgl. arab. مرء)",
+    "moro",
     [
      [
       "Grundform",
-      "ܡܶܢ",
+      "ܡܳܪܳܐ",
       1
      ]
     ]
    ],
-   "ܫܠܝܐ": [
-    "Stille, Plötzlichkeit",
-    "ܡܢ ܫܠܝܐ = plötzlich",
-    "shelyo",
+   "ܕܫܡܝܐ": [
+    "des Himmels",
+    "ܕ = von; vgl. arab. سماء",
+    "dashmayo",
     [
      [
       "Grundform",
-      "ܫܶܠܝܳܐ",
+      "ܫܡܰܝܳܐ",
       1
      ]
     ]
    ],
-   "ܢܐܬܐ": [
-    "(er) komme",
-    "Imperfekt 3. m. Sg. Peʿal von ܐܬܐ (vgl. arab. أتى)",
-    "nethe",
-    [
-     [
-      "Grundform",
-      "ܐܶܬܳܐ",
-      1
-     ]
-    ]
-   ],
-   "ܥܠܝܟܘܢ": [
-    "über euch",
-    "ܥܠ + Suffix 2. m. Pl. (vgl. arab. عليكم)",
-    "ʿlaykun",
-    [
-     [
-      "Grundform",
-      "ܥܰܠ",
-      1
-     ]
-    ]
-   ],
-   "ܝܘܡܐ": [
-    "Tag",
-    "vgl. arab. يوم",
-    "yawmo",
-    [
-     [
-      "Grundform",
-      "ܝܰܘܡܳܐ",
-      1
-     ]
-    ]
-   ],
-   "ܗܘ": [
-    "jener",
-    "Demonstrativpronomen m. Sg.",
-    "haw",
-    [
-     [
-      "Grundform",
-      "ܗܰܘ",
-      1
-     ]
-    ]
-   ],
-   "ܐܝܟ": [
-    "wie",
-    "Präposition",
-    "ayk",
-    []
-   ],
-   "ܨܦܚܬܐ": [
-    "eine Schlinge, Falle",
-    "vgl. ܨܦܚ (einfangen)",
-    "ṣafḥto",
-    [
-     [
-      "Grundform",
-      "ܨܰܦܚܬܳܐ",
-      1
-     ]
-    ]
-   ],
-   "ܓܝܪ": [
-    "denn",
-    "Partikel (nachgestellt), aus griech. γάρ",
-    "ger",
-    []
-   ],
-   "ܢܨܦܚ": [
-    "(er) wird überfallen, einfangen",
-    "Imperfekt 3. m. Sg. Peʿal von ܨܦܚ",
-    "neṣpaḥ",
-    [
-     [
-      "Grundform",
-      "ܨܦܰܚ",
-      1
-     ]
-    ]
-   ],
-   "ܥܠ": [
-    "auf, über",
-    "Präposition (vgl. arab. على)",
-    "ʿal",
-    []
-   ],
-   "ܟܠܗܘܢ": [
-    "sie alle",
-    "ܟܠ + Suffix 3. m. Pl. (vgl. arab. كلهم)",
-    "kulhun",
-    [
-     [
-      "Grundform",
-      "ܟܽܠ",
-      1
-     ]
-    ]
-   ],
-   "ܐܝܠܝܢ": [
-    "diejenigen",
-    "Demonstrativpronomen Pl.",
-    "aylen",
-    [
-     [
-      "Grundform",
-      "ܗܳܢܳܐ",
-      1
-     ]
-    ]
-   ],
-   "ܕܝܬܒܝܢ": [
-    "die sitzen, wohnen",
-    "ܕ = die; Partizip m. Pl. Peʿal von ܝܬܒ (vgl. arab. وثب)",
-    "dyothbin",
-    [
-     [
-      "Grundform",
-      "ܝܺܬܶܒ",
-      1
-     ]
-    ]
-   ],
-   "ܐܦܝܗ": [
-    "ihr Angesicht",
-    "ܐܦܐ (Pl. Gesicht) + Suffix 3. f. Sg.",
-    "afeh",
-    [
-     [
-      "Grundform",
-      "ܐܰܦܶܐ",
-      1
-     ]
-    ]
-   ],
-   "ܕܟܠܗ": [
-    "der ganzen",
-    "ܕ = von; ܟܠ + Suffix 3. f. Sg.",
-    "dkuloh",
-    [
-     [
-      "Grundform",
-      "ܟܽܠ",
-      1
-     ]
-    ]
-   ],
-   "ܐܪܥܐ": [
-    "Erde",
-    "vgl. arab. أرض",
-    "arʿo",
+   "ܘܕܐܪܥܐ": [
+    "und der Erde",
+    "ܘ = und; ܕ = von; vgl. arab. أرض",
+    "wdarʿo",
     [
      [
       "Grundform",
@@ -2940,92 +4510,20 @@
      ]
     ]
    ],
-   "ܗܘܘ": [
-    "seid",
-    "Imperativ m. Pl. Peʿal von ܗܘܐ; mit Partizip: seid ... (dauernd)",
-    "hwaw",
+   "ܕܟܣܝܬ": [
+    "dass du verborgen hast",
+    "ܕ = dass; Perfekt 2. m. Sg. Paʿʿel von ܟܣܐ (vgl. arab. كسا)",
+    "dakasit",
     [
      [
       "Grundform",
-      "ܗܘܳܐ",
+      "ܟܰܣܺܝ",
       1
      ]
     ]
-   ],
-   "ܗܟܝܠ": [
-    "also",
-    "Partikel",
-    "hokil",
-    []
-   ],
-   "ܫܗܪܝܢ": [
-    "wachend",
-    "Partizip m. Pl. Peʿal von ܫܗܪ (vgl. arab. سهر)",
-    "shohrin",
-    [
-     [
-      "Grundform",
-      "ܫܗܰܪ",
-      1
-     ]
-    ]
-   ],
-   "ܒܟܠܙܒܢ": [
-    "allezeit",
-    "ܒ = in; ܟܠ (jeder) + ܙܒܢ (Zeit; vgl. arab. زمن)",
-    "bkulzban",
-    [
-     [
-      "Grundform",
-      "ܙܒܰܢܳܐ",
-      1
-     ]
-    ]
-   ],
-   "ܘܡܨܠܝܢ": [
-    "und betend",
-    "ܘ = und; Partizip m. Pl. Paʿʿel von ܨܠܐ (vgl. arab. صلى)",
-    "wmṣalen",
-    [
-     [
-      "Grundform",
-      "ܨܰܠܺܝ",
-      1
-     ]
-    ]
-   ],
-   "ܕܬܫܘܘܢ": [
-    "dass ihr würdig seid",
-    "ܕ = dass; Imperfekt 2. m. Pl. Peʿal von ܫܘܐ (gleich, wert sein; vgl. arab. سوي)",
-    "dteshwun",
-    [
-     [
-      "Grundform",
-      "ܫܘܳܐ",
-      1
-     ]
-    ]
-   ],
-   "ܠܡܥܪܩ": [
-    "zu entfliehen",
-    "ܠ = zu; Infinitiv Peʿal von ܥܪܩ (fliehen)",
-    "lmeʿraq",
-    [
-     [
-      "Grundform",
-      "ܥܪܰܩ",
-      1
-     ]
-    ]
-   ],
-   "ܡܢ": [
-    "vor, von",
-    "Präposition (vgl. arab. من)",
-    "men",
-    []
    ],
    "ܗܠܝܢ": [
-    "diesen",
+    "diese (Dinge)",
     "Demonstrativpronomen Pl.",
     "holen",
     [
@@ -3036,22 +4534,106 @@
      ]
     ]
    ],
-   "ܕܥܬܝܕܢ": [
-    "die bevorstehen",
-    "ܕ = die; Adjektiv ܥܬܝܕ (bereit, künftig; vgl. arab. عتيد), f. Pl.",
-    "dʿatidon",
+   "ܡܢ": [
+    "von, vor",
+    "Präposition (vgl. arab. من)",
+    "men",
+    []
+   ],
+   "ܚܟܝܡܐ": [
+    "den Weisen",
+    "Pl. (vgl. arab. حكيم)",
+    "ḥakime",
     [
      [
       "Grundform",
-      "ܥܰܬܺܝܕܳܐ",
+      "ܚܰܟܺܝܡܳܐ",
       1
      ]
     ]
    ],
-   "ܠܡܗܘܐ": [
-    "zu geschehen",
-    "ܠ = zu; Infinitiv Peʿal von ܗܘܐ",
-    "lmehwo",
+   "ܘܡܢ": [
+    "und von",
+    "ܘ = und; ܡܢ = von",
+    "wmen",
+    [
+     [
+      "Grundform",
+      "ܡܶܢ",
+      1
+     ]
+    ]
+   ],
+   "ܣܟܘܠܬܢܐ": [
+    "den Verständigen",
+    "Pl. von ܣܰܟܽܘܠܬܳܢܳܐ (verständig)",
+    "sakultone",
+    [
+     [
+      "Grundform",
+      "ܣܰܟܽܘܠܬܳܢܳܐ",
+      1
+     ]
+    ]
+   ],
+   "ܘܓܠܝܬ": [
+    "und du hast offenbart",
+    "ܘ = und; Perfekt 2. m. Sg. Paʿʿel von ܓܠܐ (vgl. arab. جلا)",
+    "wgalit",
+    [
+     [
+      "Grundform",
+      "ܓܠܳܐ",
+      1
+     ]
+    ]
+   ],
+   "ܐܢܝܢ": [
+    "sie (f. Pl.)",
+    "Personalpronomen 3. f. Pl. als Objekt",
+    "enen",
+    [
+     [
+      "Grundform",
+      "ܐܶܢܶܝܢ",
+      1
+     ]
+    ]
+   ],
+   "ܠܝܠܘܕܐ": [
+    "den Kindern",
+    "ܠ = zu; Pl. von ܝܰܠܽܘܕܳܐ (vgl. arab. ولد)",
+    "lyalude",
+    [
+     [
+      "Grundform",
+      "ܝܰܠܽܘܕܳܐ",
+      1
+     ]
+    ]
+   ],
+   "ܐܝܢ": [
+    "ja",
+    "Bejahungspartikel",
+    "in",
+    []
+   ],
+   "ܕܗܟܢܐ": [
+    "denn so",
+    "ܕ = denn; ܗܟܢܐ = so",
+    "dhokano",
+    [
+     [
+      "Grundform",
+      "ܗܳܟܰܢܳܐ",
+      1
+     ]
+    ]
+   ],
+   "ܗܘܐ": [
+    "war",
+    "Perfekt 3. m. Sg. Peʿal",
+    "hwo",
     [
      [
       "Grundform",
@@ -3060,28 +4642,160 @@
      ]
     ]
    ],
-   "ܘܬܩܘܡܘܢ": [
-    "und (dass) ihr steht",
-    "ܘ = und; Imperfekt 2. m. Pl. Peʿal von ܩܘܡ (vgl. arab. قام)",
-    "wthqumun",
+   "ܨܒܝܢܐ": [
+    "Wille, Wohlgefallen",
+    "Status emphaticus",
+    "ṣebyono",
     [
      [
       "Grundform",
-      "ܩܳܡ",
+      "ܨܶܒܝܳܢܳܐ",
       1
      ]
     ]
    ],
-   "ܩܕܡ": [
-    "vor",
-    "Präposition (vgl. arab. قدام)",
-    "qdom",
+   "ܩܕܡܝܟ": [
+    "vor dir",
+    "ܩܕܡ = vor + Suffix 2. m. Sg. (vgl. arab. قدام)",
+    "qdomayk",
+    [
+     [
+      "Grundform",
+      "ܩܕܳܡ",
+      1
+     ]
+    ]
+   ],
+   "ܘܐܬܦܢܝ": [
+    "und er wandte sich um",
+    "ܘ = und; Perfekt 3. m. Sg. Etpaʿʿal von ܦܢܐ (vgl. hebr. פנה)",
+    "wetpni",
+    [
+     [
+      "Grundform",
+      "ܦܢܳܐ",
+      1
+     ]
+    ]
+   ],
+   "ܠܘܬ": [
+    "zu",
+    "Präposition",
+    "lwoth",
     []
    ],
-   "ܒܪܗ": [
-    "seinem Sohn",
-    "ܒܪܐ (Sohn) + Suffix 3. m. Sg. (vgl. arab. ابن)",
-    "breh",
+   "ܬܠܡܝܕܘܗܝ": [
+    "seinen Jüngern",
+    "Pl. + Suffix 3. m. Sg. (vgl. arab. تلميذ)",
+    "talmidaw",
+    [
+     [
+      "Grundform",
+      "ܬܰܠܡܺܝܕܳܐ",
+      1
+     ]
+    ]
+   ],
+   "ܠܗܘܢ": [
+    "zu ihnen",
+    "ܠ = zu + Suffix 3. m. Pl. (vgl. arab. لهم)",
+    "lhun",
+    [
+     [
+      "Grundform",
+      "ܠ",
+      1
+     ]
+    ]
+   ],
+   "ܟܠ": [
+    "all, jedes",
+    "vgl. arab. كل",
+    "kul",
+    []
+   ],
+   "ܡܕܡ": [
+    "Ding, etwas",
+    "ܟܠ ܡܕܡ = alles",
+    "medem",
+    []
+   ],
+   "ܐܫܬܠܡ": [
+    "wurde übergeben",
+    "Perfekt 3. m. Sg. Eshtafʿal von ܫܠܡ (vgl. arab. سلّم)",
+    "eshtalam",
+    [
+     [
+      "Grundform",
+      "ܫܠܶܡ",
+      1
+     ]
+    ]
+   ],
+   "ܠܝ": [
+    "mir",
+    "ܠ = zu + Suffix 1. Sg. (vgl. arab. لي)",
+    "li",
+    [
+     [
+      "Grundform",
+      "ܠ",
+      1
+     ]
+    ]
+   ],
+   "ܘܠܐ": [
+    "und nicht",
+    "ܘ = und; ܠܐ = nicht (vgl. arab. لا)",
+    "wlo",
+    [
+     [
+      "Grundform",
+      "ܠܳܐ",
+      1
+     ]
+    ]
+   ],
+   "ܐܢܫ": [
+    "jemand",
+    "ܠܐ ܐܢܫ = niemand (vgl. arab. إنس)",
+    "nosh",
+    [
+     [
+      "Grundform",
+      "ܐܢܳܫ",
+      1
+     ]
+    ]
+   ],
+   "ܝܕܥ": [
+    "kennt",
+    "Partizip Aktiv m. Sg. Peʿal (vgl. hebr. ידע)",
+    "yodaʿ",
+    [
+     [
+      "Grundform",
+      "ܝܺܕܰܥ",
+      1
+     ]
+    ]
+   ],
+   "ܡܢܘ": [
+    "wer (ist)",
+    "ܡܢ (wer) + ܗܘ (er)",
+    "manu",
+    [
+     [
+      "Grundform",
+      "ܡܰܢ",
+      1
+     ]
+    ]
+   ],
+   "ܒܪܐ": [
+    "der Sohn",
+    "Status emphaticus (vgl. arab. ابن, hebr. בר)",
+    "bro",
     [
      [
       "Grundform",
@@ -3090,14 +4804,272 @@
      ]
     ]
    ],
-   "ܕܐܢܫܐ": [
-    "des Menschen",
-    "ܕ = von; ܒܪܗ ܕܐܢܫܐ = Menschensohn (vgl. arab. إنسان)",
-    "dnosho",
+   "ܐܠܐ": [
+    "ausser",
+    "ܐܠܐ ܐܢ = ausser (vgl. arab. إلا)",
+    "ello",
+    []
+   ],
+   "ܐܢ": [
+    "wenn",
+    "Konjunktion (vgl. arab. إن)",
+    "en",
+    []
+   ],
+   "ܐܒܐ": [
+    "der Vater",
+    "Status emphaticus (vgl. arab. أب)",
+    "abo",
     [
      [
       "Grundform",
-      "ܐܢܳܫܳܐ",
+      "ܐܰܒܳܐ",
+      1
+     ]
+    ]
+   ],
+   "ܘܡܢܘ": [
+    "und wer (ist)",
+    "ܘ = und; ܡܢ + ܗܘ",
+    "wmanu",
+    [
+     [
+      "Grundform",
+      "ܡܰܢ",
+      1
+     ]
+    ]
+   ],
+   "ܘܠܡܢ": [
+    "und wem",
+    "ܘ = und; ܠ = zu; ܡܢ = wer",
+    "walman",
+    [
+     [
+      "Grundform",
+      "ܡܰܢ",
+      1
+     ]
+    ]
+   ],
+   "ܕܨܒܐ": [
+    "der will",
+    "ܕ = der, welcher; Partizip Aktiv m. Sg. Peʿal",
+    "dṣobe",
+    [
+     [
+      "Grundform",
+      "ܨܒܳܐ",
+      1
+     ]
+    ]
+   ],
+   "ܕܢܓܠܐ": [
+    "dass er offenbare",
+    "ܕ = dass; Imperfekt 3. m. Sg. Peʿal von ܓܠܐ (vgl. arab. جلا)",
+    "dnegle",
+    [
+     [
+      "Grundform",
+      "ܓܠܳܐ",
+      1
+     ]
+    ]
+   ],
+   "ܒܠܚܘܕܝܗܘܢ": [
+    "für sich allein",
+    "ܒ = in; ܠܚܘܕ (allein) + Suffix 3. m. Pl.",
+    "balḥudayhun",
+    [
+     [
+      "Grundform",
+      "ܠܚܽܘܕ",
+      1
+     ]
+    ]
+   ],
+   "ܛܘܒܝܗܝܢ": [
+    "selig (sie)",
+    "ܛܘܒܐ (Seligkeit) + Suffix 3. f. Pl. (vgl. arab. طوبى)",
+    "ṭubayhen",
+    [
+     [
+      "Grundform",
+      "ܛܽܘܒܳܐ",
+      1
+     ]
+    ]
+   ],
+   "ܠܥܝܢܐ": [
+    "den Augen",
+    "ܠ = zu, für; Pl. von ܥܰܝܢܳܐ (vgl. arab. عين)",
+    "lʿayne",
+    [
+     [
+      "Grundform",
+      "ܥܰܝܢܳܐ",
+      1
+     ]
+    ]
+   ],
+   "ܕܚܙܝܢ": [
+    "die sehen",
+    "ܕ = die; Partizip Aktiv f. Pl. Peʿal (vgl. arab. حزا)",
+    "dḥozyon",
+    [
+     [
+      "Grundform",
+      "ܚܙܳܐ",
+      1
+     ]
+    ]
+   ],
+   "ܕܚܙܝܬܘܢ": [
+    "was ihr seht",
+    "ܕ = was; Partizip Aktiv m. Pl. + enklitisch 2. m. Pl.",
+    "dḥozetun",
+    [
+     [
+      "Grundform",
+      "ܚܙܳܐ",
+      1
+     ]
+    ]
+   ],
+   "ܐܡܪ": [
+    "sage",
+    "Partizip Aktiv m. Sg. Peʿal (vgl. arab. أمر)",
+    "omar",
+    [
+     [
+      "Grundform",
+      "ܐܶܡܰܪ",
+      1
+     ]
+    ]
+   ],
+   "ܠܟܘܢ": [
+    "euch",
+    "ܠ = zu + Suffix 2. m. Pl. (vgl. arab. لكم)",
+    "lkun",
+    [
+     [
+      "Grundform",
+      "ܠ",
+      1
+     ]
+    ]
+   ],
+   "ܓܝܪ": [
+    "denn",
+    "Partikel (nachgestellt, aus griech. γάρ)",
+    "ger",
+    []
+   ],
+   "ܕܣܓܝܐܐ": [
+    "dass viele",
+    "ܕ = dass; Pl. von ܣܰܓܺܝܐܳܐ",
+    "dsagiʾe",
+    [
+     [
+      "Grundform",
+      "ܣܰܓܺܝܐܳܐ",
+      1
+     ]
+    ]
+   ],
+   "ܢܒܝܐ": [
+    "Propheten",
+    "Pl. (vgl. arab. نبي)",
+    "nbiye",
+    [
+     [
+      "Grundform",
+      "ܢܒܺܝܳܐ",
+      1
+     ]
+    ]
+   ],
+   "ܘܡܠܟܐ": [
+    "und Könige",
+    "ܘ = und; Pl. (vgl. arab. ملك)",
+    "wmalke",
+    [
+     [
+      "Grundform",
+      "ܡܰܠܟܳܐ",
+      1
+     ]
+    ]
+   ],
+   "ܐܣܬܟܝܘ": [
+    "sehnten sich",
+    "Perfekt 3. m. Pl. Etpaʿʿal von ܣܟܐ (hoffen, erwarten)",
+    "estakiw",
+    [
+     [
+      "Grundform",
+      "ܣܟܳܐ",
+      1
+     ]
+    ]
+   ],
+   "ܠܡܚܙܐ": [
+    "zu sehen",
+    "ܠ = zu; Infinitiv Peʿal von ܚܙܐ",
+    "lmeḥzo",
+    [
+     [
+      "Grundform",
+      "ܚܙܳܐ",
+      1
+     ]
+    ]
+   ],
+   "ܚܙܘ": [
+    "sahen",
+    "Perfekt 3. m. Pl. Peʿal",
+    "ḥzaw",
+    [
+     [
+      "Grundform",
+      "ܚܙܳܐ",
+      1
+     ]
+    ]
+   ],
+   "ܘܠܡܫܡܥ": [
+    "und zu hören",
+    "ܘ = und; ܠ = zu; Infinitiv Peʿal (vgl. arab. سمع)",
+    "wlmeshmaʿ",
+    [
+     [
+      "Grundform",
+      "ܫܡܰܥ",
+      1
+     ]
+    ]
+   ],
+   "ܕܫܡܥܝܬܘܢ": [
+    "was ihr hört",
+    "ܕ = was; Partizip Aktiv m. Pl. + enklitisch 2. m. Pl.",
+    "dshomʿitun",
+    [
+     [
+      "Grundform",
+      "ܫܡܰܥ",
+      1
+     ]
+    ]
+   ],
+   "ܫܡܥܘ": [
+    "hörten",
+    "Perfekt 3. m. Pl. Peʿal (vgl. arab. سمعوا)",
+    "shmaʿw",
+    [
+     [
+      "Grundform",
+      "ܫܡܰܥ",
       1
      ]
     ]
@@ -3105,27 +5077,19 @@
   }
  },
  "notes": [
-  "Leseordnung: römisch-katholischer Kalender, Samstag der 34. Woche im Jahreskreis (letzter Tag des Kirchenjahres; Wochentagsreihe II); Evangelium Lk 21,34–36.",
-  "Syrisch: Peschitta in westsyrischer Schrift (Serto), Buchstabe für Buchstabe aus einer Umschrift übertragen; Vokalzeichen (ohne Pluralpunkte und Härtezeichen) und Aussprache westsyrisch, selbst gesetzt. Die Peschitta sagt in Vers 35 „wie eine Falle wird er überfallen“ (ܨܦܚܬܐ … ܢܨܦܚ) und in Vers 36 „vor seinem Sohn des Menschen“ (ܒܪܗ ܕܐܢܫܐ).",
-  "Latein: Vulgata (Clementina) nach lueur.org, abgeglichen mit catholicbible.online. Altgriechisch: Textus Receptus (Stephanus 1550) nach lueur.org; Grossschreibung und Satzzeichen ergänzt, in Vers 35 den Akzent der Vorlage „παγίς γὰρ“ zu „παγὶς γὰρ“ berichtigt.",
-  "Russisch: Synodalübersetzung (1876, gemeinfrei); die Online-Vorlagen waren bei diesem Lauf nicht abrufbar, die Verse 34–36 wurden aus dem Gedächtnis ergänzt. Englisch: Douay-Rheims (Challoner-Revision, gemeinfrei); catholicbibleonline.com war nicht abrufbar, der Text wurde über catholicbible.online abgerufen. Arabisch: Smith-Van-Dyck-Bibel (1865, gemeinfrei); die Online-Vorlagen waren nicht abrufbar, die Verse 34–36 wurden aus dem Gedächtnis ergänzt, Hamza-Schreibung und Satzzeichen vereinheitlicht. Persisch: Farsi Bible (International Bible Society, 1997), Vokalzeichen selbst gesetzt; die Vorlage fasst die Verse 34 und 35 zusammen («۳۴و۳۵»), der Text wurde nach Sätzen auf die beiden Verse aufgeteilt. Deutsch, Französisch, Italienisch und Spanisch sind eigene Übersetzungen nach dem griechischen Text, keine amtlichen Bibelausgaben."
+  "Leseordnung: römisch-katholischer Kalender, Dienstag der 1. Adventswoche; Evangelium Lk 10,21–24.",
+  "Syrisch: Peschitta in westsyrischer Schrift (Serto); Vokalzeichen (ohne Pluralpunkte und Härtezeichen) und Aussprache westsyrisch, selbst gesetzt. Das Interlinear-PDF von biblehub war bei diesem Lauf nicht abrufbar; der Konsonantentext wurde aus dem Gedächtnis ergänzt und konnte nicht mit der Umschrift abgeglichen werden. Die Peschitta beginnt wie der Textus Receptus Vers 22 mit „und er wandte sich zu seinen Jüngern“ (ܘܐܬܦܢܝ ܠܘܬ ܬܠܡܝܕܘܗܝ) und sagt in Vers 21 „im Heiligen Geist“ (ܒܪܘܚܐ ܕܩܘܕܫܐ).",
+  "Latein: Vulgata (Clementina); Altgriechisch: Textus Receptus (Stephanus 1550). lueur.org war bei diesem Lauf nicht abrufbar; beide Texte wurden aus dem Gedächtnis ergänzt, Grossschreibung und Satzzeichen ergänzt. Der Textus Receptus hat am Anfang von Vers 22 „Καὶ στραφεὶς πρὸς τοὺς μαθητὰς εἶπε“, das in der Vulgata fehlt.",
+  "Russisch: Synodalübersetzung (1876, gemeinfrei); die Online-Vorlagen waren nicht abrufbar, die Verse 21–24 wurden aus dem Gedächtnis ergänzt. Englisch: Douay-Rheims (Challoner-Revision, gemeinfrei); catholicbibleonline.com war nicht abrufbar, der Text wurde über ccel.org abgerufen. Arabisch: Smith-Van-Dyck-Bibel (1865, gemeinfrei); die Online-Vorlagen waren nicht abrufbar, die Verse 21–24 wurden aus dem Gedächtnis ergänzt, Hamza-Schreibung und Satzzeichen vereinheitlicht. Persisch: Farsi Bible (International Bible Society, 1997), Vokalzeichen selbst gesetzt; am Ende von Vers 24 das schliessende Anführungszeichen ergänzt. Deutsch, Französisch, Italienisch und Spanisch sind eigene Übersetzungen nach dem griechischen Text, keine amtlichen Bibelausgaben."
  ],
  "sources": [
   {
-   "url": "https://mail.biblehub.com/aramaic-english/pdf/Luke_21.pdf",
-   "title": "Peschitta Lukas 21 (biblehub)"
+   "url": "https://ccel.org/c/challoner/douayrheims/Luke/10.html",
+   "title": "Douay-Rheims Lukas 10 (ccel.org)"
   },
   {
-   "url": "https://lueur.org/bible/luc21/KJV,TR1550,VULC",
-   "title": "Textus Receptus und Vulgata Lukas 21 (lueur.org)"
-  },
-  {
-   "url": "https://catholicbible.online/side_by_side/NT/Lk/ch_21",
-   "title": "Vulgata und Douay-Rheims Lukas 21 (catholicbible.online)"
-  },
-  {
-   "url": "https://catholicreadings.org/2811202-6/",
-   "title": "Lesungen Samstag der 34. Woche im Jahreskreis, 28.11.2026"
+   "url": "https://catholicreadings.org/0112202-6/",
+   "title": "Lesungen Dienstag der 1. Adventswoche, 01.12.2026"
   }
  ]
 }
