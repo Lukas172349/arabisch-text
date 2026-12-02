@@ -224,6 +224,34 @@ button.good{background:var(--good);border-color:var(--good);color:var(--surface)
 .lat-nav .more{flex-basis:100%;text-align:center;font-size:13px;color:var(--muted)}
 .lat-notes{font-size:13px;color:var(--muted);display:flex;flex-direction:column;gap:6px;padding-block:14px 40px}
 .lat-notes p{margin:0}
+/* Syrisch: Vokabeln mit Umschrift, drei Stufen, Quiz */
+.syr-levels{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 10px}
+.syr-row{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:0 0 14px;font-size:14px;color:var(--muted)}
+.syr-row button[aria-pressed="true"]{background:var(--fg);border-color:var(--fg);color:var(--bg)}
+.flash .tr,.quiz .tr{font-size:1.15rem;color:var(--accent);font-style:italic;letter-spacing:.01em}
+.flash .big.de,.quiz .big.de{font-family:var(--ui);font-size:1.6rem;direction:ltr;line-height:1.3;font-weight:600}
+.syr-rate{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin-top:14px}
+.syr-rate button{min-width:96px}
+.syr-rate .l1{border-color:var(--again);color:var(--again)}
+.syr-rate .l2{border-color:var(--root);color:var(--root)}
+.syr-rate .l3{background:var(--good);border-color:var(--good);color:var(--surface)}
+.lvl{display:inline-block;font-size:11px;font-weight:600;border-radius:999px;padding:1px 8px;border:1px solid var(--line);color:var(--muted);white-space:nowrap}
+.lvl.l1{border-color:var(--again);color:var(--again)} .lvl.l2{border-color:var(--root);color:var(--root)} .lvl.l3{border-color:var(--good);color:var(--good)}
+.syr-search{width:100%;font:15px var(--ui);padding:10px 14px;border:1px solid var(--line);border-radius:999px;background:var(--surface);color:var(--fg);margin:0 0 10px}
+.syr-list li{align-items:flex-start}
+.syr-list .ltr{display:block;color:var(--accent);font-style:italic;font-size:13px}
+.syr-list .lv{display:flex;gap:4px}
+.syr-list .lv button{padding:3px 9px;font-size:12px}
+.syr-list .lv button[aria-pressed="true"].l1{background:var(--again);border-color:var(--again);color:var(--surface)}
+.syr-list .lv button[aria-pressed="true"].l2{background:var(--root);border-color:var(--root);color:var(--surface)}
+.syr-list .lv button[aria-pressed="true"].l3{background:var(--good);border-color:var(--good);color:var(--surface)}
+.syr-setup{display:flex;flex-direction:column;gap:12px;align-items:center;width:100%}
+.syr-setup fieldset{border:1px solid var(--line);border-radius:12px;padding:8px 12px 12px;margin:0;width:100%;max-width:420px;display:flex;flex-wrap:wrap;gap:8px 14px;justify-content:center}
+.syr-setup legend{font-size:12px;color:var(--muted);text-transform:uppercase;letter-spacing:.06em;padding:0 6px}
+.syr-setup label{display:flex;gap:6px;align-items:center;font-size:15px}
+.syr-legend{font-size:13px;color:var(--muted);line-height:1.6}
+.quiz .misses .ltr{display:block;color:var(--accent);font-style:italic;font-size:13px}
+@media (max-width:480px){.syr-list .lar{min-width:70px;font-size:1.1rem}.syr-list .lv button{padding:3px 7px}}
 </style>
 </head>
 <body>
@@ -234,6 +262,7 @@ button.good{background:var(--good);border-color:var(--good);color:var(--surface)
     <button class="tab" id="tabCards" role="tab" aria-selected="false">Lernkarten<span class="count" id="cardCount">0</span></button>
     <button class="tab" id="tabEv" role="tab" aria-selected="false">Evangelium</button>
     <button class="tab" id="tabLat" role="tab" aria-selected="false">Latein</button>
+    <button class="tab" id="tabSyr" role="tab" aria-selected="false">Syrisch</button>
   </div>
   <div class="controls" id="player">
     <button id="prev" title="Vorheriger Absatz" aria-label="Vorheriger Absatz">⏮ Zurück</button>
@@ -298,6 +327,34 @@ button.good{background:var(--good);border-color:var(--good);color:var(--surface)
   <section class="lat-text" id="latText"></section>
   <nav class="lat-nav" id="latNav" aria-label="Abschnitte"></nav>
   <footer class="lat-notes" id="latNotes"></footer>
+</div>
+<div class="in" id="viewSyr" hidden>
+  <div class="modes" role="group" aria-label="Übungsart">
+    <button class="small" id="syrModeCards" aria-pressed="true">Karten üben</button>
+    <button class="small" id="syrModeQuiz" aria-pressed="false">Quiz</button>
+    <button class="small" id="syrModeList" aria-pressed="false">Wortliste</button>
+  </div>
+  <div id="syrCardsArea">
+    <p class="hint">Wähle einen Stapel. Nach dem Umdrehen teilst du das Wort selbst ein: Stufe 1 = schwer, Stufe 2 = unsicher, Stufe 3 = kann ich.</p>
+    <div class="syr-levels" id="syrLevels" role="group" aria-label="Stapel"></div>
+    <div class="syr-row" role="group" aria-label="Richtung">Richtung
+      <button class="small" id="syrDirAr" aria-pressed="true">Arabisch → Deutsch</button>
+      <button class="small" id="syrDirDe" aria-pressed="false">Deutsch → Arabisch</button>
+    </div>
+    <div class="flash" id="syrFlash"><p class="empty">Wörter werden geladen …</p></div>
+  </div>
+  <div class="quiz" id="syrQuiz" hidden></div>
+  <div id="syrListArea" hidden>
+    <input class="syr-search" id="syrSearch" type="search" placeholder="Suchen (Deutsch, Arabisch oder Umschrift) …" autocomplete="off">
+    <div class="syr-row" id="syrListFilter" role="group" aria-label="Filter"></div>
+    <ul class="list syr-list" id="syrList"></ul>
+  </div>
+  <section class="extra">
+    <h2>Aussprache</h2>
+    <p class="syr-legend" id="syrLegend"></p>
+    <p class="syr-legend">🔊 liest das Wort mit der arabischen Stimme deines Geräts vor. Diese spricht Hocharabisch – für die syrische Aussprache gilt die Umschrift.</p>
+    <p class="syr-legend" id="syrSource"></p>
+  </section>
 </div>
 <div class="ev-pop" id="evPop" hidden role="tooltip"></div>
 
@@ -615,17 +672,19 @@ $('tipSay').onclick=e=>{ e.stopPropagation(); if(selWord) say(wordView(selWord.t
 /* ---------- Ansicht wechseln ---------- */
 function showView(v){
   const cardsView = v==='cards';
-  $('viewText').hidden = v!=='text'; $('viewCards').hidden = !cardsView; $('viewEv').hidden = v!=='ev'; $('viewLat').hidden = v!=='lat'; $('player').hidden = v!=='text';
-  $('tabText').setAttribute('aria-selected', v==='text'); $('tabCards').setAttribute('aria-selected', cardsView); $('tabEv').setAttribute('aria-selected', v==='ev'); $('tabLat').setAttribute('aria-selected', v==='lat');
+  $('viewText').hidden = v!=='text'; $('viewCards').hidden = !cardsView; $('viewEv').hidden = v!=='ev'; $('viewLat').hidden = v!=='lat'; $('viewSyr').hidden = v!=='syr'; $('player').hidden = v!=='text';
+  $('tabText').setAttribute('aria-selected', v==='text'); $('tabCards').setAttribute('aria-selected', cardsView); $('tabEv').setAttribute('aria-selected', v==='ev'); $('tabLat').setAttribute('aria-selected', v==='lat'); $('tabSyr').setAttribute('aria-selected', v==='syr');
   hideTip(); evHide(); if(synth){ running=false; synth.cancel(); mark(-1); if(EV) evSayStop(); }
   if(cardsView){ lastKey=null; setMode('cards'); nextCard(); renderList(); }
   if(v==='ev') loadEv();
   if(v==='lat') loadLat();
+  if(v==='syr') loadSyr();
 }
 $('tabText').onclick=()=>showView('text');
 $('tabCards').onclick=()=>showView('cards');
 $('tabEv').onclick=()=>showView('ev');
 $('tabLat').onclick=()=>showView('lat');
+$('tabSyr').onclick=()=>showView('syr');
 
 /* ---------- Evangelium in mehreren Sprachen (Datei evangelium.json) ---------- */
 let EV=null, evLang=null, evSel=null, evScale=1;
@@ -964,6 +1023,180 @@ $('importFile').onchange=async e=>{
   }catch(err){ toast('Die Datei konnte nicht gelesen werden.'); }
   e.target.value='';
 };
+
+/* ---------- Syrisch: Vokabelliste (syrisch.json) mit Umschrift, 3 Stufen und Quiz ---------- */
+// Stufen werden in diesem Browser gespeichert: 0 = neu, 1 = schwer, 2 = unsicher, 3 = kann ich
+const SYR_STORE='syrisch-stufen-v1', SYR_QHIST='syrisch-quiz-verlauf';
+const SYR_LV={0:'Neu',1:'Stufe 1 · schwer',2:'Stufe 2 · unsicher',3:'Stufe 3 · kann ich'};
+const SYR_SHORT={0:'neu',1:'Stufe 1',2:'Stufe 2',3:'Stufe 3'};
+let SYR=null, syrLv={}, syrPile='0', syrDir='ar', syrCur=null, syrFlipped=false, syrQueue=[], syrQueueKey='', syrMode='cards', syrQuiz=null, syrListLv='all';
+try{ syrLv=JSON.parse(localStorage.getItem(SYR_STORE)||'{}')||{}; syrPile=localStorage.getItem('syr-pile')||'0'; syrDir=localStorage.getItem('syr-dir')||'ar'; }catch(e){ syrLv={}; }
+const syrSave=()=>{ try{ localStorage.setItem(SYR_STORE, JSON.stringify(syrLv)); }catch(e){} };
+const syrLevel=w=>syrLv[w.n]||0;
+function syrSetLevel(w,l){ if(l) syrLv[w.n]=l; else delete syrLv[w.n]; syrSave(); }
+function syrPool(p){ const all=SYR.words; if(p==='all') return all.slice(); return all.filter(w=>syrLevel(w)===+p); }
+// Für die Sprachausgabe nur die Grundform vorlesen (ohne Plural-, Femininum- und Grammatikangaben)
+function syrSpeakText(ar){
+  return ar.replace(/\([^)]*\)/g,' ').split(/[،؛~\/]|\s[–-]\s|\sج\.|\sمؤ\./)[0].replace(/\+.*$/,'').replace(/…|\.\.\./g,'').trim() || ar;
+}
+const syrNorm=t=>String(t||'').normalize('NFD').replace(/[̀-ًͯ-ْـ]/g,'').replace(/[ʔʕ]/g,'').toLowerCase();
+async function loadSyr(){
+  if(!SYR){
+    try{ SYR=await getJSON('syrisch.json'); }
+    catch(e){ $('syrFlash').innerHTML='<p class="empty">Die Wortliste konnte nicht geladen werden.</p>'; return; }
+    $('syrLegend').textContent=SYR.legend||'';
+    $('syrSource').textContent=(SYR.count||SYR.words.length)+' Wörter · '+(SYR.source||'');
+  }
+  syrSetMode(syrMode);
+}
+function syrSetMode(m){
+  syrMode=m;
+  ['Cards','Quiz','List'].forEach(k=>$('syrMode'+k).setAttribute('aria-pressed', m===k.toLowerCase()));
+  $('syrCardsArea').hidden=m!=='cards'; $('syrQuiz').hidden=m!=='quiz'; $('syrListArea').hidden=m!=='list';
+  if(!SYR) return;
+  if(m==='cards'){ syrRenderPiles(); syrNext(); }
+  if(m==='quiz') syrQuizSetup();
+  if(m==='list') syrRenderList();
+}
+$('syrModeCards').onclick=()=>syrSetMode('cards');
+$('syrModeQuiz').onclick=()=>syrSetMode('quiz');
+$('syrModeList').onclick=()=>syrSetMode('list');
+
+/* Karten */
+function syrRenderPiles(){
+  const el=$('syrLevels'); el.innerHTML='';
+  ['0','1','2','3','all'].forEach(p=>{
+    const b=document.createElement('button'); b.type='button'; b.className='boxbtn';
+    b.setAttribute('aria-pressed', p===syrPile);
+    b.innerHTML=(p==='all'?'Alle':esc(SYR_LV[p]))+'<span class="n">('+syrPool(p).length+')</span>';
+    b.onclick=()=>{ syrPile=p; try{ localStorage.setItem('syr-pile',p); }catch(e){} syrQueue=[]; syrRenderPiles(); syrNext(); };
+    el.appendChild(b);
+  });
+  $('syrDirAr').setAttribute('aria-pressed', syrDir==='ar'); $('syrDirDe').setAttribute('aria-pressed', syrDir==='de');
+}
+function syrSetDir(d){ syrDir=d; try{ localStorage.setItem('syr-dir',d); }catch(e){} syrRenderPiles(); syrFlipped=false; if(syrCur) syrDraw(); }
+$('syrDirAr').onclick=()=>syrSetDir('ar');
+$('syrDirDe').onclick=()=>syrSetDir('de');
+function syrNext(){
+  const pool=syrPool(syrPile), f=$('syrFlash');
+  if(!pool.length){ syrCur=null; f.innerHTML='<p class="empty">'+(syrPile==='0'?'Alle Wörter sind eingeteilt. 🎉<br>Wähle oben eine Stufe zum Wiederholen.':'Dieser Stapel ist leer.')+'</p>'; return; }
+  // gemischte Reihenfolge: jedes Wort kommt einmal dran, bevor sich etwas wiederholt
+  const ids=new Set(pool.map(w=>w.n));
+  syrQueue=syrQueue.filter(n=>ids.has(n));
+  if(syrQueueKey!==syrPile || !syrQueue.length){ syrQueueKey=syrPile; syrQueue=shuffle(pool.map(w=>w.n)); if(syrCur && syrQueue.length>1 && syrQueue[0]===syrCur.n) syrQueue.push(syrQueue.shift()); }
+  const n=syrQueue.shift(); syrCur=SYR.words.find(w=>w.n===n); syrFlipped=false; syrDraw();
+}
+function syrDraw(){
+  const w=syrCur, f=$('syrFlash'), lv=syrLevel(w), left=syrQueue.length;
+  const arHTML='<div class="big" lang="ar">'+esc(w.ar)+'</div><div class="tr">'+esc(w.tr)+'</div>';
+  const deHTML='<div class="big de">'+esc(w.de)+'</div>';
+  let h='<div class="box"><span class="lvl l'+lv+'">'+esc(SYR_SHORT[lv])+'</span> · noch '+left+' im Stapel</div>';
+  h += syrDir==='ar' ? arHTML : deHTML;
+  if(!syrFlipped){
+    h+='<div class="answer-row">'+(syrDir==='ar'?'<button class="small" id="sSay">🔊 Anhören</button>':'')+'<button class="primary" id="sFlip">Umdrehen</button></div>';
+  } else {
+    h += syrDir==='ar' ? '<div class="ans">'+esc(w.de)+'</div>' : arHTML;
+    h+='<div class="answer-row"><button class="small" id="sSay">🔊 Anhören</button></div>';
+    h+='<div class="syr-rate"><button class="l1" data-l="1">1 · schwer</button><button class="l2" data-l="2">2 · unsicher</button><button class="l3" data-l="3">3 · kann ich</button></div>';
+  }
+  f.innerHTML=h;
+  const say1=$('sSay'); if(say1) say1.onclick=()=>say(syrSpeakText(w.ar));
+  if(!syrFlipped) $('sFlip').onclick=()=>{ syrFlipped=true; syrDraw(); };
+  else f.querySelectorAll('.syr-rate button').forEach(b=>b.onclick=()=>{ const l=+b.dataset.l; syrSetLevel(w,l); toast('→ '+SYR_LV[l]); syrRenderPiles(); syrNext(); });
+}
+
+/* Quiz */
+let syrQSet={lv:['1','2'], dir:'ar', n:15, demote:true};
+try{ const x=JSON.parse(localStorage.getItem('syr-quiz-set')||'null'); if(x) syrQSet=Object.assign(syrQSet,x); }catch(e){}
+function syrQuizSetup(){
+  syrQuiz=null;
+  const q=$('syrQuiz'), cnt=p=>syrPool(p).length;
+  let h='<div class="qcount">Quiz einstellen</div><div class="syr-setup">';
+  h+='<fieldset><legend>Welche Wörter?</legend>'+['0','1','2','3'].map(p=>'<label><input type="checkbox" name="sqlv" value="'+p+'"'+(syrQSet.lv.includes(p)?' checked':'')+'> '+esc(SYR_LV[p])+' ('+cnt(p)+')</label>').join('')+'</fieldset>';
+  h+='<fieldset><legend>Richtung</legend><label><input type="radio" name="sqdir" value="ar"'+(syrQSet.dir==='ar'?' checked':'')+'> Arabisch → Deutsch</label><label><input type="radio" name="sqdir" value="de"'+(syrQSet.dir==='de'?' checked':'')+'> Deutsch → Arabisch</label></fieldset>';
+  h+='<fieldset><legend>Fragen</legend>'+[10,15,25].map(n=>'<label><input type="radio" name="sqn" value="'+n+'"'+(syrQSet.n===n?' checked':'')+'> '+n+'</label>').join('')+'</fieldset>';
+  h+='<label><input type="checkbox" id="sqDemote"'+(syrQSet.demote?' checked':'')+'> Falsch beantwortete Wörter auf Stufe 1 setzen</label>';
+  h+='<p class="note" id="sqMsg" style="font-size:14px;color:var(--again);margin:0"></p><button class="primary" id="sqStart">Quiz starten</button></div>';
+  q.innerHTML=h;
+  $('sqStart').onclick=()=>{
+    syrQSet={ lv:[...q.querySelectorAll('input[name=sqlv]:checked')].map(x=>x.value), dir:q.querySelector('input[name=sqdir]:checked').value,
+      n:+q.querySelector('input[name=sqn]:checked').value, demote:$('sqDemote').checked };
+    try{ localStorage.setItem('syr-quiz-set', JSON.stringify(syrQSet)); }catch(e){}
+    const list=SYR.words.filter(w=>syrQSet.lv.includes(String(syrLevel(w))));
+    if(list.length<4){ $('sqMsg').textContent='In der Auswahl '+(list.length===1?'ist nur 1 Wort':'sind nur '+list.length+' Wörter')+' – mindestens 4 nötig. Wähle weitere Stufen.'; return; }
+    syrStartQuiz(list);
+  };
+}
+function syrStartQuiz(list){
+  const dir=syrQSet.dir, pool=shuffle(list.slice()).slice(0,syrQSet.n), all=SYR.words;
+  const ansOf=w=>dir==='ar'?w.de:w.ar;
+  syrQuiz={ dir, start:Date.now(), i:0, total:list.length, items: pool.map(w=>{
+    const seen=new Set([ansOf(w)]), opts=[];
+    for(const o of shuffle(all.slice())){ const a=ansOf(o); if(!seen.has(a)){ seen.add(a); opts.push(a); } if(opts.length===3) break; }
+    return { w, right:ansOf(w), options:shuffle([ansOf(w), ...opts]), answer:null };
+  })};
+  syrQDraw();
+}
+function syrQDraw(){
+  const Q=syrQuiz, it=Q.items[Q.i], n=Q.items.length, q=$('syrQuiz');
+  const prompt = Q.dir==='ar' ? '<div class="big" lang="ar">'+esc(it.w.ar)+'</div><div class="tr">'+esc(it.w.tr)+'</div><button class="small" id="sqSay">🔊 Anhören</button>'
+                              : '<div class="big de">'+esc(it.w.de)+'</div>';
+  q.innerHTML='<div class="qcount">Frage '+(Q.i+1)+' von '+n+' · aus '+Q.total+' Wörtern</div><div class="qbar"><span style="width:'+(Q.i/n*100)+'%"></span></div>'+prompt+
+    '<div class="options">'+it.options.map((o,k)=>'<button class="opt" data-k="'+k+'"'+(Q.dir==='de'?' lang="ar" style="font-family:var(--ar);font-size:1.3rem;text-align:right;direction:rtl"':'')+'>'+esc(o)+'</button>').join('')+'</div>';
+  const sb=$('sqSay'); if(sb) sb.onclick=()=>say(syrSpeakText(it.w.ar));
+  q.querySelectorAll('.opt').forEach(b=>b.onclick=()=>syrQChoose(+b.dataset.k));
+}
+function syrQChoose(k){
+  const Q=syrQuiz, it=Q.items[Q.i]; if(it.answer!==null) return;
+  it.answer=it.options[k]; const ok=it.answer===it.right;
+  $('syrQuiz').querySelectorAll('.opt').forEach((b,j)=>{ b.disabled=true; if(it.options[j]===it.right) b.classList.add('right'); else if(j===k) b.classList.add('picked-wrong'); });
+  if(Q.dir==='de' || !ok){ const t=document.createElement('div'); t.className='tr'; t.textContent=it.w.ar+' · '+it.w.tr; $('syrQuiz').appendChild(t); }
+  const my=Q;
+  setTimeout(()=>{ if(syrQuiz!==my) return; if(Q.i<Q.items.length-1){ Q.i++; syrQDraw(); } else syrQResult(); }, ok?1000:2200);
+}
+function syrQResult(){
+  const Q=syrQuiz, n=Q.items.length, misses=Q.items.filter(x=>x.answer!==x.right), right=n-misses.length, pct=Math.round(right/n*100);
+  if(syrQSet.demote) misses.forEach(x=>syrSetLevel(x.w,1));
+  const secs=Math.round((Date.now()-Q.start)/1000), time=secs>=60?Math.floor(secs/60)+' min '+(secs%60)+' s':secs+' s';
+  let hist=[]; try{ hist=JSON.parse(localStorage.getItem(SYR_QHIST)||'[]'); }catch(e){}
+  hist.push({d:Date.now(),n,r:right}); try{ localStorage.setItem(SYR_QHIST, JSON.stringify(hist.slice(-200))); }catch(e){}
+  const tq=hist.reduce((a,x)=>a+x.n,0), tr=hist.reduce((a,x)=>a+x.r,0);
+  const verdict = pct>=90 ? 'Ausgezeichnet!' : pct>=70 ? 'Gut gemacht!' : pct>=50 ? 'Auf gutem Weg.' : 'Weiter üben – das wird!';
+  let h='<div class="qcount">Auswertung</div><div class="score">'+pct+' %</div><div class="verdict">'+verdict+'</div>'+
+    '<div class="stats"><div><b>'+right+'</b><span>richtig</span></div><div><b>'+misses.length+'</b><span>falsch</span></div><div><b>'+time+'</b><span>Zeit</span></div></div>'+
+    '<div class="note" style="font-size:14px;color:var(--muted)">Alle Syrisch-Quizze: '+hist.length+' · '+tq+' Fragen · Schnitt '+Math.round(tr/tq*100)+' %</div>';
+  if(misses.length){
+    h+='<div class="misses"><h2 style="font-size:15px;margin:8px 0">Falsch beantwortet'+(syrQSet.demote?' – jetzt auf Stufe 1':'')+'</h2><ul class="list">'+
+      misses.map(x=>'<li><span class="lar">'+esc(x.w.ar)+'</span><span>'+esc(x.w.de)+'<span class="ltr">'+esc(x.w.tr)+'</span><span class="yours">deine Antwort: '+esc(x.answer)+'</span></span></li>').join('')+'</ul></div>';
+  }
+  h+='<div class="answer-row"><button class="small" id="sqSetup">Einstellungen</button><button class="primary" id="sqAgain">Neues Quiz</button></div>';
+  $('syrQuiz').innerHTML=h;
+  $('sqAgain').onclick=()=>{ const list=SYR.words.filter(w=>syrQSet.lv.includes(String(syrLevel(w)))); if(list.length>=4) syrStartQuiz(list); else syrQuizSetup(); };
+  $('sqSetup').onclick=syrQuizSetup;
+}
+
+/* Wortliste mit Suche und Einteilen */
+function syrRenderList(){
+  const f=$('syrListFilter'); f.innerHTML='';
+  ['all','0','1','2','3'].forEach(p=>{ const b=document.createElement('button'); b.type='button'; b.className='small'; b.setAttribute('aria-pressed', p===syrListLv);
+    b.textContent=(p==='all'?'Alle':SYR_SHORT[p])+' ('+syrPool(p).length+')'; b.onclick=()=>{ syrListLv=p; syrRenderList(); }; f.appendChild(b); });
+  const qs=syrNorm($('syrSearch').value.trim()), ul=$('syrList');
+  let items=syrPool(syrListLv);
+  if(qs) items=items.filter(w=>syrNorm(w.de).includes(qs)||syrNorm(w.ar).includes(qs)||syrNorm(w.tr).includes(qs));
+  ul.innerHTML='';
+  if(!items.length){ ul.innerHTML='<li class="empty">Keine Wörter gefunden.</li>'; return; }
+  const frag=document.createDocumentFragment();
+  items.forEach(w=>{
+    const li=document.createElement('li'), lv=syrLevel(w);
+    li.innerHTML='<span class="lar" lang="ar">'+esc(w.ar)+'</span><span class="lde">'+esc(w.de)+'<span class="ltr">'+esc(w.tr)+'</span></span><span class="lv">'+
+      '<button class="say" aria-label="Anhören">🔊</button>'+[1,2,3].map(l=>'<button class="l'+l+'" data-l="'+l+'" aria-pressed="'+(lv===l)+'" title="'+esc(SYR_LV[l])+'">'+l+'</button>').join('')+'</span>';
+    li.querySelector('.say').onclick=()=>say(syrSpeakText(w.ar));
+    li.querySelectorAll('[data-l]').forEach(b=>b.onclick=()=>{ const l=+b.dataset.l; syrSetLevel(w, syrLevel(w)===l?0:l); syrRenderList(); });
+    frag.appendChild(li);
+  });
+  ul.appendChild(frag);
+}
+let syrSearchT; $('syrSearch').oninput=()=>{ clearTimeout(syrSearchT); syrSearchT=setTimeout(syrRenderList,150); };
 
 let toastT;
 function toast(msg){ const t=$('toast'); t.textContent=msg; t.hidden=false; clearTimeout(toastT); toastT=setTimeout(()=>t.hidden=true,2200); }

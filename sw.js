@@ -2,7 +2,7 @@
 // Strategie: immer zuerst aus dem Internet laden (damit der Text des Tages aktuell ist).
 // Ohne Verbindung wird die zuletzt geladene Version angezeigt.
 // Nach Änderungen an dieser Datei die Versionsnummer erhöhen (v1 -> v2 ...).
-const CACHE = 'arabisch-v2';
+const CACHE = 'arabisch-v3';
 const CORE = ['./', 'index.html', 'manifest.json', 'icons/icon-192.png', 'icons/icon-512.png'];
 
 self.addEventListener('install', e => {
