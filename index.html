@@ -354,6 +354,7 @@ button.good{background:var(--good);border-color:var(--good);color:var(--surface)
     <p class="syr-legend" id="syrLegend"></p>
     <p class="syr-legend">🔊 liest das Wort mit der arabischen Stimme deines Geräts vor. Diese spricht Hocharabisch – für die syrische Aussprache gilt die Umschrift.</p>
     <p class="syr-legend" id="syrSource"></p>
+    <p class="syr-legend" id="syrSyncNote"></p>
   </section>
 </div>
 <div class="ev-pop" id="evPop" hidden role="tooltip"></div>
@@ -1031,9 +1032,23 @@ const SYR_LV={0:'Neu',1:'Stufe 1 · schwer',2:'Stufe 2 · unsicher',3:'Stufe 3 �
 const SYR_SHORT={0:'neu',1:'Stufe 1',2:'Stufe 2',3:'Stufe 3'};
 let SYR=null, syrLv={}, syrPile='0', syrDir='ar', syrCur=null, syrFlipped=false, syrQueue=[], syrQueueKey='', syrMode='cards', syrQuiz=null, syrListLv='all';
 try{ syrLv=JSON.parse(localStorage.getItem(SYR_STORE)||'{}')||{}; syrPile=localStorage.getItem('syr-pile')||'0'; syrDir=localStorage.getItem('syr-dir')||'ar'; }catch(e){ syrLv={}; }
+// Jede Einteilung trägt einen Zeitstempel {l: Stufe, t: Zeit}, damit beim Geräte-Sync die neuere gewinnt
+for(const k in syrLv){ if(typeof syrLv[k]==='number') syrLv[k]={l:syrLv[k], t:1}; }
 const syrSave=()=>{ try{ localStorage.setItem(SYR_STORE, JSON.stringify(syrLv)); }catch(e){} };
-const syrLevel=w=>syrLv[w.n]||0;
-function syrSetLevel(w,l){ if(l) syrLv[w.n]=l; else delete syrLv[w.n]; syrSave(); }
+const syrLevel=w=>(syrLv[w.n]&&syrLv[w.n].l)||0;
+function syrSetLevel(w,l){ syrLv[w.n]={l, t:Date.now()}; syrSave(); scheduleSync(); }
+function syrMerge(remote){
+  let ch=false;
+  for(const k in (remote||{})){ const r=remote[k]; if(!r || typeof r.l!=='number') continue;
+    if(!syrLv[k] || (r.t||0) > (syrLv[k].t||0)){ syrLv[k]={l:r.l, t:r.t||0}; ch=true; } }
+  if(ch) syrSave();
+  return ch;
+}
+function syrRefresh(){
+  if(!SYR || $('viewSyr').hidden) return;
+  if(syrMode==='cards'){ syrRenderPiles(); if(syrCur) syrDraw(); }
+  if(syrMode==='list') syrRenderList();
+}
 function syrPool(p){ const all=SYR.words; if(p==='all') return all.slice(); return all.filter(w=>syrLevel(w)===+p); }
 // Für die Sprachausgabe nur die Grundform vorlesen (ohne Plural-, Femininum- und Grammatikangaben)
 function syrSpeakText(ar){
@@ -1045,6 +1060,7 @@ async function loadSyr(){
     try{ SYR=await getJSON('syrisch.json'); }
     catch(e){ $('syrFlash').innerHTML='<p class="empty">Die Wortliste konnte nicht geladen werden.</p>'; return; }
     $('syrLegend').textContent=SYR.legend||'';
+    $('syrSyncNote').textContent=syncToken()?'Deine Stufen werden mit deinen anderen Geräten abgeglichen.':'Deine Stufen werden in diesem Browser gespeichert. Für den Abgleich mit anderen Geräten: Reiter «Lernkarten» → Sync einrichten.';
     $('syrSource').textContent=(SYR.count||SYR.words.length)+' Wörter · '+(SYR.source||'');
   }
   syrSetMode(syrMode);
@@ -1246,15 +1262,17 @@ async function syncNow(){
     let done = false;
     for(let attempt=0; attempt<4 && !done; attempt++){
       const r = await fetch(SYNC_URL + '?ref=main&t=' + Date.now(), { headers: h, cache: 'no-store' });
-      let sha, remote = { cards:{}, deleted:{} };
+      let sha, remote = { cards:{}, deleted:{}, syr:{} };
       if(r.ok){ const j = await r.json(); sha = j.sha; try { remote = JSON.parse(b64dec(j.content)); } catch(e) {} }
       else if(r.status === 401) throw new Error('Der Schlüssel ist ungültig oder abgelaufen.');
       else if(r.status !== 404) throw new Error('GitHub antwortet mit Fehler ' + r.status + '.');
       const before = canon(cards);
       mergeRemote(remote);
+      const syrCh = syrMerge(remote.syr);
       if(canon(cards) !== before){ storeLocal(); refreshAfterSync(); }
-      const mine = { cards, deleted };
-      if(sha && canon(mine) === canon({ cards: remote.cards||{}, deleted: remote.deleted||{} })){ done = true; break; }
+      if(syrCh) syrRefresh();
+      const mine = { cards, deleted, syr: syrLv };
+      if(sha && canon(mine) === canon({ cards: remote.cards||{}, deleted: remote.deleted||{}, syr: remote.syr||{} })){ done = true; break; }
       const body = { message: 'Lernkarten synchronisiert', content: b64enc(JSON.stringify(mine)), branch: 'main' };
       if(sha) body.sha = sha;
       const p = await fetch(SYNC_URL, { method: 'PUT', headers: Object.assign({ 'Content-Type': 'application/json' }, h), body: JSON.stringify(body) });
