@@ -1,5 +1,10 @@
 [
   {
+    "date": "2026-12-03",
+    "topic": "Finanzen",
+    "title_de": "Gold vor US-Jobdaten"
+  },
+  {
     "date": "2026-12-02",
     "topic": "Wissenschaft",
     "title_de": "Kleber aus Cholera"
@@ -38,10 +43,5 @@
     "date": "2026-11-24",
     "topic": "Naher Osten",
     "title_de": "Spannung um Hormus"
-  },
-  {
-    "date": "2026-11-23",
-    "topic": "Politik",
-    "title_de": "Sprengstoff an Libanons Grenze"
   }
 ]
